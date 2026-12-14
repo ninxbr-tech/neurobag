@@ -9,7 +9,7 @@ O **NeuroBag** nasce como uma maleta digital para médicos, residentes e neurolo
 ## O que você encontra aqui
 
 - **[Escalas para impressão]({{ '/escalas/' | relative_url }})** — MEEM, MoCA, ACE-R, BBRC e outras, prontas para baixar e imprimir.
-- **[Calculadoras]({{ '/calculadoras/' | relative_url }})** — NIHSS, Rankin modificada, Glasgow, ABCD², Pfeffer, Katz, Epworth e mais, com interpretação automática.
+- **[Calculadoras]({{ '/calculadoras/' | relative_url }})** — mais de 35 escores, critérios e conversões (NIHSS, EDSS, McDonald 2024, MoCA, CDR, ICANS, correção do sódio e outros), com interpretação automática.
 - **[Journal Club]({{ '/journal-club/' | relative_url }})** — artigos relevantes com avaliações críticas.
 - **[Provas]({{ '/provas/' | relative_url }})** — provas anteriores de residência e título.
 - **[Livros]({{ '/livros/' | relative_url }})** e **[Cultural]({{ '/cultural/' | relative_url }})** — indicações para estudo e para além dele.

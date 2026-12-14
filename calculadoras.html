@@ -2,14 +2,29 @@
 layout: page
 title: Calculadoras
 kicker: Scores e escalas interativas
-lead: Pontuação automática com interpretação para as principais escalas da prática neurológica. Copie o resultado para o prontuário ou imprima.
+lead: Escores, critérios diagnósticos e conversões da prática neurológica, com interpretação automática. Copie o resultado para o prontuário ou imprima.
 permalink: /calculadoras/
 scripts:
-  - /assets/js/calculators.js
+  - /assets/js/calc-engine.js
+  - /assets/js/calcs/avc.js
+  - /assets/js/calcs/uti.js
+  - /assets/js/calcs/cognicao.js
+  - /assets/js/calcs/desmielinizantes.js
+  - /assets/js/calcs/neuromuscular.js
+  - /assets/js/calcs/movimento.js
+  - /assets/js/calcs/epilepsia.js
+  - /assets/js/calcs/cefaleia.js
+  - /assets/js/calcs/imunoterapia.js
+  - /assets/js/calcs/psiquiatria.js
+  - /assets/js/calcs/sono.js
+  - /assets/js/calcs/trauma.js
+  - /assets/js/calcs/clinica.js
+  - /assets/js/calcs/reumatologia.js
 ---
 <div class="calc-layout">
   <aside class="calc-nav" aria-label="Lista de calculadoras">
-    <input id="calc-search" class="input" type="search" placeholder="Buscar calculadora…" aria-label="Buscar calculadora">
+    <input id="calc-search" class="input" type="search" placeholder="Buscar entre as calculadoras…" aria-label="Buscar calculadora">
+    <p class="meta" style="padding:0 4px 4px"><span id="calc-count"></span> calculadoras</p>
     <div class="links" id="calc-links"></div>
   </aside>
   <section id="calc-host" aria-live="polite">

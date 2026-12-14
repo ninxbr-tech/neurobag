@@ -182,8 +182,8 @@ table.data td .btn { white-space: nowrap; }
 .notice strong { color: var(--ink); }
 
 /* ---------- Calculators ---------- */
-.calc-layout { display: grid; grid-template-columns: 260px 1fr; gap: 32px; align-items: start; }
-.calc-nav { position: sticky; top: 64px; display: flex; flex-direction: column; gap: 2px; }
+.calc-layout { display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 32px; align-items: start; }
+.calc-nav { position: sticky; top: 64px; display: flex; flex-direction: column; gap: 2px; max-height: calc(100vh - 80px); overflow-y: auto; }
 .calc-nav input { margin-bottom: 8px; }
 .calc-nav a {
   display: block; padding: 10px 12px; border-radius: var(--r-md); color: var(--ink-list);
@@ -246,8 +246,8 @@ table.data td .btn { white-space: nowrap; }
 
 /* ---------- Responsive ---------- */
 @media (max-width: 1023px) {
-  .calc-layout { grid-template-columns: 1fr; }
-  .calc-nav { position: static; }
+  .calc-layout { grid-template-columns: minmax(0, 1fr); }
+  .calc-nav { position: static; max-height: none; }
   .calc-nav .links { display: flex; flex-wrap: wrap; gap: 4px; }
   .calc-nav .group { width: 100%; }
 }
@@ -278,3 +278,18 @@ table.data td .btn { white-space: nowrap; }
   .calc-item { break-inside: avoid; padding: 8px 12px; }
   body { font-size: 12pt; }
 }
+
+/* ---------- Calculadoras: tipos adicionais ---------- */
+.calc-section { padding: 12px 4px 0; }
+.calc-section h3 { font-size: 18px; line-height: 24px; font-weight: 600; margin: 0; }
+.calc-section .hint, .calc-item small.hint { font-size: 14px; color: var(--ink-meta); margin: 4px 0 0; line-height: 20px; display: inline-block; }
+.calc-item .q { display: block; font-weight: 600; color: var(--ink); font-size: 16px; line-height: 22px; }
+.calc-number select.input { min-width: 260px; max-width: 100%; }
+.result .score.score-text { font-size: 30px; }
+.result-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+.result-extra { flex: 1 1 100%; min-width: 0; max-width: 100%; background: #fff; color: var(--ink-body); border-radius: var(--r-md); overflow-x: auto; }
+.result-table { font-size: 14px; }
+.result-table tr.is-hl td { background: var(--band-blue); color: var(--ink); font-weight: 600; }
+.result { position: static; }
+.result:not(:has(.result-extra:not([hidden]))) { position: sticky; }
+@media print { .result-extra { border: 1px solid #000; } }

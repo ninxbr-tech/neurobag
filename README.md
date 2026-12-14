@@ -30,7 +30,7 @@ Tudo é editável direto pelo GitHub (botão ✏️ no arquivo), sem programar:
 | Livros | `_data/livros.yml` | — |
 | Cultural | `_data/cultural.yml` | — |
 | Notícias | um arquivo por notícia em `_posts/AAAA-MM-DD-titulo.md` | — |
-| Calculadoras | `assets/js/calculators.js` (array `CALCS`) | — |
+| Calculadoras | `assets/js/calcs/<área>.js` (um arquivo por área) | — |
 
 Cada arquivo `.yml` tem no topo um comentário explicando os campos. Para um PDF de escala,
 basta enviar o arquivo para a pasta e preencher `pdf: nome-do-arquivo.pdf`; o botão
@@ -51,6 +51,15 @@ fonte_url: https://...
 ---
 Texto da notícia em Markdown.
 ```
+
+### Nova calculadora
+
+As calculadoras ficam em `assets/js/calcs/` (um arquivo por área: `avc.js`, `uti.js`,
+`cognicao.js`, `desmielinizantes.js`…). Copie um bloco `NB.add({ ... })` parecido com o
+que você quer e edite. O formato completo (tipos de item: escolha única, sim/não, número,
+lista, subtítulo; modo soma ou `calcular`) está documentado no topo de
+`assets/js/calc-engine.js`. Para uma área nova, crie o arquivo e acrescente-o à lista
+`scripts:` de `calculadoras.html`.
 
 ## Rodar localmente (opcional)
 
