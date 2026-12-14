@@ -1,0 +1,73 @@
+# =================================================================
+# CULTURAL — sugestões de livros, filmes, obras de arte e eventos
+# -----------------------------------------------------------------
+# Cada item precisa de  tipo:  livro | filme | arte | evento
+# Campos: tipo, titulo, autor (ou direção/artista), ano, descricao,
+#         link (opcional), imagem (opcional), data e local (eventos)
+# =================================================================
+
+- tipo: livro
+  titulo: O homem que confundiu sua mulher com um chapéu
+  autor: Oliver Sacks
+  ano: 1985
+  descricao: Relatos clínicos de agnosias, amnésias e outras síndromes contados com sensibilidade humanista.
+
+- tipo: livro
+  titulo: O erro de Descartes
+  autor: António R. Damásio
+  ano: 1994
+  descricao: Emoção, razão e o cérebro humano, a partir de casos como o de Phineas Gage.
+
+- tipo: livro
+  titulo: O último sopro de vida (When Breath Becomes Air)
+  autor: Paul Kalanithi
+  ano: 2016
+  descricao: Memórias de um neurocirurgião diante do próprio diagnóstico de câncer.
+
+- tipo: filme
+  titulo: Tempo de Despertar (Awakenings)
+  autor: Penny Marshall
+  ano: 1990
+  descricao: Baseado no livro de Oliver Sacks sobre pacientes com encefalite letárgica tratados com levodopa.
+
+- tipo: filme
+  titulo: O Escafandro e a Borboleta
+  autor: Julian Schnabel
+  ano: 2007
+  descricao: A história de Jean-Dominique Bauby e a síndrome do encarceramento (locked-in).
+
+- tipo: filme
+  titulo: Para Sempre Alice (Still Alice)
+  autor: Richard Glatzer e Wash Westmoreland
+  ano: 2014
+  descricao: Uma professora de linguística diante da doença de Alzheimer de início precoce.
+
+- tipo: filme
+  titulo: Meu Pai (The Father)
+  autor: Florian Zeller
+  ano: 2020
+  descricao: A demência narrada do ponto de vista de quem a vive.
+
+- tipo: arte
+  titulo: Desenhos histológicos do sistema nervoso
+  autor: Santiago Ramón y Cajal
+  ano: 1890–1930
+  descricao: Ilustrações que fundaram a doutrina neuronal e são, ao mesmo tempo, obras de arte.
+
+- tipo: arte
+  titulo: Autorretratos (1995–2000)
+  autor: William Utermohlen
+  ano: 1995–2000
+  descricao: Série de autorretratos pintados após o diagnóstico de doença de Alzheimer, registrando a transformação da percepção.
+
+- tipo: evento
+  titulo: Congresso Brasileiro de Neurologia
+  autor: Academia Brasileira de Neurologia (ABN)
+  descricao: Principal congresso da especialidade no país. Consulte datas e local no site oficial.
+  link: https://www.abneuro.org.br
+
+- tipo: evento
+  titulo: AAN Annual Meeting
+  autor: American Academy of Neurology
+  descricao: Encontro anual da Academia Americana de Neurologia. Consulte datas no site oficial.
+  link: https://www.aan.com

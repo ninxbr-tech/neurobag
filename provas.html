@@ -1,0 +1,46 @@
+---
+layout: page
+title: Provas de concursos
+kicker: Estudo e preparação
+lead: Provas anteriores de residência, título de especialista e concursos em neurologia, com gabaritos em PDF.
+permalink: /provas/
+---
+{% assign itens = site.data.provas | sort: "ano" | reverse %}
+{% if itens.size == 0 %}
+<div class="empty">
+  <p class="subhead" style="margin-bottom:8px">Em breve</p>
+  <p class="meta">As primeiras provas serão publicadas aqui. Volte em breve!</p>
+</div>
+{% else %}
+{% assign tipos = itens | map: "tipo" | uniq %}
+<div data-filter-scope>
+  <div class="toolbar">
+    <input class="input input-search" type="search" placeholder="Buscar por instituição ou ano…" data-search aria-label="Buscar prova">
+    <div class="chips" role="group" aria-label="Filtrar por tipo">
+      <button class="chip" data-chip="" aria-pressed="true">Todas</button>
+      {% for t in tipos %}<button class="chip" data-chip="{{ t }}" aria-pressed="false">{{ t }}</button>{% endfor %}
+    </div>
+  </div>
+  <div class="table-wrap">
+    <table class="data">
+      <thead><tr><th>Ano</th><th>Prova</th><th>Instituição</th><th>Tipo</th><th>Arquivos</th></tr></thead>
+      <tbody>
+      {% for p in itens %}
+        <tr data-item data-cat="{{ p.tipo }}" data-text="{{ p.titulo }} {{ p.instituicao }} {{ p.ano }} {{ p.tipo }}">
+          <td>{{ p.ano }}</td>
+          <td>{{ p.titulo }}{% if p.observacao %}<br><span class="meta">{{ p.observacao }}</span>{% endif %}</td>
+          <td>{{ p.instituicao }}</td>
+          <td><span class="tag">{{ p.tipo }}</span></td>
+          <td style="display:flex;gap:6px;flex-wrap:wrap">
+            {% if p.prova_pdf %}<a class="btn btn-sm btn-primary" href="{{ '/assets/pdf/provas/' | append: p.prova_pdf | relative_url }}" target="_blank" rel="noopener">Prova</a>{% endif %}
+            {% if p.gabarito_pdf %}<a class="btn btn-sm btn-outline" href="{{ '/assets/pdf/provas/' | append: p.gabarito_pdf | relative_url }}" target="_blank" rel="noopener">Gabarito</a>{% endif %}
+            {% if p.comentada_pdf %}<a class="btn btn-sm btn-outline" href="{{ '/assets/pdf/provas/' | append: p.comentada_pdf | relative_url }}" target="_blank" rel="noopener">Comentada</a>{% endif %}
+          </td>
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  <p class="empty" data-empty hidden>Nenhuma prova encontrada.</p>
+</div>
+{% endif %}

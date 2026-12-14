@@ -1,0 +1,43 @@
+# ---------------------------------------------------------------
+# NeuroBag — configuração do site (Jekyll / GitHub Pages)
+# ---------------------------------------------------------------
+title: NeuroBag
+tagline: A maleta digital do neurologista
+description: >-
+  Escalas imprimíveis, calculadoras de scores, journal club, provas de
+  concursos, livros, cultura e notícias para médicos, residentes e
+  neurologistas.
+lang: pt-BR
+
+# GitHub Pages (projeto): https://ninxbr-tech.github.io/neurobag
+url: "https://ninxbr-tech.github.io"
+baseurl: "/neurobag"
+# Domínio próprio no futuro:
+#   1. crie um arquivo CNAME na raiz contendo apenas: www.seudominio.com.br
+#   2. troque acima: url: "https://www.seudominio.com.br"  e  baseurl: ""
+
+timezone: America/Sao_Paulo
+permalink: /noticias/:year/:month/:day/:title/
+markdown: kramdown
+
+plugins:
+  - jekyll-seo-tag
+
+# Menu principal (ordem de exibição)
+navigation:
+  - { title: "Início",        url: "/" }
+  - { title: "Escalas",       url: "/escalas/" }
+  - { title: "Calculadoras",  url: "/calculadoras/" }
+  - { title: "Journal Club",  url: "/journal-club/" }
+  - { title: "Provas",        url: "/provas/" }
+  - { title: "Livros",        url: "/livros/" }
+  - { title: "Cultural",      url: "/cultural/" }
+  - { title: "Notícias",      url: "/noticias/" }
+
+exclude:
+  - DESIGN.md
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - node_modules

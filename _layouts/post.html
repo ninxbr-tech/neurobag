@@ -1,0 +1,18 @@
+---
+layout: default
+---
+<article class="container post">
+  <nav class="breadcrumb" aria-label="Trilha">
+    <a href="{{ '/' | relative_url }}">Início</a> <span>›</span>
+    <a href="{{ '/noticias/' | relative_url }}">Notícias</a>
+  </nav>
+  <header class="post-header">
+    {% if page.category %}<span class="tag">{{ page.category }}</span>{% endif %}
+    <h1 class="section-title">{{ page.title }}</h1>
+    <p class="meta">{{ page.date | date: "%d/%m/%Y" }}{% if page.fonte %} · Fonte: {% if page.fonte_url %}<a href="{{ page.fonte_url }}" target="_blank" rel="noopener">{{ page.fonte }}</a>{% else %}{{ page.fonte }}{% endif %}{% endif %}</p>
+  </header>
+  <div class="prose">
+    {{ content }}
+  </div>
+  <p><a class="text-link" href="{{ '/noticias/' | relative_url }}">‹ Todas as notícias</a></p>
+</article>

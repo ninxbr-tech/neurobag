@@ -1,0 +1,19 @@
+<header class="nav-bar">
+  <div class="container nav-inner">
+    <a class="brand" href="{{ '/' | relative_url }}" aria-label="{{ site.title }} — início">
+      <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#0057d2"/><path d="M9 23V9l14 14V9" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>{{ site.title }}</span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="menu-principal">Menu</button>
+  </div>
+</header>
+<nav class="tab-rail" id="menu-principal" aria-label="Seções">
+  <div class="container tab-inner">
+    {% for item in site.navigation %}
+      {% assign active = false %}
+      {% if item.url == "/" and page.url == "/" %}{% assign active = true %}
+      {% elsif item.url != "/" and page.url contains item.url %}{% assign active = true %}{% endif %}
+      <a class="tab{% if active %} is-active{% endif %}" href="{{ item.url | relative_url }}"{% if active %} aria-current="page"{% endif %}>{{ item.title }}</a>
+    {% endfor %}
+  </div>
+</nav>

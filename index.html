@@ -1,0 +1,91 @@
+---
+layout: default
+title: NeuroBag — a maleta digital do neurologista
+---
+<section class="hero-navy">
+  <div class="container">
+    <p class="hero-kicker">Para médicos, residentes e neurologistas</p>
+    <h1>Tudo o que você precisa na consulta, em um só lugar.</h1>
+    <p class="hero-lead">Escalas para imprimir, calculadoras de scores, journal club, provas de concursos, livros, cultura e notícias de neurologia.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="{{ '/calculadoras/' | relative_url }}">Abrir calculadoras</a>
+      <a class="btn btn-outline" href="{{ '/escalas/' | relative_url }}">Baixar escalas</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head"><h2 class="section-title">Ferramentas para a prática</h2></div>
+    <div class="grid">
+      <a class="card card-link" href="{{ '/escalas/' | relative_url }}">
+        <div class="card-icon" aria-hidden="true">🖨️</div>
+        <h3>Escalas para impressão</h3>
+        <p>MEEM, MoCA, ACE-R, BBRC e outras, prontas para baixar e imprimir.</p>
+        <span class="text-link">{{ site.data.escalas.size }} escalas</span>
+      </a>
+      <a class="card card-link" href="{{ '/calculadoras/' | relative_url }}">
+        <div class="card-icon" aria-hidden="true">🧮</div>
+        <h3>Calculadoras</h3>
+        <p>NIHSS, Rankin, Glasgow, ABCD², Pfeffer, Katz, Epworth e mais, com interpretação.</p>
+        <span class="text-link">Calcular</span>
+      </a>
+      <a class="card card-link" href="{{ '/provas/' | relative_url }}">
+        <div class="card-icon" aria-hidden="true">📝</div>
+        <h3>Provas de concursos</h3>
+        <p>Residência, título de especialista e concursos, com gabaritos.</p>
+        <span class="text-link">Estudar</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section band-neutral">
+  <div class="container">
+    <div class="section-head"><h2 class="section-title">Estudo e atualização</h2></div>
+    <div class="grid">
+      <a class="card card-link" href="{{ '/journal-club/' | relative_url }}">
+        <div class="card-icon" aria-hidden="true">🔬</div>
+        <h3>Journal Club</h3>
+        <p>Artigos científicos com avaliação crítica em PDF.</p>
+        <span class="text-link">Ler artigos</span>
+      </a>
+      <a class="card card-link" href="{{ '/livros/' | relative_url }}">
+        <div class="card-icon" aria-hidden="true">📚</div>
+        <h3>Livros de neurologia</h3>
+        <p>Obras de referência com link para compra.</p>
+        <span class="text-link">Ver livros</span>
+      </a>
+      <a class="card card-link" href="{{ '/cultural/' | relative_url }}">
+        <div class="card-icon" aria-hidden="true">🎭</div>
+        <h3>Cultural</h3>
+        <p>Livros, filmes, obras de arte e eventos.</p>
+        <span class="text-link">Explorar</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <h2 class="section-title">Últimas notícias</h2>
+      <a class="text-link" href="{{ '/noticias/' | relative_url }}">Todas as notícias</a>
+    </div>
+    <ul class="list">
+    {% for post in site.posts limit: 5 %}
+      <li>
+        <p class="meta">{{ post.date | date: "%d/%m/%Y" }}{% if post.category %} · {{ post.category }}{% endif %}</p>
+        <a class="title" href="{{ post.url | relative_url }}">{{ post.title }}</a>
+        <p>{{ post.resumo | default: post.excerpt | strip_html | truncate: 200 }}</p>
+      </li>
+    {% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="section band-blue">
+  <div class="container">
+    <p class="notice" style="background:transparent;padding:0;margin:0"><strong>Aviso:</strong> conteúdo educativo destinado a profissionais de saúde. As ferramentas não substituem o julgamento clínico. <a href="{{ '/sobre/' | relative_url }}">Saiba mais</a>.</p>
+  </div>
+</section>

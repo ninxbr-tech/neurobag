@@ -1,0 +1,28 @@
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <p class="footer-brand">{{ site.title }}</p>
+      <p class="meta">{{ site.tagline }}</p>
+    </div>
+    <div>
+      <p class="footer-head">Ferramentas</p>
+      <a href="{{ '/escalas/' | relative_url }}">Escalas para impressão</a>
+      <a href="{{ '/calculadoras/' | relative_url }}">Calculadoras</a>
+      <a href="{{ '/provas/' | relative_url }}">Provas de concursos</a>
+    </div>
+    <div>
+      <p class="footer-head">Conteúdo</p>
+      <a href="{{ '/journal-club/' | relative_url }}">Journal Club</a>
+      <a href="{{ '/livros/' | relative_url }}">Livros</a>
+      <a href="{{ '/cultural/' | relative_url }}">Cultural</a>
+      <a href="{{ '/noticias/' | relative_url }}">Notícias</a>
+    </div>
+    <div>
+      <p class="footer-head">Sobre</p>
+      <a href="{{ '/sobre/' | relative_url }}">Sobre o site e aviso legal</a>
+    </div>
+  </div>
+  <div class="container footer-legal">
+    <p>Conteúdo educativo destinado a profissionais de saúde. Não substitui o julgamento clínico. © {{ 'now' | date: "%Y" }} {{ site.title }}.</p>
+  </div>
+</footer>

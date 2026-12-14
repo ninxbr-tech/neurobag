@@ -1,0 +1,55 @@
+# =================================================================
+# LIVROS DE NEUROLOGIA
+# -----------------------------------------------------------------
+# Campos: titulo, autores, editora, edicao (opcional), idioma,
+#         area, descricao, capa (opcional: caminho em assets/img/livros/
+#         ou URL), link (página de venda)
+# =================================================================
+
+- titulo: "Adams and Victor's Principles of Neurology"
+  autores: Ropper AH, Samuels MA, Klein JP, Prasad S
+  editora: McGraw Hill
+  idioma: Inglês
+  area: Neurologia geral
+  descricao: Tratado clássico de neurologia clínica, com forte base fisiopatológica.
+  link: https://www.amazon.com.br/s?k=Adams+and+Victor%27s+Principles+of+Neurology
+
+- titulo: "DeJong's The Neurologic Examination"
+  autores: Campbell WW, Barohn RJ
+  editora: Wolters Kluwer
+  idioma: Inglês
+  area: Semiologia
+  descricao: Referência em semiologia neurológica, do exame básico às manobras especiais.
+  link: https://www.amazon.com.br/s?k=DeJong%27s+The+Neurologic+Examination
+
+- titulo: "Localization in Clinical Neurology"
+  autores: Brazis PW, Masdeu JC, Biller J
+  editora: Wolters Kluwer
+  idioma: Inglês
+  area: Neuroanatomia clínica
+  descricao: Diagnóstico topográfico sistematizado por sistema e por região.
+  link: https://www.amazon.com.br/s?k=Localization+in+Clinical+Neurology
+
+- titulo: "Bradley and Daroff's Neurology in Clinical Practice"
+  autores: Jankovic J, Mazziotta JC, Pomeroy SL, Newman NJ (eds.)
+  editora: Elsevier
+  idioma: Inglês
+  area: Neurologia geral
+  descricao: Obra de referência abrangente, organizada por abordagem sindrômica e por doença.
+  link: https://www.amazon.com.br/s?k=Bradley+and+Daroff%27s+Neurology+in+Clinical+Practice
+
+- titulo: "Merritt's Neurology"
+  autores: Louis ED, Mayer SA, Noble JM (eds.)
+  editora: Wolters Kluwer
+  idioma: Inglês
+  area: Neurologia geral
+  descricao: Texto conciso e prático, muito usado na residência.
+  link: https://www.amazon.com.br/s?k=Merritt%27s+Neurology
+
+- titulo: "Neuroanatomia Funcional"
+  autores: Machado A, Haertel LM
+  editora: Atheneu
+  idioma: Português
+  area: Neuroanatomia
+  descricao: Clássico nacional de neuroanatomia para graduação e residência.
+  link: https://www.amazon.com.br/s?k=Neuroanatomia+Funcional+Angelo+Machado

@@ -1,0 +1,33 @@
+---
+layout: page
+title: Cultural
+kicker: Além do consultório
+lead: Livros, filmes, obras de arte e eventos que dialogam com a neurologia e com a experiência humana.
+permalink: /cultural/
+---
+{% assign tipos = "livro:Livros,filme:Filmes,arte:Obras de arte,evento:Eventos" | split: "," %}
+<div data-tabs>
+  <div class="seg" role="tablist">
+    {% for t in tipos %}{% assign kv = t | split: ":" %}
+    <button role="tab" data-tab="{{ kv[0] }}" aria-selected="false">{{ kv[1] }}</button>
+    {% endfor %}
+  </div>
+  {% for t in tipos %}{% assign kv = t | split: ":" %}
+  {% assign itens = site.data.cultural | where: "tipo", kv[0] %}
+  <section data-panel="{{ kv[0] }}" role="tabpanel">
+    {% if itens.size == 0 %}<p class="empty">Sugestões em breve.</p>{% else %}
+    <div class="grid">
+      {% for c in itens %}
+      <article class="card">
+        {% if c.imagem %}<div class="cover"><img src="{% if c.imagem contains '://' %}{{ c.imagem }}{% else %}{{ c.imagem | relative_url }}{% endif %}" alt="{{ c.titulo }}" loading="lazy"></div>{% endif %}
+        <h3>{{ c.titulo }}</h3>
+        <p class="meta">{{ c.autor }}{% if c.ano %} · {{ c.ano }}{% endif %}{% if c.data %} · {{ c.data }}{% endif %}{% if c.local %} · {{ c.local }}{% endif %}</p>
+        <p>{{ c.descricao }}</p>
+        {% if c.link %}<div class="card-actions"><a class="text-link" href="{{ c.link }}" target="_blank" rel="noopener">Saiba mais</a></div>{% endif %}
+      </article>
+      {% endfor %}
+    </div>
+    {% endif %}
+  </section>
+  {% endfor %}
+</div>

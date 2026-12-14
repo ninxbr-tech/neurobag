@@ -1,0 +1,17 @@
+# =================================================================
+# PROVAS DE CONCURSOS EM NEUROLOGIA
+# -----------------------------------------------------------------
+# Coloque os PDFs em  assets/pdf/provas/  e preencha os campos.
+# Campos: titulo, instituicao, tipo (Residência | Título de Especialista |
+#         Concurso público | Outro), ano, prova_pdf, gabarito_pdf (opcional),
+#         comentada_pdf (opcional), observacao (opcional)
+#
+# Exemplo (remova o "#" do início das linhas para ativar):
+# - titulo: Prova de Residência Médica em Neurologia
+#   instituicao: Nome da Instituição
+#   tipo: Residência
+#   ano: 2025
+#   prova_pdf: residencia-instituicao-2025.pdf
+#   gabarito_pdf: residencia-instituicao-2025-gabarito.pdf
+# =================================================================
+[]

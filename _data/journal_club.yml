@@ -1,0 +1,45 @@
+# =================================================================
+# JOURNAL CLUB
+# -----------------------------------------------------------------
+# Coloque o PDF da sua avaliação crítica em  assets/pdf/journal-club/
+# e preencha  avaliacao_pdf: nome-do-arquivo.pdf
+# Campos: titulo, autores, revista, ano, doi, pubmed (PMID, opcional),
+#         tema, resumo, data_discussao (AAAA-MM-DD, opcional),
+#         avaliacao_pdf (opcional), artigo_pdf (opcional; só se de acesso aberto)
+# =================================================================
+
+- titulo: Tissue plasminogen activator for acute ischemic stroke
+  autores: The NINDS rt-PA Stroke Study Group
+  revista: N Engl J Med
+  ano: 1995
+  doi: 10.1056/NEJM199512143332401
+  tema: Doenças cerebrovasculares
+  resumo: Ensaio que estabeleceu a trombólise intravenosa com alteplase nas primeiras 3 horas do AVC isquêmico.
+  avaliacao_pdf:
+
+- titulo: A randomized trial of intraarterial treatment for acute ischemic stroke (MR CLEAN)
+  autores: Berkhemer OA et al.
+  revista: N Engl J Med
+  ano: 2015
+  doi: 10.1056/NEJMoa1411587
+  tema: Doenças cerebrovasculares
+  resumo: Primeiro de uma série de ensaios positivos de trombectomia mecânica em oclusão de grande vaso da circulação anterior.
+  avaliacao_pdf:
+
+- titulo: Thrombectomy 6 to 24 hours after stroke with a mismatch between deficit and infarct (DAWN)
+  autores: Nogueira RG et al.
+  revista: N Engl J Med
+  ano: 2018
+  doi: 10.1056/NEJMoa1706442
+  tema: Doenças cerebrovasculares
+  resumo: Ampliou a janela de trombectomia até 24 horas em pacientes selecionados por discordância clínico-radiológica.
+  avaliacao_pdf:
+
+- titulo: Lecanemab in early Alzheimer's disease (Clarity AD)
+  autores: van Dyck CH et al.
+  revista: N Engl J Med
+  ano: 2023
+  doi: 10.1056/NEJMoa2212948
+  tema: Demências
+  resumo: Anticorpo anti-protofibrilas de beta-amiloide reduziu o declínio clínico em 18 meses na doença de Alzheimer inicial; discute-se relevância clínica e ARIA.
+  avaliacao_pdf:

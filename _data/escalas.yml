@@ -1,0 +1,145 @@
+# =================================================================
+# ESCALAS PARA IMPRESSÃO
+# -----------------------------------------------------------------
+# Como adicionar/atualizar:
+#   1. Coloque o PDF em  assets/pdf/escalas/  (ex.: meem.pdf)
+#   2. Preencha o campo  pdf: meem.pdf  no item correspondente.
+#      Enquanto o arquivo não existir, o botão aparece como "Em breve".
+#   3. Para uma escala nova, copie um bloco abaixo e edite.
+#
+# Campos: sigla, nome, categoria, descricao, tempo, pontuacao,
+#         cortes, referencia, pdf (opcional), link_oficial (opcional)
+# Categorias usadas nos filtros: Cognição, Funcionalidade, Humor,
+#         AVC, Movimento, Sono  (pode criar novas)
+# =================================================================
+
+- sigla: MEEM
+  nome: Mini-Exame do Estado Mental
+  categoria: Cognição
+  descricao: Rastreio cognitivo global — orientação, memória, atenção/cálculo, linguagem e praxia construtiva.
+  tempo: 5–10 min
+  pontuacao: 0–30
+  cortes: "Por escolaridade (Brucki et al., 2003): analfabetos 20; 1–4 anos 25; 5–8 anos 26,5; 9–11 anos 28; ≥ 12 anos 29."
+  referencia: Folstein MF et al. J Psychiatr Res 1975. Brucki SMD et al. Arq Neuropsiquiatr 2003;61:777-81.
+  pdf:
+
+- sigla: MEEM-G
+  nome: Mini-Exame do Estado Mental — versão MEEM-G
+  categoria: Cognição
+  descricao: Variante do MEEM. (Descrição e referência a completar.)
+  tempo: 5–10 min
+  pontuacao: 0–30
+  cortes:
+  referencia:
+  pdf:
+
+- sigla: MoCA
+  nome: Montreal Cognitive Assessment
+  categoria: Cognição
+  descricao: Rastreio de comprometimento cognitivo leve; avalia funções executivas, visuoespaciais, memória, atenção, linguagem e orientação.
+  tempo: 10–12 min
+  pontuacao: 0–30
+  cortes: "< 26 sugere comprometimento (acrescentar 1 ponto se escolaridade ≤ 12 anos). Pontos de corte brasileiros variam conforme escolaridade."
+  referencia: Nasreddine ZS et al. J Am Geriatr Soc 2005;53:695-9. Uso sujeito a licença/certificação em mocacognition.com.
+  link_oficial: https://mocacognition.com
+  pdf:
+
+- sigla: ACE-R
+  nome: Addenbrooke's Cognitive Examination – Revisado
+  categoria: Cognição
+  descricao: Bateria breve que inclui o MEEM e avalia atenção/orientação, memória, fluência, linguagem e habilidades visuoespaciais.
+  tempo: 15–20 min
+  pontuacao: 0–100
+  cortes: "Versão brasileira (Carvalho & Caramelli, 2007): ≤ 78 sugere demência."
+  referencia: Mioshi E et al. Int J Geriatr Psychiatry 2006;21:1078-85. Carvalho VA, Caramelli P. Dement Neuropsychol 2007;1:212-6.
+  pdf:
+
+- sigla: BBRC
+  nome: Bateria Breve de Rastreio Cognitivo
+  categoria: Cognição
+  descricao: Memória de figuras (nomeação, incidental, imediata, aprendizado, tardia e reconhecimento), fluência verbal e teste do relógio. Pouco influenciada pela escolaridade.
+  tempo: 8–12 min
+  pontuacao: Memória tardia 0–10
+  cortes: "Memória tardia ≤ 5 sugere comprometimento (Nitrini et al.)."
+  referencia: Nitrini R et al. Arq Neuropsiquiatr 1994; Nitrini R et al. J Int Neuropsychol Soc 2004;10:634-8.
+  pdf:
+
+- sigla: TDR
+  nome: Teste do Desenho do Relógio
+  categoria: Cognição
+  descricao: Avalia função executiva, planejamento e habilidade visuoconstrutiva.
+  tempo: 2–3 min
+  pontuacao: Variável conforme o sistema de correção
+  cortes:
+  referencia: Shulman KI. Int J Geriatr Psychiatry 2000;15:548-61.
+  pdf:
+
+- sigla: FV
+  nome: Fluência Verbal (categoria semântica — animais)
+  categoria: Cognição
+  descricao: Número de animais evocados em 1 minuto.
+  tempo: 1 min
+  pontuacao: Nº de itens
+  cortes: "Brucki et al., 1997: < 9 (escolaridade < 8 anos); < 13 (≥ 8 anos)."
+  referencia: Brucki SMD et al. Arq Neuropsiquiatr 1997;55:56-61.
+  pdf:
+
+- sigla: CDR
+  nome: Clinical Dementia Rating
+  categoria: Cognição
+  descricao: Estadiamento da demência em seis domínios cognitivos e funcionais.
+  tempo: 30–40 min (entrevista)
+  pontuacao: 0 / 0,5 / 1 / 2 / 3
+  cortes: "0 normal; 0,5 questionável; 1 leve; 2 moderada; 3 grave."
+  referencia: Morris JC. Neurology 1993;43:2412-4. Montaño MBMM, Ramos LR. Rev Saúde Pública 2005.
+  pdf:
+
+- sigla: FAQ
+  nome: Questionário de Atividades Funcionais de Pfeffer
+  categoria: Funcionalidade
+  descricao: Atividades instrumentais de vida diária, respondido pelo informante.
+  tempo: 5 min
+  pontuacao: 0–30
+  cortes: "≥ 5 sugere comprometimento funcional."
+  referencia: Pfeffer RI et al. J Gerontol 1982;37:323-9.
+  pdf:
+
+- sigla: Katz
+  nome: Índice de Independência nas AVD de Katz
+  categoria: Funcionalidade
+  descricao: Atividades básicas de vida diária (banho, vestir, higiene, transferência, continência, alimentação).
+  tempo: 5 min
+  pontuacao: 0–6
+  cortes:
+  referencia: Katz S et al. JAMA 1963. Lino VTS et al. Cad Saúde Pública 2008;24:103-12.
+  pdf:
+
+- sigla: GDS-15
+  nome: Escala de Depressão Geriátrica (15 itens)
+  categoria: Humor
+  descricao: Rastreio de sintomas depressivos em idosos.
+  tempo: 5 min
+  pontuacao: 0–15
+  cortes: "≥ 6 sugere depressão."
+  referencia: Almeida OP, Almeida SA. Arq Neuropsiquiatr 1999;57:421-6.
+  pdf:
+
+- sigla: NIHSS
+  nome: NIH Stroke Scale — ficha de registro
+  categoria: AVC
+  descricao: Ficha para registro à beira do leito; versão interativa disponível em Calculadoras.
+  tempo: 5–8 min
+  pontuacao: 0–42
+  cortes:
+  referencia: Brott T et al. Stroke 1989;20:864-70.
+  pdf:
+
+- sigla: ESE
+  nome: Escala de Sonolência de Epworth
+  categoria: Sono
+  descricao: Probabilidade de cochilar em oito situações cotidianas.
+  tempo: 3 min
+  pontuacao: 0–24
+  cortes: "> 10 sugere sonolência excessiva diurna."
+  referencia: Johns MW. Sleep 1991. Bertolazi AN et al. J Bras Pneumol 2009;35:877-83.
+  pdf:

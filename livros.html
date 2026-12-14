@@ -1,0 +1,31 @@
+---
+layout: page
+title: Livros de neurologia
+kicker: Biblioteca
+lead: Obras de referência para estudo e consulta, com link direto para compra.
+permalink: /livros/
+---
+{% assign itens = site.data.livros %}
+{% assign areas = itens | map: "area" | uniq %}
+<div data-filter-scope>
+  <div class="toolbar">
+    <input class="input input-search" type="search" placeholder="Buscar livro ou autor…" data-search aria-label="Buscar livro">
+    <div class="chips" role="group" aria-label="Filtrar por área">
+      <button class="chip" data-chip="" aria-pressed="true">Todos</button>
+      {% for a in areas %}<button class="chip" data-chip="{{ a }}" aria-pressed="false">{{ a }}</button>{% endfor %}
+    </div>
+  </div>
+  <div class="grid">
+  {% for l in itens %}
+    <article class="card" data-item data-cat="{{ l.area }}" data-text="{{ l.titulo }} {{ l.autores }} {{ l.area }} {{ l.editora }}">
+      <div class="cover">{% if l.capa %}<img src="{% if l.capa contains '://' %}{{ l.capa }}{% else %}{{ l.capa | relative_url }}{% endif %}" alt="Capa de {{ l.titulo }}" loading="lazy">{% else %}{{ l.titulo }}{% endif %}</div>
+      <span class="tag">{{ l.area }}</span>
+      <h3>{{ l.titulo }}</h3>
+      <p class="meta">{{ l.autores }}<br>{{ l.editora }}{% if l.edicao %} · {{ l.edicao }}{% endif %} · {{ l.idioma }}</p>
+      {% if l.descricao %}<p>{{ l.descricao }}</p>{% endif %}
+      <div class="card-actions"><a class="btn btn-sm btn-primary" href="{{ l.link }}" target="_blank" rel="noopener sponsored">Comprar ›</a></div>
+    </article>
+  {% endfor %}
+  </div>
+  <p class="empty" data-empty hidden>Nenhum livro encontrado.</p>
+</div>

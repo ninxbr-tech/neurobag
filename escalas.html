@@ -1,0 +1,52 @@
+---
+layout: page
+title: Escalas para impressão
+kicker: Ferramentas de consultório
+lead: Baixe e imprima os principais instrumentos de avaliação cognitiva, funcional e neurológica para usar durante a consulta.
+permalink: /escalas/
+---
+{% assign itens = site.data.escalas %}
+{% assign cats = itens | map: "categoria" | uniq %}
+<div data-filter-scope>
+  <div class="toolbar">
+    <input class="input input-search" type="search" placeholder="Buscar escala (ex.: MoCA, memória, AVC)…" data-search aria-label="Buscar escala">
+    <div class="chips" role="group" aria-label="Filtrar por categoria">
+      <button class="chip" data-chip="" aria-pressed="true">Todas</button>
+      {% for c in cats %}<button class="chip" data-chip="{{ c }}" aria-pressed="false">{{ c }}</button>{% endfor %}
+    </div>
+  </div>
+
+  <div class="grid">
+  {% for e in itens %}
+    {% assign path = "/assets/pdf/escalas/" | append: e.pdf %}
+    {% assign arquivo = site.static_files | where: "path", path | first %}
+    <article class="card" data-item data-cat="{{ e.categoria }}" data-text="{{ e.sigla }} {{ e.nome }} {{ e.descricao }} {{ e.categoria }}">
+      <div style="display:flex;gap:8px;align-items:center;justify-content:space-between">
+        <span class="tag">{{ e.categoria }}</span>
+        {% if e.pdf and arquivo %}<span class="tag tag-ok">PDF disponível</span>{% else %}<span class="tag tag-muted">PDF em breve</span>{% endif %}
+      </div>
+      <h3>{{ e.sigla }}</h3>
+      <p class="meta" style="margin-top:-6px">{{ e.nome }}</p>
+      <p>{{ e.descricao }}</p>
+      <dl class="facts">
+        {% if e.tempo %}<dt>Tempo</dt><dd>{{ e.tempo }}</dd>{% endif %}
+        {% if e.pontuacao %}<dt>Pontuação</dt><dd>{{ e.pontuacao }}</dd>{% endif %}
+        {% if e.cortes %}<dt>Corte</dt><dd>{{ e.cortes }}</dd>{% endif %}
+      </dl>
+      {% if e.referencia %}<p class="meta">{{ e.referencia }}</p>{% endif %}
+      <div class="card-actions">
+        {% if e.pdf and arquivo %}
+          <a class="btn btn-sm btn-primary" href="{{ path | relative_url }}" download>Baixar PDF</a>
+          <a class="btn btn-sm btn-outline" href="{{ path | relative_url }}" target="_blank" rel="noopener" data-print-pdf>Imprimir</a>
+        {% else %}
+          <span class="btn btn-sm" aria-disabled="true">Em breve</span>
+        {% endif %}
+        {% if e.link_oficial %}<a class="btn btn-sm btn-outline" href="{{ e.link_oficial }}" target="_blank" rel="noopener">Site oficial</a>{% endif %}
+      </div>
+    </article>
+  {% endfor %}
+  </div>
+  <p class="empty" data-empty hidden>Nenhuma escala encontrada para esse filtro.</p>
+</div>
+
+<p class="notice" style="margin-top:40px"><strong>Direitos autorais.</strong> Alguns instrumentos (como MoCA e ACE-R) têm uso condicionado a licença ou registro junto aos autores. Verifique as condições antes de distribuir ou aplicar.</p>
