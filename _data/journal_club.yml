@@ -4,16 +4,20 @@
 # Coloque o PDF da sua avaliação crítica em  assets/pdf/journal-club/
 # e preencha  avaliacao_pdf: nome-do-arquivo.pdf
 # Campos: titulo, autores, revista, ano, doi, pubmed (PMID, opcional),
-#         tema, resumo, data_discussao (AAAA-MM-DD, opcional),
+#         tema (área), subtema (opcional; a ordem dos subtemas fica em
+#         _data/journal_club_subtemas.yml), resumo,
+#         data_discussao (AAAA-MM-DD, opcional),
 #         avaliacao_pdf (opcional), artigo_pdf (opcional; só se de acesso aberto)
 # =================================================================
 
-- titulo: Tissue plasminogen activator for acute ischemic stroke
+- titulo: Tissue plasminogen activator for acute ischemic stroke (NINDS rt-PA)
   autores: The NINDS rt-PA Stroke Study Group
   revista: N Engl J Med
   ano: 1995
   doi: 10.1056/NEJM199512143332401
-  tema: Doenças cerebrovasculares
+  pubmed: 7477192
+  tema: Cerebrovascular
+  subtema: Trombólise intravenosa
   resumo: Ensaio que estabeleceu a trombólise intravenosa com alteplase nas primeiras 3 horas do AVC isquêmico.
   avaliacao_pdf:
 
@@ -22,7 +26,9 @@
   revista: N Engl J Med
   ano: 2015
   doi: 10.1056/NEJMoa1411587
-  tema: Doenças cerebrovasculares
+  pubmed: 25517348
+  tema: Cerebrovascular
+  subtema: Trombectomia mecânica
   resumo: Primeiro de uma série de ensaios positivos de trombectomia mecânica em oclusão de grande vaso da circulação anterior.
   avaliacao_pdf:
 
@@ -31,7 +37,9 @@
   revista: N Engl J Med
   ano: 2018
   doi: 10.1056/NEJMoa1706442
-  tema: Doenças cerebrovasculares
+  pubmed: 29129157
+  tema: Cerebrovascular
+  subtema: Trombectomia mecânica
   resumo: Ampliou a janela de trombectomia até 24 horas em pacientes selecionados por discordância clínico-radiológica.
   avaliacao_pdf:
 
@@ -43,3 +51,910 @@
   tema: Demências
   resumo: Anticorpo anti-protofibrilas de beta-amiloide reduziu o declínio clínico em 18 meses na doença de Alzheimer inicial; discute-se relevância clínica e ARIA.
   avaliacao_pdf:
+
+# -----------------------------------------------------------------
+# CEREBROVASCULAR — ensaios clínicos por subtema
+# -----------------------------------------------------------------
+
+- titulo: "Thrombolysis with alteplase 3 to 4.5 hours after acute ischemic stroke (ECASS III)"
+  autores: "Hacke W et al."
+  revista: N Engl J Med
+  ano: 2008
+  doi: 10.1056/NEJMoa0804656
+  pubmed: 18815396
+  tema: Cerebrovascular
+  subtema: Trombólise intravenosa
+  resumo: "Alteplase entre 3 e 4,5 horas melhorou o desfecho funcional em relação ao placebo, com mais hemorragia intracraniana sintomática; ampliou a janela da trombólise."
+  avaliacao_pdf:
+
+- titulo: "MRI-Guided Thrombolysis for Stroke with Unknown Time of Onset (WAKE-UP)"
+  autores: "Thomalla G et al."
+  revista: N Engl J Med
+  ano: 2018
+  doi: 10.1056/NEJMoa1804355
+  pubmed: 29766770
+  tema: Cerebrovascular
+  subtema: Trombólise intravenosa
+  resumo: "No AVC com horário de início desconhecido, alteplase guiada pelo mismatch difusão-FLAIR melhorou o desfecho funcional em 90 dias."
+  avaliacao_pdf:
+
+- titulo: "Thrombolysis Guided by Perfusion Imaging up to 9 Hours after Onset of Stroke (EXTEND)"
+  autores: "Ma H et al."
+  revista: N Engl J Med
+  ano: 2019
+  doi: 10.1056/NEJMoa1813046
+  pubmed: 31067369
+  tema: Cerebrovascular
+  subtema: Trombólise intravenosa
+  resumo: "Alteplase de 4,5 a 9 horas, ou no AVC ao despertar, em pacientes com tecido salvável na perfusão aumentou a proporção sem déficit ou com déficit mínimo, com mais hemorragia sintomática."
+  avaliacao_pdf:
+
+- titulo: "Effect of Alteplase vs Aspirin on Functional Outcome for Patients With Acute Ischemic Stroke and Minor Nondisabling Neurologic Deficits (PRISMS)"
+  autores: "Khatri P et al."
+  revista: JAMA
+  ano: 2018
+  doi: 10.1001/jama.2018.8496
+  pubmed: 29998337
+  tema: Cerebrovascular
+  subtema: Trombólise intravenosa
+  resumo: "No AVC leve não incapacitante, alteplase não foi superior à aspirina em 90 dias; o encerramento precoce do estudo impede conclusões definitivas."
+  avaliacao_pdf:
+
+- titulo: "Tenecteplase versus Alteplase before Thrombectomy for Ischemic Stroke (EXTEND-IA TNK)"
+  autores: "Campbell BCV et al."
+  revista: N Engl J Med
+  ano: 2018
+  doi: 10.1056/NEJMoa1716405
+  pubmed: 29694815
+  tema: Cerebrovascular
+  subtema: Trombólise intravenosa
+  resumo: "Tenecteplase antes da trombectomia, em até 4,5 horas, resultou em mais reperfusão e melhor desfecho funcional que alteplase."
+  avaliacao_pdf:
+
+- titulo: "Intravenous tenecteplase compared with alteplase for acute ischaemic stroke in Canada (AcT)"
+  autores: "Menon BK et al."
+  revista: Lancet
+  ano: 2022
+  doi: 10.1016/S0140-6736(22)01054-6
+  pubmed: 35779553
+  tema: Cerebrovascular
+  subtema: Trombólise intravenosa
+  resumo: "Ensaio pragmático canadense: tenecteplase foi não inferior à alteplase em pacientes elegíveis aos critérios padrão de trombólise."
+  avaliacao_pdf:
+
+- titulo: "Tenecteplase vs Alteplase for Patients With Acute Ischemic Stroke (ORIGINAL)"
+  autores: "Meng X et al."
+  revista: JAMA
+  ano: 2024
+  doi: 10.1001/jama.2024.14721
+  pubmed: 39264623
+  tema: Cerebrovascular
+  subtema: Trombólise intravenosa
+  resumo: "Em até 4,5 horas, tenecteplase foi não inferior à alteplase para desfecho excelente (mRS 0–1) em 90 dias, com segurança semelhante."
+  avaliacao_pdf:
+
+- titulo: "Tenecteplase for Stroke at 4.5 to 24 Hours with Perfusion-Imaging Selection (TIMELESS)"
+  autores: "Albers GW et al."
+  revista: N Engl J Med
+  ano: 2024
+  doi: 10.1056/NEJMoa2310392
+  pubmed: 38329148
+  tema: Cerebrovascular
+  subtema: Trombólise intravenosa
+  resumo: "Tenecteplase de 4,5 a 24 horas, com seleção por perfusão, em oclusão de ACM ou ACI (a maioria levada à trombectomia) não foi superior ao placebo."
+  avaliacao_pdf:
+
+- titulo: "Tenecteplase for Ischemic Stroke at 4.5 to 24 Hours without Thrombectomy (TRACE-III)"
+  autores: "Xiong Y et al."
+  revista: N Engl J Med
+  ano: 2024
+  doi: 10.1056/NEJMoa2402980
+  pubmed: 38884324
+  tema: Cerebrovascular
+  subtema: Trombólise intravenosa
+  resumo: "Tenecteplase de 4,5 a 24 horas em oclusão de grande vaso, em pacientes na maioria sem trombectomia, reduziu a incapacidade com sobrevida semelhante."
+  avaliacao_pdf:
+
+- titulo: "Tenecteplase for Acute Non-Large Vessel Occlusion 4.5 to 24 Hours After Ischemic Stroke (OPTION)"
+  autores: "Ma G et al."
+  revista: JAMA
+  ano: 2026
+  doi: 10.1001/jama.2026.0210
+  pubmed: 41642827
+  tema: Cerebrovascular
+  subtema: Trombólise intravenosa
+  resumo: "Tenecteplase de 4,5 a 24 horas no AVC sem oclusão de grande vaso e com tecido salvável aumentou o desfecho excelente, à custa de mais hemorragia sintomática."
+  avaliacao_pdf:
+
+- titulo: "Tenecteplase versus standard medical treatment for basilar artery occlusion within 24 h (TRACE-5)"
+  autores: "Xiong Y et al."
+  revista: Lancet
+  ano: 2026
+  doi: 10.1016/S0140-6736(25)02633-9
+  pubmed: 41655588
+  tema: Cerebrovascular
+  subtema: Trombólise intravenosa
+  resumo: "Tenecteplase em até 24 horas na oclusão da artéria basilar melhorou o desfecho funcional em relação ao tratamento padrão, com hemorragia sintomática e mortalidade semelhantes."
+  avaliacao_pdf:
+
+- titulo: "A Randomized Trial of Tenecteplase in Acute Central Retinal Artery Occlusion (TenCRAOS)"
+  autores: "Ryan SJ et al."
+  revista: N Engl J Med
+  ano: 2026
+  doi: 10.1056/NEJMoa2508515
+  pubmed: 41604638
+  tema: Cerebrovascular
+  subtema: Trombólise intravenosa
+  resumo: "Na oclusão aguda da artéria central da retina, tenecteplase em até 4,5 horas não melhorou a recuperação visual em 30 dias em relação à aspirina e trouxe preocupações de segurança."
+  avaliacao_pdf:
+
+- titulo: "Endovascular thrombectomy after large-vessel ischaemic stroke (HERMES)"
+  autores: "Goyal M et al."
+  revista: Lancet
+  ano: 2016
+  doi: 10.1016/S0140-6736(16)00163-X
+  pubmed: 26898852
+  tema: Cerebrovascular
+  subtema: Trombectomia mecânica
+  resumo: "Metanálise com dados individuais dos cinco ensaios de 2015: a trombectomia beneficia a maioria dos pacientes com oclusão proximal da circulação anterior, independentemente das características clínicas."
+  avaliacao_pdf:
+
+- titulo: "Thrombectomy for Stroke at 6 to 16 Hours with Selection by Perfusion Imaging (DEFUSE 3)"
+  autores: "Albers GW et al."
+  revista: N Engl J Med
+  ano: 2018
+  doi: 10.1056/NEJMoa1713973
+  pubmed: 29364767
+  tema: Cerebrovascular
+  subtema: Trombectomia mecânica
+  resumo: "Trombectomia de 6 a 16 horas, com seleção por perfusão, melhorou o desfecho funcional na oclusão proximal de ACM ou de ACI."
+  avaliacao_pdf:
+
+- titulo: "Endovascular Therapy for Acute Stroke with a Large Ischemic Region (RESCUE-Japan LIMIT)"
+  autores: "Yoshimura S et al."
+  revista: N Engl J Med
+  ano: 2022
+  doi: 10.1056/NEJMoa2118191
+  pubmed: 35138767
+  tema: Cerebrovascular
+  subtema: Trombectomia mecânica
+  resumo: "Primeiro ensaio positivo em infarto extenso: a trombectomia melhorou o desfecho funcional, com mais hemorragia intracraniana."
+  avaliacao_pdf:
+
+- titulo: "Trial of Endovascular Treatment of Acute Basilar-Artery Occlusion (ATTENTION)"
+  autores: "Tao C et al."
+  revista: N Engl J Med
+  ano: 2022
+  doi: 10.1056/NEJMoa2206317
+  pubmed: 36239644
+  tema: Cerebrovascular
+  subtema: Trombectomia mecânica
+  resumo: "Na oclusão da artéria basilar, trombectomia em até 12 horas melhorou o desfecho funcional em 90 dias, com complicações do procedimento e hemorragia intracraniana."
+  avaliacao_pdf:
+
+- titulo: "Trial of Thrombectomy 6 to 24 Hours after Stroke Due to Basilar-Artery Occlusion (BAOCHE)"
+  autores: "Jovin TG et al."
+  revista: N Engl J Med
+  ano: 2022
+  doi: 10.1056/NEJMoa2207576
+  pubmed: 36239645
+  tema: Cerebrovascular
+  subtema: Trombectomia mecânica
+  resumo: "Na oclusão basilar entre 6 e 24 horas, a trombectomia aumentou o bom desfecho funcional, com mais complicações do procedimento e hemorragias."
+  avaliacao_pdf:
+
+- titulo: "Trial of Endovascular Thrombectomy for Large Ischemic Strokes (SELECT2)"
+  autores: "Sarraj A et al."
+  revista: N Engl J Med
+  ano: 2023
+  doi: 10.1056/NEJMoa2214403
+  pubmed: 36762865
+  tema: Cerebrovascular
+  subtema: Trombectomia mecânica
+  resumo: "Em infartos extensos, a trombectomia melhorou o desfecho funcional em relação ao tratamento clínico, com mais complicações vasculares; hemorragias cerebrais foram pouco frequentes."
+  avaliacao_pdf:
+
+- titulo: "Endovascular thrombectomy plus medical care versus medical care alone for large ischaemic stroke: 1-year outcomes of the SELECT2 trial"
+  autores: "Sarraj A et al."
+  revista: Lancet
+  ano: 2024
+  doi: 10.1016/S0140-6736(24)00050-3
+  pubmed: 38346442
+  tema: Cerebrovascular
+  subtema: Trombectomia mecânica
+  resumo: "Seguimento de 1 ano do SELECT2: o benefício funcional da trombectomia no infarto extenso se manteve."
+  avaliacao_pdf:
+
+- titulo: "Trial of Endovascular Therapy for Acute Ischemic Stroke with Large Infarct (ANGEL-ASPECT)"
+  autores: "Huo X et al."
+  revista: N Engl J Med
+  ano: 2023
+  doi: 10.1056/NEJMoa2213379
+  pubmed: 36762852
+  tema: Cerebrovascular
+  subtema: Trombectomia mecânica
+  resumo: "Em infartos extensos, trombectomia em até 24 horas melhorou o desfecho em relação ao tratamento clínico, com mais hemorragia intracraniana."
+  avaliacao_pdf:
+
+- titulo: "Trial of Thrombectomy for Stroke with a Large Infarct of Unrestricted Size (LASTE)"
+  autores: "Costalat V et al."
+  revista: N Engl J Med
+  ano: 2024
+  doi: 10.1056/NEJMoa2314063
+  pubmed: 38718358
+  tema: Cerebrovascular
+  subtema: Trombectomia mecânica
+  resumo: "Em infartos extensos sem limite de tamanho, a trombectomia melhorou o desfecho funcional e reduziu a mortalidade, com mais hemorragia sintomática."
+  avaliacao_pdf:
+
+- titulo: "Endovascular Treatment of Stroke Due to Medium-Vessel Occlusion (ESCAPE-MeVO)"
+  autores: "Goyal M et al."
+  revista: N Engl J Med
+  ano: 2025
+  doi: 10.1056/NEJMoa2411668
+  pubmed: 39908448
+  tema: Cerebrovascular
+  subtema: Trombectomia mecânica
+  resumo: "Trombectomia em oclusão de vaso médio, em até 12 horas, não melhorou o desfecho em 90 dias em relação ao tratamento usual."
+  avaliacao_pdf:
+
+- titulo: "Endovascular Treatment for Stroke Due to Occlusion of Medium or Distal Vessels (DISTAL)"
+  autores: "Psychogios M et al."
+  revista: N Engl J Med
+  ano: 2025
+  doi: 10.1056/NEJMoa2408954
+  pubmed: 39908430
+  tema: Cerebrovascular
+  subtema: Trombectomia mecânica
+  resumo: "Trombectomia em oclusão de vaso médio ou distal, em até 24 horas, não reduziu a incapacidade nem a mortalidade em relação ao melhor tratamento clínico."
+  avaliacao_pdf:
+
+- titulo: "Mechanical Thrombectomy in Ischemic Stroke With a Medium or Distal Arterial Occlusion (DISCOUNT)"
+  autores: "Clarençon F et al."
+  revista: JAMA
+  ano: 2026
+  doi: 10.1001/jama.2026.8977
+  pubmed: 42485024
+  tema: Cerebrovascular
+  subtema: Trombectomia mecânica
+  resumo: "Trombectomia em oclusão de vaso médio ou distal não aumentou o bom desfecho em 3 meses e trouxe mais complicações hemorrágicas."
+  avaliacao_pdf:
+
+- titulo: "Endovascular Treatment of Medium-Vessel-Occlusion Strokes (ORIENTAL-MeVO)"
+  autores: "Hu W et al."
+  revista: N Engl J Med
+  ano: 2026
+  doi: 10.1056/NEJMoa2514120
+  pubmed: 42127389
+  tema: Cerebrovascular
+  subtema: Trombectomia mecânica
+  resumo: "Na oclusão de vaso médio com déficit moderado a grave, a trombectomia aumentou a independência funcional, com mais hemorragia sintomática; resultado contrário aos ensaios anteriores de vaso médio."
+  avaliacao_pdf:
+
+- titulo: "Mechanical Thrombectomy 24 to 72 Hours after Large-Vessel Ischemic Stroke (LATE-MT)"
+  autores: "Yang P et al."
+  revista: N Engl J Med
+  ano: 2026
+  doi: 10.1056/NEJMoa2609362
+  pubmed: 42929656
+  tema: Cerebrovascular
+  subtema: Trombectomia mecânica
+  resumo: "Trombectomia de 24 a 72 horas na oclusão de grande vaso anterior com tecido salvável melhorou o desfecho funcional, mas aumentou a hemorragia intracraniana e a mortalidade."
+  avaliacao_pdf:
+
+- titulo: "Trial of Endovascular Therapy for Mild Stroke with Large-Vessel Occlusion (MILD-MT)"
+  autores: "Liu J et al."
+  revista: N Engl J Med
+  ano: 2026
+  doi: 10.1056/NEJMoa2609149
+  pubmed: 42929671
+  tema: Cerebrovascular
+  subtema: Trombectomia mecânica
+  resumo: "No AVC leve por oclusão de grande vaso com tecido em risco na perfusão, trombectomia em até 24 horas melhorou o desfecho em 90 dias sem aumentar a hemorragia sintomática."
+  avaliacao_pdf:
+
+- titulo: "Intravenous Tenecteplase before Thrombectomy in Stroke (BRIDGE-TNK)"
+  autores: "Qiu Z et al."
+  revista: N Engl J Med
+  ano: 2025
+  doi: 10.1056/NEJMoa2503867
+  pubmed: 40396577
+  tema: Cerebrovascular
+  subtema: Terapias adjuvantes à reperfusão
+  resumo: "Na oclusão de grande vaso em até 4,5 horas, tenecteplase intravenosa antes da trombectomia aumentou a independência funcional em relação à trombectomia direta."
+  avaliacao_pdf:
+
+- titulo: "Intravenous Tenecteplase Prior to Endovascular Treatment for Ischemic Stroke at 4.5 to 24 Hours (TNK-PLUS)"
+  autores: "Xiong Y et al."
+  revista: JAMA
+  ano: 2026
+  doi: 10.1001/jama.2026.4292
+  pubmed: 42099212
+  tema: Cerebrovascular
+  subtema: Terapias adjuvantes à reperfusão
+  resumo: "De 4,5 a 24 horas, na oclusão proximal de ACM, tenecteplase intravenosa antes da trombectomia não melhorou o desfecho em relação à trombectomia isolada."
+  avaliacao_pdf:
+
+- titulo: "Intra-arterial Tenecteplase for Acute Stroke After Successful Endovascular Therapy (ANGEL-TNK)"
+  autores: "Miao Z et al."
+  revista: JAMA
+  ano: 2025
+  doi: 10.1001/jama.2025.10800
+  pubmed: 40616323
+  tema: Cerebrovascular
+  subtema: Terapias adjuvantes à reperfusão
+  resumo: "Tenecteplase intra-arterial após trombectomia bem-sucedida (4,5 a 24 horas) aumentou o desfecho neurológico excelente sem mais hemorragia; as análises secundárias não confirmaram o achado."
+  avaliacao_pdf:
+
+- titulo: "Intra-Arterial Tenecteplase Following Endovascular Reperfusion for Large Vessel Occlusion Acute Ischemic Stroke (POST-TNK)"
+  autores: "Huang J et al."
+  revista: JAMA
+  ano: 2025
+  doi: 10.1001/jama.2024.23466
+  pubmed: 39804681
+  tema: Cerebrovascular
+  subtema: Terapias adjuvantes à reperfusão
+  resumo: "Tenecteplase intra-arterial após reperfusão quase completa ou completa não aumentou a sobrevida sem incapacidade em 90 dias."
+  avaliacao_pdf:
+
+- titulo: "Adjunctive Intra-Arterial Alteplase After Successful Thrombectomy for Acute Ischemic Stroke (CHOICE-2)"
+  autores: "Renú A et al."
+  revista: JAMA
+  ano: 2026
+  doi: 10.1001/jama.2026.5164
+  pubmed: 42096239
+  tema: Cerebrovascular
+  subtema: Terapias adjuvantes à reperfusão
+  resumo: "Alteplase intra-arterial após trombectomia bem-sucedida aumentou o desfecho funcional excelente sem aumento significativo de hemorragia sintomática, mas com mortalidade maior."
+  avaliacao_pdf:
+
+- titulo: "Early Tirofiban Infusion after Intravenous Thrombolysis for Stroke (ASSET-IT)"
+  autores: "Tao C et al."
+  revista: N Engl J Med
+  ano: 2025
+  doi: 10.1056/NEJMoa2503678
+  pubmed: 40616232
+  tema: Cerebrovascular
+  subtema: Terapias adjuvantes à reperfusão
+  resumo: "Tirofiban precoce após trombólise em até 4,5 horas, no AVC não cardioembólico, aumentou o desfecho funcional excelente; a hemorragia intracraniana foi baixa, porém maior."
+  avaliacao_pdf:
+
+- titulo: "Intravenous Tirofiban After Tenecteplase in Acute Ischemic Stroke (INSTANT)"
+  autores: "Liu X et al."
+  revista: JAMA
+  ano: 2026
+  doi: 10.1001/jama.2026.5245
+  pubmed: 42100960
+  tema: Cerebrovascular
+  subtema: Terapias adjuvantes à reperfusão
+  resumo: "No AVC sem oclusão de grande ou médio vaso e com resposta inadequada à tenecteplase, tirofiban intravenoso adjuvante aumentou o desfecho excelente em 90 dias."
+  avaliacao_pdf:
+
+- titulo: "Efficacy and safety of tirofiban after successful endovascular reperfusion in acute ischaemic stroke (ATTRACTION) in China"
+  autores: "Huang H et al."
+  revista: Lancet
+  ano: 2026
+  doi: 10.1016/S0140-6736(26)00983-9
+  pubmed: 42341797
+  tema: Cerebrovascular
+  subtema: Terapias adjuvantes à reperfusão
+  resumo: "Tirofiban após reperfusão bem-sucedida na oclusão de grande vaso anterior aumentou a independência funcional; a hemorragia sintomática foi numericamente maior, sem diferença significativa."
+  avaliacao_pdf:
+
+- titulo: "Normobaric hyperoxia combined with endovascular treatment for acute ischaemic stroke in China (OPENS-2 trial)"
+  autores: "Li W et al."
+  revista: Lancet
+  ano: 2025
+  doi: 10.1016/S0140-6736(24)02809-5
+  pubmed: 39922675
+  tema: Cerebrovascular
+  subtema: Terapias adjuvantes à reperfusão
+  resumo: "Hiperóxia normobárica associada à trombectomia melhorou o desfecho funcional em 90 dias em relação à simulação, sem problemas de segurança."
+  avaliacao_pdf:
+
+- titulo: "Clopidogrel with aspirin in acute minor stroke or transient ischemic attack (CHANCE)"
+  autores: "Wang Y et al."
+  revista: N Engl J Med
+  ano: 2013
+  doi: 10.1056/NEJMoa1215340
+  pubmed: 23803136
+  tema: Cerebrovascular
+  subtema: Antiagregação na fase aguda
+  resumo: "No AIT ou AVC menor tratado em até 24 horas, clopidogrel com aspirina reduziu o AVC em 90 dias em relação à aspirina isolada, sem aumento de hemorragia."
+  avaliacao_pdf:
+
+- titulo: "Clopidogrel and Aspirin in Acute Ischemic Stroke and High-Risk TIA (POINT)"
+  autores: "Johnston SC et al."
+  revista: N Engl J Med
+  ano: 2018
+  doi: 10.1056/NEJMoa1800410
+  pubmed: 29766750
+  tema: Cerebrovascular
+  subtema: Antiagregação na fase aguda
+  resumo: "No AVC isquêmico menor ou AIT de alto risco, clopidogrel com aspirina reduziu eventos isquêmicos maiores, com mais hemorragia grave em 90 dias."
+  avaliacao_pdf:
+
+- titulo: "Ticagrelor and Aspirin or Aspirin Alone in Acute Ischemic Stroke or TIA (THALES)"
+  autores: "Johnston SC et al."
+  revista: N Engl J Med
+  ano: 2020
+  doi: 10.1056/NEJMoa1916870
+  pubmed: 32668111
+  tema: Cerebrovascular
+  subtema: Antiagregação na fase aguda
+  resumo: "No AVC leve a moderado (NIHSS ≤ 5) ou AIT, ticagrelor com aspirina reduziu AVC ou morte em 30 dias, sem diferença na incapacidade."
+  avaliacao_pdf:
+
+- titulo: "Ticagrelor versus Clopidogrel in CYP2C19 Loss-of-Function Carriers with Stroke or TIA (CHANCE-2)"
+  autores: "Wang Y et al."
+  revista: N Engl J Med
+  ano: 2021
+  doi: 10.1056/NEJMoa2111749
+  pubmed: 34708996
+  tema: Cerebrovascular
+  subtema: Antiagregação na fase aguda
+  resumo: "Em portadores de alelos de perda de função do CYP2C19 com AVC menor ou AIT, ticagrelor reduziu modestamente o AVC em 90 dias em relação ao clopidogrel."
+  avaliacao_pdf:
+
+- titulo: "Aspirin and clopidogrel compared with clopidogrel alone after recent ischaemic stroke or transient ischaemic attack in high-risk patients (MATCH)"
+  autores: "Diener HC et al."
+  revista: Lancet
+  ano: 2004
+  doi: 10.1016/S0140-6736(04)16721-4
+  pubmed: 15276392
+  tema: Cerebrovascular
+  subtema: Prevenção secundária
+  resumo: "Acrescentar aspirina ao clopidogrel após AVC ou AIT recente não reduziu significativamente os eventos vasculares e aumentou os sangramentos graves."
+  avaliacao_pdf:
+
+- titulo: "Effects of clopidogrel added to aspirin in patients with recent lacunar stroke (SPS3)"
+  autores: "Benavente OR et al."
+  revista: N Engl J Med
+  ano: 2012
+  doi: 10.1056/NEJMoa1204133
+  pubmed: 22931315
+  tema: Cerebrovascular
+  subtema: Prevenção secundária
+  resumo: "No AVC lacunar recente, clopidogrel associado à aspirina não reduziu a recorrência e aumentou sangramento e mortalidade."
+  avaliacao_pdf:
+
+- titulo: "High-dose atorvastatin after stroke or transient ischemic attack (SPARCL)"
+  autores: "Amarenco P et al."
+  revista: N Engl J Med
+  ano: 2006
+  doi: 10.1056/NEJMoa061894
+  pubmed: 16899775
+  tema: Cerebrovascular
+  subtema: Prevenção secundária
+  resumo: "Atorvastatina em dose alta após AVC ou AIT reduziu AVC e eventos cardiovasculares, com pequeno aumento de AVC hemorrágico."
+  avaliacao_pdf:
+
+- titulo: "A Comparison of Two LDL Cholesterol Targets after Ischemic Stroke (Treat Stroke to Target)"
+  autores: "Amarenco P et al."
+  revista: N Engl J Med
+  ano: 2020
+  doi: 10.1056/NEJMoa1910355
+  pubmed: 31738483
+  tema: Cerebrovascular
+  subtema: Prevenção secundária
+  resumo: "Após AVC isquêmico ou AIT com aterosclerose, a meta de LDL < 70 mg/dL reduziu eventos cardiovasculares em relação à meta de 90–110 mg/dL."
+  avaliacao_pdf:
+
+- titulo: "Patent Foramen Ovale Closure or Anticoagulation vs. Antiplatelets after Stroke (CLOSE)"
+  autores: "Mas JL et al."
+  revista: N Engl J Med
+  ano: 2017
+  doi: 10.1056/NEJMoa1705915
+  pubmed: 28902593
+  tema: Cerebrovascular
+  subtema: Prevenção secundária
+  resumo: "No AVC criptogênico atribuído ao FOP com aneurisma de septo ou shunt grande, o fechamento reduziu a recorrência em relação à antiagregação isolada."
+  avaliacao_pdf:
+
+- titulo: "Long-Term Outcomes of Patent Foramen Ovale Closure or Medical Therapy after Stroke (RESPECT)"
+  autores: "Saver JL et al."
+  revista: N Engl J Med
+  ano: 2017
+  doi: 10.1056/NEJMoa1610057
+  pubmed: 28902590
+  tema: Cerebrovascular
+  subtema: Prevenção secundária
+  resumo: "No seguimento prolongado, o fechamento do FOP reduziu a recorrência de AVC isquêmico criptogênico em relação ao tratamento clínico."
+  avaliacao_pdf:
+
+- titulo: "Patent Foramen Ovale Closure or Antiplatelet Therapy for Cryptogenic Stroke (REDUCE)"
+  autores: "Søndergaard L et al."
+  revista: N Engl J Med
+  ano: 2017
+  doi: 10.1056/NEJMoa1707404
+  pubmed: 28902580
+  tema: Cerebrovascular
+  subtema: Prevenção secundária
+  resumo: "Fechamento do FOP associado à antiagregação reduziu o AVC isquêmico, com mais complicações do dispositivo e fibrilação atrial."
+  avaliacao_pdf:
+
+- titulo: "Rivaroxaban for Stroke Prevention after Embolic Stroke of Undetermined Source (NAVIGATE ESUS)"
+  autores: "Hart RG et al."
+  revista: N Engl J Med
+  ano: 2018
+  doi: 10.1056/NEJMoa1802686
+  pubmed: 29766772
+  tema: Cerebrovascular
+  subtema: Prevenção secundária
+  resumo: "No AVC embólico de fonte indeterminada, rivaroxabana não foi superior à aspirina e aumentou o sangramento."
+  avaliacao_pdf:
+
+- titulo: "Dabigatran for Prevention of Stroke after Embolic Stroke of Undetermined Source (RE-SPECT ESUS)"
+  autores: "Diener HC et al."
+  revista: N Engl J Med
+  ano: 2019
+  doi: 10.1056/NEJMoa1813959
+  pubmed: 31091372
+  tema: Cerebrovascular
+  subtema: Prevenção secundária
+  resumo: "No AVC embólico de fonte indeterminada, dabigatrana não foi superior à aspirina na prevenção de recorrência."
+  avaliacao_pdf:
+
+- titulo: "Early versus Later Anticoagulation for Stroke with Atrial Fibrillation (ELAN)"
+  autores: "Fischer U et al."
+  revista: N Engl J Med
+  ano: 2023
+  doi: 10.1056/NEJMoa2303048
+  pubmed: 37222476
+  tema: Cerebrovascular
+  subtema: Prevenção secundária
+  resumo: "No AVC com fibrilação atrial, DOAC precoce versus tardio: a diferença em 30 dias variou de 2,8 pontos percentuais a menos a 0,5 a mais, apoiando a segurança do início precoce."
+  avaliacao_pdf:
+
+- titulo: "Dual Antiplatelet Treatment up to 72 Hours after Ischemic Stroke (INSPIRES)"
+  autores: "Gao Y et al."
+  revista: N Engl J Med
+  ano: 2023
+  doi: 10.1056/NEJMoa2309137
+  pubmed: 38157499
+  tema: Cerebrovascular
+  subtema: Prevenção secundária
+  resumo: "No AVC leve ou AIT de alto risco de causa aterosclerótica, clopidogrel com aspirina iniciado em até 72 horas reduziu novo AVC em 90 dias, com pequeno aumento de sangramento."
+  avaliacao_pdf:
+
+- titulo: "Long-term colchicine for the prevention of vascular recurrent events in non-cardioembolic stroke (CONVINCE)"
+  autores: "Kelly P et al."
+  revista: Lancet
+  ano: 2024
+  doi: 10.1016/S0140-6736(24)00968-1
+  pubmed: 38857611
+  tema: Cerebrovascular
+  subtema: Prevenção secundária
+  resumo: "Colchicina a longo prazo no AVC não cardioembólico não mostrou benefício significativo na análise principal, mas reforça o racional da terapia anti-inflamatória."
+  avaliacao_pdf:
+
+- titulo: "Asundexian for Secondary Stroke Prevention (OCEANIC-STROKE)"
+  autores: "Sharma M et al."
+  revista: N Engl J Med
+  ano: 2026
+  doi: 10.1056/NEJMoa2513880
+  pubmed: 41985132
+  tema: Cerebrovascular
+  subtema: Prevenção secundária
+  resumo: "No AVC não cardioembólico ou AIT de alto risco em antiagregação, asundexian (inibidor do fator XIa) reduziu AVC isquêmico e eventos cardiovasculares maiores, sem aumentar sangramento maior."
+  avaliacao_pdf:
+
+- titulo: "Rivaroxaban versus warfarin in nonvalvular atrial fibrillation (ROCKET AF)"
+  autores: "Patel MR et al."
+  revista: N Engl J Med
+  ano: 2011
+  doi: 10.1056/NEJMoa1009638
+  pubmed: 21830957
+  tema: Cerebrovascular
+  subtema: Fibrilação atrial
+  resumo: "Rivaroxabana foi não inferior à varfarina na prevenção de AVC ou embolia sistêmica, com menos sangramento intracraniano e fatal."
+  avaliacao_pdf:
+
+- titulo: "Apixaban versus warfarin in patients with atrial fibrillation (ARISTOTLE)"
+  autores: "Granger CB et al."
+  revista: N Engl J Med
+  ano: 2011
+  doi: 10.1056/NEJMoa1107039
+  pubmed: 21870978
+  tema: Cerebrovascular
+  subtema: Fibrilação atrial
+  resumo: "Apixabana foi superior à varfarina na prevenção de AVC ou embolia sistêmica, com menos sangramento e menor mortalidade."
+  avaliacao_pdf:
+
+- titulo: "Edoxaban versus warfarin in patients with atrial fibrillation (ENGAGE AF)"
+  autores: "Giugliano RP et al."
+  revista: N Engl J Med
+  ano: 2013
+  doi: 10.1056/NEJMoa1310907
+  pubmed: 24251359
+  tema: Cerebrovascular
+  subtema: Fibrilação atrial
+  resumo: "Edoxabana foi não inferior à varfarina na prevenção de AVC ou embolia sistêmica, com menos sangramento e menos morte cardiovascular."
+  avaliacao_pdf:
+
+- titulo: "Cryptogenic stroke and underlying atrial fibrillation (CRYSTAL AF)"
+  autores: "Sanna T et al."
+  revista: N Engl J Med
+  ano: 2014
+  doi: 10.1056/NEJMoa1313600
+  pubmed: 24963567
+  tema: Cerebrovascular
+  subtema: Fibrilação atrial
+  resumo: "Após AVC criptogênico, o monitor cardíaco implantável detectou mais fibrilação atrial que o seguimento convencional."
+  avaliacao_pdf:
+
+- titulo: "Beneficial effect of carotid endarterectomy in symptomatic patients with high-grade carotid stenosis (NASCET)"
+  autores: "Barnett HJM et al."
+  revista: N Engl J Med
+  ano: 1991
+  doi: 10.1056/NEJM199108153250701
+  pubmed: 1852179
+  tema: Cerebrovascular
+  subtema: Estenose carotídea e intracraniana
+  resumo: "Endarterectomia foi altamente benéfica em pacientes com AIT ou AVC não incapacitante recente e estenose carotídea ipsilateral de 70–99%."
+  avaliacao_pdf:
+
+- titulo: "Prevention of disabling and fatal strokes by successful carotid endarterectomy in patients without recent neurological symptoms (ACST)"
+  autores: "Halliday A et al."
+  revista: Lancet
+  ano: 2004
+  doi: 10.1016/S0140-6736(04)16146-1
+  pubmed: 15135594
+  tema: Cerebrovascular
+  subtema: Estenose carotídea e intracraniana
+  resumo: "Em assintomáticos com menos de 75 anos e estenose carotídea ≥ 70%, a endarterectomia imediata reduziu à metade o risco de AVC em 5 anos."
+  avaliacao_pdf:
+
+- titulo: "Stenting versus endarterectomy for treatment of carotid-artery stenosis (CREST)"
+  autores: "Brott TG et al."
+  revista: N Engl J Med
+  ano: 2010
+  doi: 10.1056/NEJMoa0912321
+  pubmed: 20505173
+  tema: Cerebrovascular
+  subtema: Estenose carotídea e intracraniana
+  resumo: "Stent e endarterectomia não diferiram no desfecho combinado de AVC, infarto ou morte; houve mais AVC periprocedimento com stent e mais infarto com cirurgia."
+  avaliacao_pdf:
+
+- titulo: "Comparison of warfarin and aspirin for symptomatic intracranial arterial stenosis (WASID)"
+  autores: "Chimowitz MI et al."
+  revista: N Engl J Med
+  ano: 2005
+  doi: 10.1056/NEJMoa043033
+  pubmed: 15800226
+  tema: Cerebrovascular
+  subtema: Estenose carotídea e intracraniana
+  resumo: "Na estenose intracraniana sintomática, varfarina não trouxe benefício em relação à aspirina e causou mais eventos adversos."
+  avaliacao_pdf:
+
+- titulo: "Stenting versus aggressive medical therapy for intracranial arterial stenosis (SAMMPRIS)"
+  autores: "Chimowitz MI et al."
+  revista: N Engl J Med
+  ano: 2011
+  doi: 10.1056/NEJMoa1105335
+  pubmed: 21899409
+  tema: Cerebrovascular
+  subtema: Estenose carotídea e intracraniana
+  resumo: "Na estenose intracraniana, o tratamento clínico agressivo foi superior à angioplastia com stent, pelo alto risco precoce de AVC após o procedimento."
+  avaliacao_pdf:
+
+- titulo: "Failure of extracranial-intracranial arterial bypass to reduce the risk of ischemic stroke (EC/IC Bypass)"
+  autores: "EC/IC Bypass Study Group"
+  revista: N Engl J Med
+  ano: 1985
+  doi: 10.1056/NEJM198511073131904
+  pubmed: 2865674
+  tema: Cerebrovascular
+  subtema: Estenose carotídea e intracraniana
+  resumo: "A anastomose extracraniana-intracraniana não reduziu o risco de AVC isquêmico."
+  avaliacao_pdf:
+
+- titulo: "Rapid blood-pressure lowering in patients with acute intracerebral hemorrhage (INTERACT2)"
+  autores: "Anderson CS et al."
+  revista: N Engl J Med
+  ano: 2013
+  doi: 10.1056/NEJMoa1214609
+  pubmed: 23713578
+  tema: Cerebrovascular
+  subtema: Hemorragia intracerebral
+  resumo: "Na HIC, a redução intensiva da pressão não reduziu significativamente morte ou incapacidade grave, mas a análise ordinal do mRS indicou melhor desfecho funcional."
+  avaliacao_pdf:
+
+- titulo: "The third Intensive Care Bundle with Blood Pressure Reduction in Acute Cerebral Haemorrhage Trial (INTERACT3)"
+  autores: "Ma L et al."
+  revista: Lancet
+  ano: 2023
+  doi: 10.1016/S0140-6736(23)00806-1
+  pubmed: 37245517
+  tema: Cerebrovascular
+  subtema: Hemorragia intracerebral
+  resumo: "Um pacote de cuidados com redução intensiva da pressão e protocolos de controle fisiológico nas primeiras horas melhorou o desfecho funcional na HIC."
+  avaliacao_pdf:
+
+- titulo: "Intensive Ambulance-Delivered Blood-Pressure Reduction in Hyperacute Stroke (INTERACT4)"
+  autores: "Li G et al."
+  revista: N Engl J Med
+  ano: 2024
+  doi: 10.1056/NEJMoa2314741
+  pubmed: 38752650
+  tema: Cerebrovascular
+  subtema: Hemorragia intracerebral
+  resumo: "Redução da pressão arterial na ambulância, em AVC ainda indiferenciado, não melhorou o desfecho funcional; 46,5% tiveram diagnóstico de AVC hemorrágico."
+  avaliacao_pdf:
+
+- titulo: "Effects of antiplatelet therapy after stroke due to intracerebral haemorrhage (RESTART)"
+  autores: "RESTART Collaboration"
+  revista: Lancet
+  ano: 2019
+  doi: 10.1016/S0140-6736(19)30840-2
+  pubmed: 31128924
+  tema: Cerebrovascular
+  subtema: Hemorragia intracerebral
+  resumo: "Reiniciar a antiagregação após HIC não aumentou de forma relevante o risco de nova hemorragia."
+  avaliacao_pdf:
+
+- titulo: "Efficacy and safety of minimally invasive surgery with thrombolysis in intracerebral haemorrhage evacuation (MISTIE III)"
+  autores: "Hanley DF et al."
+  revista: Lancet
+  ano: 2019
+  doi: 10.1016/S0140-6736(19)30195-3
+  pubmed: 30739747
+  tema: Cerebrovascular
+  subtema: Hemorragia intracerebral
+  resumo: "Cirurgia minimamente invasiva com trombólise não aumentou o bom desfecho em 1 ano na HIC moderada a grande."
+  avaliacao_pdf:
+
+- titulo: "Tranexamic acid for hyperacute primary IntraCerebral Haemorrhage (TICH-2)"
+  autores: "Sprigg N et al."
+  revista: Lancet
+  ano: 2018
+  doi: 10.1016/S0140-6736(18)31033-X
+  pubmed: 29778325
+  tema: Cerebrovascular
+  subtema: Hemorragia intracerebral
+  resumo: "Ácido tranexâmico não melhorou o desfecho funcional em 90 dias, apesar de menos mortes precoces e eventos adversos graves."
+  avaliacao_pdf:
+
+- titulo: "Platelet transfusion versus standard care after acute stroke due to spontaneous cerebral haemorrhage associated with antiplatelet therapy (PATCH)"
+  autores: "Baharoglu MI et al."
+  revista: Lancet
+  ano: 2016
+  doi: 10.1016/S0140-6736(16)30392-0
+  pubmed: 27178479
+  tema: Cerebrovascular
+  subtema: Hemorragia intracerebral
+  resumo: "Em pacientes com HIC em uso de antiagregante, a transfusão de plaquetas foi pior que o tratamento padrão e não deve ser recomendada."
+  avaliacao_pdf:
+
+- titulo: "Trial of Early Minimally Invasive Removal of Intracerebral Hemorrhage (ENRICH)"
+  autores: "Pradilla G et al."
+  revista: N Engl J Med
+  ano: 2024
+  doi: 10.1056/NEJMoa2308440
+  pubmed: 38598795
+  tema: Cerebrovascular
+  subtema: Hemorragia intracerebral
+  resumo: "Evacuação minimamente invasiva em até 24 horas melhorou o desfecho em 180 dias, efeito atribuído aos hematomas lobares."
+  avaliacao_pdf:
+
+- titulo: "Decompressive craniectomy plus best medical treatment versus best medical treatment alone for spontaneous severe deep supratentorial intracerebral haemorrhage (SWITCH)"
+  autores: "Beck J et al."
+  revista: Lancet
+  ano: 2024
+  doi: 10.1016/S0140-6736(24)00702-5
+  pubmed: 38761811
+  tema: Cerebrovascular
+  subtema: Hemorragia intracerebral
+  resumo: "Evidência fraca de benefício da craniectomia descompressiva na HIC profunda grave; os sobreviventes tiveram incapacidade grave nos dois grupos."
+  avaliacao_pdf:
+
+- titulo: "Recombinant factor VIIa versus placebo for spontaneous intracerebral haemorrhage within 2 h of symptom onset (FASTEST)"
+  autores: "Broderick JP et al."
+  revista: Lancet
+  ano: 2026
+  doi: 10.1016/S0140-6736(26)00097-8
+  pubmed: 41653933
+  tema: Cerebrovascular
+  subtema: Hemorragia intracerebral
+  resumo: "Fator VIIa recombinante em até 2 horas reduziu o crescimento do hematoma, mas não melhorou o desfecho e aumentou um pouco os eventos tromboembólicos."
+  avaliacao_pdf:
+
+- titulo: "Direct oral anticoagulants versus no anticoagulation for the prevention of stroke in survivors of intracerebral haemorrhage with atrial fibrillation (PRESTIGE-AF)"
+  autores: "Veltkamp R et al."
+  revista: Lancet
+  ano: 2025
+  doi: 10.1016/S0140-6736(25)00333-2
+  pubmed: 40023176
+  tema: Cerebrovascular
+  subtema: Hemorragia intracerebral
+  resumo: "Em sobreviventes de HIC com fibrilação atrial, DOACs preveniram AVC isquêmico, com aumento substancial de nova HIC."
+  avaliacao_pdf:
+
+- titulo: "Three Low-Dose Antihypertensive Agents in a Single Pill after Intracerebral Hemorrhage (TRIDENT)"
+  autores: "Anderson CS et al."
+  revista: N Engl J Med
+  ano: 2026
+  doi: 10.1056/NEJMoa2515043
+  pubmed: 42019018
+  tema: Cerebrovascular
+  subtema: Hemorragia intracerebral
+  resumo: "Após HIC, uma polipílula com três anti-hipertensivos em dose baixa reduziu a recorrência de AVC e os eventos cardiovasculares maiores em relação ao placebo."
+  avaliacao_pdf:
+
+- titulo: "Early decompressive surgery in malignant infarction of the middle cerebral artery (DECIMAL/DESTINY/HAMLET)"
+  autores: "Vahedi K et al."
+  revista: Lancet Neurol
+  ano: 2007
+  doi: 10.1016/S1474-4422(07)70036-4
+  pubmed: 17303527
+  tema: Cerebrovascular
+  subtema: Infarto maligno
+  resumo: "Análise conjunta de três ensaios: craniectomia descompressiva em até 48 horas no infarto maligno da ACM reduziu a mortalidade e aumentou o desfecho favorável."
+  avaliacao_pdf:
+
+- titulo: "Hemicraniectomy in older patients with extensive middle-cerebral-artery stroke (DESTINY II)"
+  autores: "Jüttler E et al."
+  revista: N Engl J Med
+  ano: 2014
+  doi: 10.1056/NEJMoa1311367
+  pubmed: 24645942
+  tema: Cerebrovascular
+  subtema: Infarto maligno
+  resumo: "Em pacientes com 61 anos ou mais, a hemicraniectomia aumentou a sobrevida sem incapacidade grave, mas a maioria dos sobreviventes dependia de ajuda."
+  avaliacao_pdf:
+
+- titulo: "Effect of oral nimodipine on cerebral infarction and outcome after subarachnoid haemorrhage: British aneurysm nimodipine trial (BRANT)"
+  autores: "Pickard JD et al."
+  revista: BMJ
+  ano: 1989
+  doi: 10.1136/bmj.298.6674.636
+  pubmed: 2496789
+  tema: Cerebrovascular
+  subtema: Hemorragia subaracnoide
+  resumo: "Nimodipino oral reduziu o infarto cerebral e melhorou o desfecho após hemorragia subaracnoide."
+  avaliacao_pdf:
+
+- titulo: "International Subarachnoid Aneurysm Trial (ISAT) of neurosurgical clipping versus endovascular coiling in 2143 patients with ruptured intracranial aneurysms"
+  autores: "Molyneux A et al."
+  revista: Lancet
+  ano: 2002
+  doi: 10.1016/s0140-6736(02)11314-6
+  pubmed: 12414200
+  tema: Cerebrovascular
+  subtema: Hemorragia subaracnoide
+  resumo: "Em aneurismas rotos tratáveis pelos dois métodos, a embolização resultou em mais sobrevida sem incapacidade em 1 ano que a clipagem."
+  avaliacao_pdf:
+
+- titulo: "Implementation of evidence-based treatment protocols to manage fever, hyperglycaemia, and swallowing dysfunction in acute stroke (QASC)"
+  autores: "Middleton S et al."
+  revista: Lancet
+  ano: 2011
+  doi: 10.1016/S0140-6736(11)61485-2
+  pubmed: 21996470
+  tema: Cerebrovascular
+  subtema: Cuidados gerais
+  resumo: "Protocolos iniciados pela enfermagem para febre, hiperglicemia e disfagia melhoraram o desfecho após a alta da unidade de AVC."
+  avaliacao_pdf:
+
+- titulo: "Effectiveness of intermittent pneumatic compression in reduction of risk of deep vein thrombosis in patients who have had a stroke (CLOTS 3)"
+  autores: "Dennis M et al."
+  revista: Lancet
+  ano: 2013
+  doi: 10.1016/S0140-6736(13)61050-8
+  pubmed: 23727163
+  tema: Cerebrovascular
+  subtema: Cuidados gerais
+  resumo: "Compressão pneumática intermitente reduziu a trombose venosa profunda em pacientes imóveis após AVC e possivelmente melhorou a sobrevida."
+  avaliacao_pdf:
+
+- titulo: "Efficacy and safety of very early mobilisation within 24 h of stroke onset (AVERT)"
+  autores: "AVERT Trial Collaboration group"
+  revista: Lancet
+  ano: 2015
+  doi: 10.1016/S0140-6736(15)60690-0
+  pubmed: 25892679
+  tema: Cerebrovascular
+  subtema: Cuidados gerais
+  resumo: "Mobilização muito precoce e em maior quantidade nas primeiras 24 horas reduziu a chance de desfecho favorável em 3 meses."
+  avaliacao_pdf:
+

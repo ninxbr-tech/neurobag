@@ -33,6 +33,10 @@
         if (show) shown++;
       });
       if (empty) empty.hidden = shown !== 0;
+      // Agrupamentos ([data-group]) somem quando não sobra item visível dentro deles
+      scope.querySelectorAll('[data-group]').forEach(function (g) {
+        g.hidden = !g.querySelector('[data-item]:not([hidden])');
+      });
     }
     if (search) search.addEventListener('input', apply);
     chips.forEach(function (chip) {

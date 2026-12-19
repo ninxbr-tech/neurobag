@@ -25,7 +25,7 @@ Tudo é editável direto pelo GitHub (botão ✏️ no arquivo), sem programar:
 | Seção | Arquivo de dados | PDFs em |
 |---|---|---|
 | Escalas | `_data/escalas.yml` | `assets/pdf/escalas/` |
-| Journal Club | `_data/journal_club.yml` | `assets/pdf/journal-club/` |
+| Journal Club | `_data/journal_club.yml` (ordem dos subtemas em `_data/journal_club_subtemas.yml`) | `assets/pdf/journal-club/` |
 | Provas | `_data/provas.yml` | `assets/pdf/provas/` |
 | Livros | `_data/livros.yml` | — |
 | Cultural | `_data/cultural.yml` | — |

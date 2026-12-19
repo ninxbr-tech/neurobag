@@ -152,6 +152,15 @@ dl.facts dd { margin: 0; color: var(--ink-list); }
   background: var(--chrome); color: var(--ink-nav); border: 1px solid transparent;
 }
 .chip[aria-pressed="true"] { background: var(--primary); color: #fff; }
+/* Journal Club: áreas e subtemas */
+.jc-area + .jc-area { margin-top: 48px; }
+.jc-area-title { font-size: 28px; line-height: 34px; font-weight: 500; padding-bottom: 8px; border-bottom: 2px solid var(--primary); }
+.jc-sub { margin-top: 32px; scroll-margin-top: 80px; }
+.jc-sub-title { font-size: 20px; line-height: 26px; font-weight: 600; color: var(--navy); margin-bottom: 16px; }
+.jc-count { font-size: 14px; font-weight: 400; color: var(--ink-meta); margin-left: 6px; }
+.jc-index { display: flex; flex-wrap: wrap; gap: 8px 16px; margin: 12px 0 8px; font-size: 14px; }
+.jc-index a { color: var(--primary); text-decoration: none; }
+.jc-index a:hover { text-decoration: underline; }
 .empty { padding: 40px; border-radius: var(--r-lg); background: var(--chrome); text-align: center; color: var(--ink-meta); }
 [hidden] { display: none !important; }
 
