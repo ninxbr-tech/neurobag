@@ -29,4 +29,31 @@ NB.add({
       return { titulo: 'Sonolência excessiva grave', detalhe: 'ESE 16–24' };
     }
 });
+NB.add({
+  id: 'stop-bang', nome: 'STOP-Bang', grupo: 'Sono',
+  sinonimos: 'apneia obstrutiva do sono AOS SAOS ronco questionário Chung',
+  descricao: 'Rastreio de apneia obstrutiva do sono (0–8). Marque cada item presente.',
+  ref: 'Chung F et al. Anesthesiology 2008;108:812-21. Estratificação: Chung F et al. Chest 2016;149:631-8. Versão brasileira: Fonseca LB et al. J Bras Pneumol 2016;42:266-72.',
+  itens: [
+    { tipo: 'titulo', label: 'STOP' },
+    { id: 's', tipo: 'check', label: 'S — Ronco alto (mais alto que a fala ou ouvido com a porta fechada)', pontos: 1 },
+    { id: 't', tipo: 'check', label: 'T — Cansaço, fadiga ou sonolência diurna frequente', pontos: 1 },
+    { id: 'o', tipo: 'check', label: 'O — Alguém observou paradas respiratórias durante o sono', pontos: 1 },
+    { id: 'p', tipo: 'check', label: 'P — Pressão alta (hipertensão tratada ou não)', pontos: 1 },
+    { tipo: 'titulo', label: 'Bang' },
+    { id: 'b', tipo: 'check', label: 'B — IMC > 35 kg/m²', pontos: 1 },
+    { id: 'a', tipo: 'check', label: 'A — Idade > 50 anos', pontos: 1 },
+    { id: 'n', tipo: 'check', label: 'N — Circunferência do pescoço > 40 cm', pontos: 1 },
+    { id: 'g', tipo: 'check', label: 'G — Sexo masculino', pontos: 1 }
+  ],
+  calcular: function (v) {
+    var stop = ['s', 't', 'o', 'p'].filter(function (k) { return v[k]; }).length;
+    var tot = stop + ['b', 'a', 'n', 'g'].filter(function (k) { return v[k]; }).length;
+    var alto = tot >= 5 || (stop >= 2 && (v.g || v.b || v.n));
+    var tit = alto ? 'Alto risco de AOS moderada a grave' : tot >= 3 ? 'Risco intermediário de AOS' : 'Baixo risco de AOS';
+    var det = 'Faixas: 0–2 baixo, 3–4 intermediário, 5–8 alto.' + (alto && tot < 5 ? ' Classificado como alto risco porque há STOP ≥ 2 associado a sexo masculino, IMC > 35 ou pescoço > 40 cm.' : '');
+    return { valor: tot, max: 8, titulo: tit, detalhe: det };
+  }
+});
+
 })();

@@ -144,4 +144,75 @@ NB.add({
   }
 });
 
+
+  /* PREVENT (AHA) — modelo base. Coeficientes: Khan SS et al. Circulation 2024;149:430-49, Tabela suplementar S12.
+     Conferidos com o exemplo do artigo (mulher de 50 anos: 10 anos 5,4/3,6/2,5%; 30 anos 31/20/19%). */
+  var COEF = {
+    'F10ascvd': [-3.819975, 0.719883, 0.0, 0.1176967, -0.151185, -0.0835358, 0.3592852, 0.8348585, 0.4831078, 0.4864619, 0.0397779, 0.2265309, -0.0592374, -0.0395762, 0.0844423, -0.0567839, 0.0325692, -0.1035985, -0.2417542, -0.0791142, -0.1671492, 0.0, 0.0, 0.0],
+    'M10ascvd': [-3.500655, 0.7099847, 0.0, 0.1658663, -0.1144285, -0.2837212, 0.3239977, 0.7189597, 0.3956973, 0.3690075, 0.0203619, 0.2036522, -0.0865581, -0.0322916, 0.114563, -0.0300005, 0.0232747, -0.0927024, -0.2018525, -0.0970527, -0.1217081, 0.0, 0.0, 0.0],
+    'F30ascvd': [-1.974074, 0.4669202, -0.0893118, 0.1256901, -0.1542255, -0.0018093, 0.322949, 0.6296707, 0.268292, 0.100106, 0.0499663, 0.1875292, 0.0152476, -0.0276123, 0.0736147, -0.0521962, 0.0316918, -0.1046101, -0.2727793, -0.1530907, -0.1299149, 0.0, 0.0, 0.0],
+    'M30ascvd': [-1.736444, 0.3994099, -0.0937484, 0.1744643, -0.120203, -0.0665117, 0.2753037, 0.4790257, 0.1782635, -0.0218789, 0.0602553, 0.1421182, 0.0135996, -0.0218265, 0.1013148, -0.0312619, 0.020673, -0.0920935, -0.2159947, -0.1548811, -0.0712547, 0.0, 0.0, 0.0],
+    'F10cvd': [-3.307728, 0.7939329, 0.0, 0.0305239, -0.1606857, -0.2394003, 0.3600781, 0.8667604, 0.5360739, 0.6045917, 0.0433769, 0.3151672, -0.1477655, -0.0663612, 0.1197879, -0.0819715, 0.0306769, -0.0946348, -0.27057, -0.078715, -0.1637806, 0.0, 0.0, 0.0],
+    'M10cvd': [-3.031168, 0.7688528, 0.0, 0.0736174, -0.0954431, -0.4347345, 0.3362658, 0.7692857, 0.4386871, 0.5378979, 0.0164827, 0.288879, -0.1337349, -0.0475924, 0.150273, -0.0517874, 0.0191169, -0.1049477, -0.2251948, -0.0895067, -0.1543702, 0.0, 0.0, 0.0],
+    'F30cvd': [-1.318827, 0.5503079, -0.0928369, 0.0409794, -0.1663306, -0.1628654, 0.3299505, 0.6793894, 0.3196112, 0.1857101, 0.0553528, 0.2894, -0.075688, -0.056367, 0.1071019, -0.0751438, 0.0301786, -0.0998776, -0.3206166, -0.1607862, -0.1450788, 0.0, 0.0, 0.0],
+    'M30cvd': [-1.148204, 0.4627309, -0.0984281, 0.0836088, -0.1029824, -0.2140352, 0.2904325, 0.5331276, 0.2141914, 0.1155556, 0.0603775, 0.232714, -0.0272112, -0.0384488, 0.134192, -0.0511759, 0.0165865, -0.1101437, -0.2585943, -0.1566406, -0.1166776, 0.0, 0.0, 0.0],
+    'F10hf': [-4.310409, 0.8998235, 0.0, 0.0, 0.0, -0.4559771, 0.3576505, 1.038346, 0.583916, 0.7451638, 0.0557087, 0.3534442, 0.0, -0.0981511, 0.0, 0.0, 0.0, -0.0946663, -0.3581041, -0.1159453, -0.1884289, -0.0072294, 0.2997706, -0.003878],
+    'M10hf': [-3.946391, 0.8972642, 0.0, 0.0, 0.0, -0.6811466, 0.3634461, 0.923776, 0.5023736, 0.6926917, 0.0251827, 0.2980922, 0.0, -0.0497731, 0.0, 0.0, 0.0, -0.1289201, -0.3040924, -0.1401688, -0.1797778, -0.0485841, 0.3726929, 0.0068126],
+    'F30hf': [-2.205379, 0.6254374, -0.0983038, 0.0, 0.0, -0.3919241, 0.3142295, 0.8330787, 0.3438651, 0.2981642, 0.0667159, 0.333921, 0.0, -0.0893177, 0.0, 0.0, 0.0, -0.0974299, -0.404855, -0.1982991, -0.1564215, 0.0594874, 0.2525536, -0.0035619],
+    'M30hf': [-1.95751, 0.5681541, -0.1048388, 0.0, 0.0, -0.4761564, 0.30324, 0.6840338, 0.2656273, 0.2541805, 0.0638923, 0.2583631, 0.0, -0.0391938, 0.0, 0.0, 0.0, -0.1269124, -0.3273572, -0.2043019, -0.1342618, 0.0833107, 0.26999, -0.0182831]
+  };
+  // ordem: k, age, age2, nhdl, hdl, sbpL, sbpH, dm, smk, egfrL, egfrH, htn, stat, htnSbp, statNhdl, ageNhdl, ageHdl, ageSbp, ageDm, ageSmk, ageEgfr, bmiL, bmiH, ageBmi
+
+  function prevent(c, x) {
+    var a = (x.age - 55) / 10, nh = (x.tc - x.hdl) * 0.02586 - 3.5, hd = (x.hdl * 0.02586 - 1.3) / 0.3;
+    var sL = (Math.min(x.sbp, 110) - 110) / 20, sH = (Math.max(x.sbp, 110) - 130) / 20;
+    var eL = (Math.min(x.egfr, 60) - 60) / -15, eH = (Math.max(x.egfr, 60) - 90) / -15;
+    var bL = (Math.min(x.bmi, 30) - 25) / 5, bH = (Math.max(x.bmi, 30) - 30) / 5;
+    var dm = x.dm ? 1 : 0, sm = x.smk ? 1 : 0, ht = x.htn ? 1 : 0, st = x.stat ? 1 : 0;
+    var t = [1, a, a * a, nh, hd, sL, sH, dm, sm, eL, eH, ht, st, ht * sH, st * nh, a * nh, a * hd, a * sH, a * dm, a * sm, a * eL, bL, bH, a * bH];
+    var lo = 0; for (var i = 0; i < t.length; i++) lo += c[i] * t[i];
+    return 100 * Math.exp(lo) / (1 + Math.exp(lo));
+  }
+
+NB.add({
+  id: 'prevent', nome: 'PREVENT (AHA)', grupo: 'Clínica e distúrbios metabólicos',
+  sinonimos: 'Predicting Risk of cardiovascular disease EVENTs risco cardiovascular AHA ASCVD insuficiência cardíaca 10 anos 30 anos',
+  descricao: 'Equações PREVENT da American Heart Association (modelo base): risco em 10 e 30 anos de DCV total, DCV aterosclerótica (ASCVD) e insuficiência cardíaca, para adultos de 30–79 anos sem DCV conhecida.',
+  ref: 'Khan SS et al. Development and Validation of the AHA PREVENT Equations. Circulation 2024;149:430-49 (doi:10.1161/CIRCULATIONAHA.123.067626). Calculadora oficial: professional.heart.org/prevent. Não inclui os modelos ampliados (UACR, HbA1c, índice de privação social).',
+  itens: [
+    { id: 'sexo', tipo: 'select', label: 'Sexo', opcoes: [['Feminino', 'F'], ['Masculino', 'M']], padrao: 'F' },
+    { id: 'age', tipo: 'numero', label: 'Idade', unidade: 'anos (30–79)', min: 30, max: 79, passo: 1 },
+    { id: 'tc', tipo: 'numero', label: 'Colesterol total', unidade: 'mg/dL (130–320)', min: 130, max: 320, passo: 1 },
+    { id: 'hdl', tipo: 'numero', label: 'HDL-colesterol', unidade: 'mg/dL (20–100)', min: 20, max: 100, passo: 1 },
+    { id: 'sbp', tipo: 'numero', label: 'Pressão arterial sistólica', unidade: 'mmHg (90–200)', min: 90, max: 200, passo: 1 },
+    { id: 'bmi', tipo: 'numero', label: 'IMC', unidade: 'kg/m² (18,5–39,9)', min: 18.5, max: 39.9, passo: 0.1 },
+    { id: 'egfr', tipo: 'numero', label: 'TFG estimada', unidade: 'mL/min/1,73 m² (15–140)', min: 15, max: 140, passo: 1 },
+    { id: 'dm', tipo: 'check', label: 'Diabetes' },
+    { id: 'smk', tipo: 'check', label: 'Tabagismo atual' },
+    { id: 'htn', tipo: 'check', label: 'Em uso de anti-hipertensivo' },
+    { id: 'stat', tipo: 'check', label: 'Em uso de estatina' }
+  ],
+  calcular: function (v) {
+    var lim = { age: [30, 79, 'Idade'], tc: [130, 320, 'Colesterol total'], hdl: [20, 100, 'HDL'], sbp: [90, 200, 'PAS'], bmi: [18.5, 39.9, 'IMC'], egfr: [15, 140, 'TFG'] };
+    var falta = [], fora = [];
+    Object.keys(lim).forEach(function (k) {
+      if (v[k] == null) falta.push(lim[k][2]);
+      else if (v[k] < lim[k][0] || v[k] > lim[k][1]) fora.push(lim[k][2] + ' (' + NB.fmt(lim[k][0], 1) + '–' + NB.fmt(lim[k][1], 1) + ')');
+    });
+    if (falta.length) return { valor: '—', incompleto: 'Preencha: ' + falta.join(', ') };
+    if (fora.length) return { valor: '—', incompleto: 'Fora da faixa validada: ' + fora.join(', ') };
+    var x = { age: v.age, tc: v.tc, hdl: v.hdl, sbp: v.sbp, bmi: v.bmi, egfr: v.egfr, dm: v.dm, smk: v.smk, htn: v.htn, stat: v.stat };
+    var s = v.sexo === 'M' ? 'M' : 'F', tem30 = v.age <= 59;
+    function r(h, o) { return prevent(COEF[s + h + o], x); }
+    function pc(n) { return NB.fmt(n, 1) + '%'; }
+    var cvd10 = r('10', 'cvd');
+    var linhas = [['DCV total', 'cvd'], ['DCV aterosclerótica (ASCVD)', 'ascvd'], ['Insuficiência cardíaca', 'hf']].map(function (o, i) {
+      return { cols: [o[0], pc(r('10', o[1])), tem30 ? pc(r('30', o[1])) : '—'], destaque: i === 0 };
+    });
+    return { valor: NB.fmt(cvd10, 1), unidade: '% em 10 anos (DCV total)', titulo: 'Risco de DCV total em 10 anos: ' + pc(cvd10),
+      detalhe: (tem30 ? '' : 'O risco em 30 anos só é estimado para idades de 30–59 anos. ') + 'A diretriz AHA/ACC 2025 de hipertensão usa risco PREVENT de DCV em 10 anos ≥ 7,5% para indicar tratamento farmacológico no estágio 1.',
+      html: NB.tabela(['Desfecho', '10 anos', '30 anos'], linhas) };
+  }
+});
+
 })();
