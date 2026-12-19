@@ -42,4 +42,25 @@ NB.add({
   }
 });
 
+NB.add({
+  id: 'cts6', nome: 'CTS-6 (Síndrome do Túnel do Carpo)', grupo: 'Neuromuscular',
+  sinonimos: 'Carpal Tunnel Syndrome-6 túnel do carpo mediano Graham',
+  descricao: 'Instrumento clínico de 6 itens para estimar a probabilidade de síndrome do túnel do carpo (0–26). Marque os achados presentes.',
+  ref: 'Graham B et al. J Hand Surg Am 2006;31:919-24. Graham B. J Bone Joint Surg Am 2008;90:2587-93.',
+  itens: [
+    { tipo: 'titulo', label: 'Sintomas e história' },
+    { tipo: 'check', label: 'Dormência predominantemente no território do nervo mediano (polegar, indicador, médio e/ou metade radial do anular)', pontos: 3.5 },
+    { tipo: 'check', label: 'Dormência noturna (acorda com dormência nas mãos)', pontos: 4 },
+    { tipo: 'titulo', label: 'Exame físico' },
+    { tipo: 'check', label: 'Atrofia e/ou fraqueza tenar', pontos: 5 },
+    { tipo: 'check', label: 'Teste de Phalen positivo', pontos: 5 },
+    { tipo: 'check', label: 'Perda da discriminação de dois pontos (> 5 mm) no território do mediano', pontos: 4.5 },
+    { tipo: 'check', label: 'Sinal de Tinel positivo no punho', pontos: 4 }
+  ],
+  interpretar: function (t) {
+    return t >= 12 ? { titulo: 'Alta probabilidade de síndrome do túnel do carpo', detalhe: 'CTS-6 ≥ 12.' }
+                   : { titulo: 'Probabilidade menor de síndrome do túnel do carpo', detalhe: 'CTS-6 < 12. A probabilidade aumenta progressivamente com o escore; considerar ENMG se dúvida diagnóstica.' };
+  }
+});
+
 })();

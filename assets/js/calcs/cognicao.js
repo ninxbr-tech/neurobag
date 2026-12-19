@@ -308,4 +308,27 @@ NB.add({
   }
 });
 
+NB.add({
+  id: 'barthel', nome: 'Índice de Barthel', grupo: 'Cognição e funcionalidade',
+  sinonimos: 'Barthel Index atividades básicas de vida diária ABVD funcionalidade AVC',
+  descricao: 'Grau de independência em 10 atividades básicas de vida diária (0–100).',
+  ref: 'Mahoney FI, Barthel DW. Md State Med J 1965;14:61-5. Faixas: Shah S et al. J Clin Epidemiol 1989;42:703-9. Versão brasileira: Minosso JSM et al. Acta Paul Enferm 2010;23:218-23.',
+  itens: [
+    { label: 'Alimentação', opcoes: [['Dependente', 0], ['Precisa de ajuda (cortar, passar manteiga) ou dieta modificada', 5], ['Independente', 10]] },
+    { label: 'Banho', opcoes: [['Dependente', 0], ['Independente (inclusive no chuveiro)', 5]] },
+    { label: 'Higiene pessoal (rosto, cabelo, dentes, barbear)', opcoes: [['Precisa de ajuda', 0], ['Independente', 5]] },
+    { label: 'Vestir-se', opcoes: [['Dependente', 0], ['Precisa de ajuda, mas faz cerca de metade sem ajuda', 5], ['Independente (inclusive botões, zíperes, cadarços)', 10]] },
+    { label: 'Evacuação', opcoes: [['Incontinente (ou precisa de enemas)', 0], ['Acidente ocasional', 5], ['Continente', 10]] },
+    { label: 'Micção', opcoes: [['Incontinente, ou cateterizado e incapaz de manejar sozinho', 0], ['Acidente ocasional', 5], ['Continente', 10]] },
+    { label: 'Uso do vaso sanitário', opcoes: [['Dependente', 0], ['Precisa de alguma ajuda, mas faz algo sozinho', 5], ['Independente (sentar, levantar, limpar-se, vestir-se)', 10]] },
+    { label: 'Transferência (cama ↔ cadeira)', opcoes: [['Incapaz; sem equilíbrio para sentar', 0], ['Grande ajuda (1–2 pessoas), mas consegue sentar', 5], ['Pequena ajuda (verbal ou física)', 10], ['Independente', 15]] },
+    { label: 'Mobilidade (superfícies planas)', opcoes: [['Imóvel ou < 50 m', 0], ['Independente em cadeira de rodas (inclusive esquinas), > 50 m', 5], ['Anda com ajuda de uma pessoa (verbal ou física), > 50 m', 10], ['Independente (pode usar dispositivo de auxílio), > 50 m', 15]] },
+    { label: 'Escadas', opcoes: [['Incapaz', 0], ['Precisa de ajuda (verbal, física ou para carregar o auxílio)', 5], ['Independente', 10]] }
+  ],
+  interpretar: function (t) {
+    var g = t === 100 ? 'Independente' : t >= 91 ? 'Dependência leve' : t >= 61 ? 'Dependência moderada' : t >= 21 ? 'Dependência grave' : 'Dependência total';
+    return { titulo: g, detalhe: 'Faixas (Shah et al., 1989): 0–20 total, 21–60 grave, 61–90 moderada, 91–99 leve, 100 independente.' };
+  }
+});
+
 })();

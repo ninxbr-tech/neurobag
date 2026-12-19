@@ -215,4 +215,57 @@ NB.add({
   }
 });
 
+NB.add({
+  id: 'cockcroft', nome: 'Clearance de creatinina (Cockcroft-Gault)', grupo: 'Clínica e distúrbios metabólicos',
+  sinonimos: 'Creatinine Clearance Cockcroft-Gault ClCr função renal ajuste de dose',
+  descricao: 'ClCr = (140 − idade) × peso ÷ (72 × creatinina) × 0,85 se mulher. Calcula com peso real, ideal e ajustado.',
+  ref: 'Cockcroft DW, Gault MH. Nephron 1976;16:31-41. Peso ideal: Devine BJ. Drug Intell Clin Pharm 1974;8:650-5. Peso ajustado = ideal + 0,4 × (real − ideal).',
+  itens: [
+    { id: 'sexo', tipo: 'select', label: 'Sexo', opcoes: [['Masculino', 'M'], ['Feminino', 'F']], padrao: 'M' },
+    { id: 'idade', tipo: 'numero', label: 'Idade', unidade: 'anos', min: 18, max: 120, passo: 1 },
+    { id: 'peso', tipo: 'numero', label: 'Peso', unidade: 'kg', min: 20, max: 300, passo: 0.1 },
+    { id: 'alt', tipo: 'numero', label: 'Altura (para peso ideal e ajustado)', unidade: 'cm', min: 100, max: 230, passo: 1 },
+    { id: 'cr', tipo: 'numero', label: 'Creatinina sérica', unidade: 'mg/dL', min: 0.1, max: 20, passo: 0.01 }
+  ],
+  calcular: function (v) {
+    if (!v.idade || !v.peso || !v.cr) return { valor: '—', incompleto: 'Informe idade, peso e creatinina' };
+    var f = v.sexo === 'F' ? 0.85 : 1;
+    function cg(p) { return (140 - v.idade) * p / (72 * v.cr) * f; }
+    var real = cg(v.peso), linhas = [{ cols: ['Peso real', NB.fmt(v.peso, 1) + ' kg', NB.fmt(real, 0) + ' mL/min'] }];
+    var sug = real, base = 'peso real', imc = null;
+    if (v.alt) {
+      var ideal = (v.sexo === 'F' ? 45.5 : 50) + 2.3 * (v.alt / 2.54 - 60);
+      var aj = ideal + 0.4 * (v.peso - ideal);
+      imc = v.peso / Math.pow(v.alt / 100, 2);
+      linhas.push({ cols: ['Peso ideal', NB.fmt(ideal, 1) + ' kg', NB.fmt(cg(ideal), 0) + ' mL/min'] });
+      linhas.push({ cols: ['Peso ajustado', NB.fmt(aj, 1) + ' kg', NB.fmt(cg(aj), 0) + ' mL/min'] });
+      if (imc >= 25) { sug = cg(aj); base = 'peso ajustado (IMC ≥ 25)'; linhas[2].destaque = true; }
+      else if (imc >= 18.5) { sug = cg(Math.min(ideal, v.peso)); base = 'menor entre peso ideal e real (IMC normal)'; linhas[v.peso < ideal ? 0 : 1].destaque = true; }
+      else { linhas[0].destaque = true; base = 'peso real (IMC < 18,5)'; }
+    } else linhas[0].destaque = true;
+    return { valor: NB.fmt(sug, 0), unidade: 'mL/min', titulo: 'ClCr estimado: ' + NB.fmt(sug, 0) + ' mL/min',
+      detalhe: 'Baseado no ' + base + (imc ? '; IMC ' + NB.fmt(imc, 1) + ' kg/m²' : '; informe a altura para peso ideal e ajustado') + '. Não há consenso sobre qual peso usar; siga a recomendação da bula ou do protocolo do fármaco. Pouco confiável com creatinina instável, extremos de massa muscular ou insuficiência renal aguda.',
+      html: NB.tabela(['Peso usado', 'Peso', 'ClCr'], linhas) };
+  }
+});
+
+NB.add({
+  id: 'child-pugh', nome: 'Child-Pugh', grupo: 'Clínica e distúrbios metabólicos',
+  sinonimos: 'Child-Pugh Turcotte cirrose hepatopatia classe A B C',
+  descricao: 'Gravidade da cirrose e prognóstico (5–15 pontos; classes A, B e C).',
+  ref: 'Child CG, Turcotte JG. Major Probl Clin Surg 1964;1:1-85. Pugh RN et al. Br J Surg 1973;60:646-9.',
+  itens: [
+    { label: 'Bilirrubina total', opcoes: [['< 2 mg/dL', 1], ['2–3 mg/dL', 2], ['> 3 mg/dL', 3]] },
+    { label: 'Albumina', opcoes: [['> 3,5 g/dL', 1], ['2,8–3,5 g/dL', 2], ['< 2,8 g/dL', 3]] },
+    { label: 'INR', opcoes: [['< 1,7', 1], ['1,7–2,3', 2], ['> 2,3', 3]] },
+    { label: 'Ascite', opcoes: [['Ausente', 1], ['Leve (ou controlada com diurético)', 2], ['Moderada a grave (ou refratária)', 3]] },
+    { label: 'Encefalopatia hepática', opcoes: [['Ausente', 1], ['Grau I–II (ou controlada com medicação)', 2], ['Grau III–IV (ou refratária)', 3]] }
+  ],
+  interpretar: function (t) {
+    var c = t <= 6 ? 'A' : t <= 9 ? 'B' : 'C';
+    var d = { A: 'Doença bem compensada', B: 'Comprometimento funcional significativo', C: 'Doença descompensada' }[c];
+    return { titulo: 'Child-Pugh classe ' + c, detalhe: d + '. Classes: A 5–6, B 7–9, C 10–15 pontos. Para priorização de transplante, preferir MELD.' };
+  }
+});
+
 })();

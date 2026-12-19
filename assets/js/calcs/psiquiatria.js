@@ -83,4 +83,43 @@ NB.add({
   }
 });
 
+NB.add({
+  id: 'bfcrs', nome: 'Escala de Catatonia de Bush-Francis (BFCRS)', grupo: 'Psiquiatria',
+  sinonimos: 'Bush-Francis Catatonia Rating Scale BFCSI catatonia lorazepam',
+  descricao: 'Avaliação da catatonia: 23 itens (0–69). Os 14 primeiros formam o instrumento de rastreio (BFCSI): positivo se ≥ 2 itens presentes. Itens 17–21 são pontuados como ausente (0) ou presente (3).',
+  ref: 'Bush G, Fink M, Petrides G, Dowling F, Francis A. Acta Psychiatr Scand 1996;93:129-36. As âncoras de gravidade aqui são resumidas; consulte a escala original para a definição de cada nível.',
+  itens: [
+    { id: 'b1', label: "1. Excitação", hint: "Hiperatividade extrema, agitação motora constante, aparentemente sem propósito; não atribuível a acatisia ou agitação dirigida.", opcoes: [["0 — Ausente", 0], ["1 — Leve / ocasional", 1], ["2 — Moderado / frequente", 2], ["3 — Grave / constante", 3]] },
+    { id: 'b2', label: "2. Imobilidade/estupor", hint: "Hipoatividade extrema, imobilidade, mínima resposta a estímulos.", opcoes: [["0 — Ausente", 0], ["1 — Leve / ocasional", 1], ["2 — Moderado / frequente", 2], ["3 — Grave / constante", 3]] },
+    { id: 'b3', label: "3. Mutismo", hint: "Sem resposta verbal ou resposta mínima.", opcoes: [["0 — Ausente", 0], ["1 — Leve / ocasional", 1], ["2 — Moderado / frequente", 2], ["3 — Grave / constante", 3]] },
+    { id: 'b4', label: "4. Olhar fixo", hint: "Olhar fixo, pouca ou nenhuma exploração visual do ambiente, piscar diminuído.", opcoes: [["0 — Ausente", 0], ["1 — Leve / ocasional", 1], ["2 — Moderado / frequente", 2], ["3 — Grave / constante", 3]] },
+    { id: 'b5', label: "5. Postura/catalepsia", hint: "Manutenção espontânea de postura(s), inclusive posturas comuns (p. ex., sentado ou em pé por longos períodos sem reagir).", opcoes: [["0 — Ausente", 0], ["1 — Leve / ocasional", 1], ["2 — Moderado / frequente", 2], ["3 — Grave / constante", 3]] },
+    { id: 'b6', label: "6. Caretas", hint: "Manutenção de expressões faciais estranhas.", opcoes: [["0 — Ausente", 0], ["1 — Leve / ocasional", 1], ["2 — Moderado / frequente", 2], ["3 — Grave / constante", 3]] },
+    { id: 'b7', label: "7. Ecopraxia/ecolalia", hint: "Imitação dos movimentos ou da fala do examinador.", opcoes: [["0 — Ausente", 0], ["1 — Leve / ocasional", 1], ["2 — Moderado / frequente", 2], ["3 — Grave / constante", 3]] },
+    { id: 'b8', label: "8. Estereotipia", hint: "Atividade motora repetitiva, sem finalidade (p. ex., mexer nos dedos, tocar-se repetidamente); a anormalidade é inerente ao ato, não à frequência.", opcoes: [["0 — Ausente", 0], ["1 — Leve / ocasional", 1], ["2 — Moderado / frequente", 2], ["3 — Grave / constante", 3]] },
+    { id: 'b9', label: "9. Maneirismos", hint: "Movimentos estranhos e intencionais (pular, andar na ponta dos pés, saudar quem passa, caricaturas exageradas de movimentos comuns).", opcoes: [["0 — Ausente", 0], ["1 — Leve / ocasional", 1], ["2 — Moderado / frequente", 2], ["3 — Grave / constante", 3]] },
+    { id: 'b10', label: "10. Verbigeração", hint: "Repetição de frases ou sentenças (como um disco arranhado).", opcoes: [["0 — Ausente", 0], ["1 — Leve / ocasional", 1], ["2 — Moderado / frequente", 2], ["3 — Grave / constante", 3]] },
+    { id: 'b11', label: "11. Rigidez", hint: "Manutenção de postura rígida apesar de esforços para mobilizar; excluir roda denteada ou tremor.", opcoes: [["0 — Ausente", 0], ["1 — Leve / ocasional", 1], ["2 — Moderado / frequente", 2], ["3 — Grave / constante", 3]] },
+    { id: 'b12', label: "12. Negativismo", hint: "Resistência aparentemente sem motivo a instruções ou tentativas de mobilização; faz o oposto do pedido.", opcoes: [["0 — Ausente", 0], ["1 — Leve / ocasional", 1], ["2 — Moderado / frequente", 2], ["3 — Grave / constante", 3]] },
+    { id: 'b13', label: "13. Flexibilidade cérea", hint: "Durante a mudança de postura, resistência inicial antes de permitir reposicionamento, como dobrar uma vela.", opcoes: [["0 — Ausente", 0], ["1 — Leve / ocasional", 1], ["2 — Moderado / frequente", 2], ["3 — Grave / constante", 3]] },
+    { id: 'b14', label: "14. Retraimento (recusa alimentar)", hint: "Recusa a comer, beber e/ou manter contato visual.", opcoes: [["0 — Ausente", 0], ["1 — Leve / ocasional", 1], ["2 — Moderado / frequente", 2], ["3 — Grave / constante", 3]] },
+    { id: 'b15', label: "15. Impulsividade", hint: "Envolve-se subitamente em comportamento inapropriado (p. ex., corre pelo corredor, grita, tira a roupa) sem provocação.", opcoes: [["0 — Ausente", 0], ["1 — Leve / ocasional", 1], ["2 — Moderado / frequente", 2], ["3 — Grave / constante", 3]] },
+    { id: 'b16', label: "16. Obediência automática", hint: "Cooperação exagerada com o pedido do examinador ou continuação espontânea do movimento pedido.", opcoes: [["0 — Ausente", 0], ["1 — Leve / ocasional", 1], ["2 — Moderado / frequente", 2], ["3 — Grave / constante", 3]] },
+    { id: 'b17', label: "17. Mitgehen", hint: "Elevação do braço como uma \"lâmpada de mesa articulada\" em resposta a leve pressão do dedo, apesar de instrução em contrário.", opcoes: [["Ausente", 0], ["Presente", 3]] },
+    { id: 'b18', label: "18. Gegenhalten", hint: "Resistência a movimento passivo proporcional à força do estímulo; parece mais automática do que voluntária.", opcoes: [["Ausente", 0], ["Presente", 3]] },
+    { id: 'b19', label: "19. Ambitendência", hint: "O paciente parece \"travado\" em movimento indeciso e hesitante.", opcoes: [["Ausente", 0], ["Presente", 3]] },
+    { id: 'b20', label: "20. Reflexo de preensão", hint: "Conforme o exame neurológico.", opcoes: [["Ausente", 0], ["Presente", 3]] },
+    { id: 'b21', label: "21. Perseveração", hint: "Retorna repetidamente ao mesmo tema ou persiste no mesmo movimento.", opcoes: [["Ausente", 0], ["Presente", 3]] },
+    { id: 'b22', label: "22. Combatividade", hint: "Geralmente de forma não dirigida, sem explicação posterior.", opcoes: [["0 — Ausente", 0], ["1 — Leve / ocasional", 1], ["2 — Moderado / frequente", 2], ["3 — Grave / constante", 3]] },
+    { id: 'b23', label: "23. Anormalidade autonômica", hint: "Temperatura, pressão arterial, frequência cardíaca ou respiratória anormais; diaforese.", opcoes: [["0 — Ausente", 0], ["1 — Leve / ocasional", 1], ["2 — Moderado / frequente", 2], ["3 — Grave / constante", 3]] }
+  ],
+  calcular: function (v) {
+    var tot = 0, n = 0, rast = 0;
+    for (var i = 1; i <= 23; i++) { var x = v['b' + i]; if (x != null) { tot += x; n++; if (i <= 14 && x > 0) rast++; } }
+    var det = 'Rastreio (itens 1–14): ' + rast + ' item(ns) presente(s) — ' + (rast >= 2 ? 'POSITIVO para catatonia.' : 'negativo (< 2 itens).') + ' O escore total (0–69) quantifica a gravidade e é usado para acompanhar a resposta ao tratamento (p. ex., teste com lorazepam).';
+    if (n < 23) return { valor: tot, max: 69, titulo: rast >= 2 ? 'Rastreio positivo para catatonia' : 'Avaliação em andamento', detalhe: det, incompleto: n + ' de 23 itens preenchidos' };
+    return { valor: tot, max: 69, titulo: rast >= 2 ? 'Rastreio positivo para catatonia' : 'Rastreio negativo para catatonia', detalhe: det };
+  }
+});
+
 })();

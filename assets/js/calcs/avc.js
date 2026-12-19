@@ -267,4 +267,30 @@ NB.add({
   }
 });
 
+NB.add({
+  id: 'abc2', nome: 'Volume do hematoma (ABC/2)', grupo: 'AVC e neurovascular',
+  sinonimos: 'ABC/2 volume hemorragia intracerebral hematoma Kothari',
+  descricao: 'Estimativa do volume da hemorragia intracerebral na TC: A × B × C ÷ 2 (cm → mL).',
+  ref: 'Kothari RU et al. Stroke 1996;27:1304-5. Volume ≥ 30 mL pontua no ICH Score (Hemphill JC 3rd et al. Stroke 2001;32:891-7).',
+  itens: [
+    { id: 'a', tipo: 'numero', label: 'A — maior diâmetro do hematoma (no corte de maior área)', unidade: 'cm', min: 0, max: 20, passo: 0.1 },
+    { id: 'b', tipo: 'numero', label: 'B — maior diâmetro perpendicular a A, no mesmo corte', unidade: 'cm', min: 0, max: 20, passo: 0.1 },
+    { id: 'modo', tipo: 'select', label: 'Como obter C (extensão craniocaudal)', opcoes: [['Contar cortes', 'cortes'], ['Informar C diretamente', 'direto']], padrao: 'cortes' },
+    { id: 'c', tipo: 'numero', label: 'C — extensão craniocaudal', unidade: 'cm', min: 0, max: 20, passo: 0.1, mostrarSe: function (v) { return v.modo === 'direto'; } },
+    { id: 'esp', tipo: 'numero', label: 'Espessura do corte', unidade: 'mm', min: 1, max: 10, passo: 0.5, padrao: 5, mostrarSe: function (v) { return v.modo !== 'direto'; } },
+    { id: 'n1', tipo: 'numero', label: 'Cortes com área ≥ 75% da maior área (contam 1)', unidade: 'cortes', min: 0, max: 60, passo: 1, mostrarSe: function (v) { return v.modo !== 'direto'; } },
+    { id: 'n2', tipo: 'numero', label: 'Cortes com área entre 25% e 75% (contam 0,5)', unidade: 'cortes', min: 0, max: 60, passo: 1, padrao: 0, mostrarSe: function (v) { return v.modo !== 'direto'; } }
+  ],
+  calcular: function (v) {
+    var c;
+    if (v.modo === 'direto') c = v.c;
+    else if (v.n1 != null && v.esp) c = (v.n1 + 0.5 * (v.n2 || 0)) * v.esp / 10;
+    if (!v.a || !v.b || !c) return { valor: '—', incompleto: 'Informe A, B e C' };
+    var vol = v.a * v.b * c / 2;
+    var tit = vol >= 60 ? 'Hematoma volumoso (≥ 60 mL)' : vol >= 30 ? 'Volume ≥ 30 mL' : 'Volume < 30 mL';
+    return { valor: NB.fmt(vol, 1), unidade: 'mL', titulo: tit,
+      detalhe: 'A ' + NB.fmt(v.a, 1) + ' × B ' + NB.fmt(v.b, 1) + ' × C ' + NB.fmt(c, 1) + ' cm ÷ 2. Volume ≥ 30 mL soma 1 ponto no ICH Score. Cortes com menos de 25% da maior área não são contados. A fórmula tende a superestimar hematomas irregulares (p. ex., associados a anticoagulação).' };
+  }
+});
+
 })();
