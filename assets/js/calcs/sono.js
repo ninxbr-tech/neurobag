@@ -9,8 +9,8 @@
   ];
 
 NB.add({
-    id: 'epworth', nome: 'Escala de Sonolência de Epworth', grupo: 'Sono',
-    descricao: 'Chance de cochilar em situações do dia a dia (0–24).',
+    id: 'epworth', nome: 'Epworth', grupo: 'Sono',
+    descricao: 'Escala de Sonolência de Epworth (ESE) — chance de cochilar em situações do dia a dia (0–24).',
     ref: 'Johns MW. Sleep 1991;14:540-5. Versão brasileira: Bertolazi AN et al. J Bras Pneumol 2009;35:877-83.',
     itens: [
       { label: '1. Sentado(a) e lendo', opcoes: EPW },

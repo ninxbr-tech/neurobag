@@ -2,14 +2,14 @@
 layout: page
 title: Escalas para impressão
 kicker: Ferramentas de consultório
-lead: Baixe e imprima os principais instrumentos de avaliação cognitiva, funcional e neurológica para usar durante a consulta.
+lead: Baixe e imprima os principais testes de avaliação cognitiva para usar durante a consulta, ou abra a calculadora correspondente.
 permalink: /escalas/
 ---
 {% assign itens = site.data.escalas %}
 {% assign cats = itens | map: "categoria" | uniq %}
 <div data-filter-scope>
   <div class="toolbar">
-    <input class="input input-search" type="search" placeholder="Buscar escala (ex.: MoCA, memória, AVC)…" data-search aria-label="Buscar escala">
+    <input class="input input-search" type="search" placeholder="Buscar escala (ex.: MoCA, memória)…" data-search aria-label="Buscar escala">
     <div class="chips" role="group" aria-label="Filtrar por categoria">
       <button class="chip" data-chip="" aria-pressed="true">Todas</button>
       {% for c in cats %}<button class="chip" data-chip="{{ c }}" aria-pressed="false">{{ c }}</button>{% endfor %}
@@ -41,6 +41,7 @@ permalink: /escalas/
         {% else %}
           <span class="btn btn-sm" aria-disabled="true">Em breve</span>
         {% endif %}
+        {% if e.calculadora %}<a class="btn btn-sm btn-outline" href="{{ '/calculadoras/' | relative_url }}#{{ e.calculadora }}">Calculadora</a>{% endif %}
         {% if e.link_oficial %}<a class="btn btn-sm btn-outline" href="{{ e.link_oficial }}" target="_blank" rel="noopener">Site oficial</a>{% endif %}
       </div>
     </article>
@@ -49,4 +50,3 @@ permalink: /escalas/
   <p class="empty" data-empty hidden>Nenhuma escala encontrada para esse filtro.</p>
 </div>
 
-<p class="notice" style="margin-top:40px"><strong>Direitos autorais.</strong> Alguns instrumentos (como MoCA e ACE-R) têm uso condicionado a licença ou registro junto aos autores. Verifique as condições antes de distribuir ou aplicar.</p>

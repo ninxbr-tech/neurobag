@@ -9,8 +9,8 @@
   ];
 
 NB.add({
-    id: 'pfeffer', nome: 'Questionário de Pfeffer (FAQ)', grupo: 'Cognição e funcionalidade',
-    descricao: 'Atividades instrumentais de vida diária, respondido pelo informante (0–30).',
+    id: 'pfeffer', nome: 'Pfeffer', grupo: 'Cognição e funcionalidade',
+    descricao: 'Questionário de Atividades Funcionais de Pfeffer (FAQ) — atividades instrumentais de vida diária, respondido pelo informante (0–30).',
     ref: 'Pfeffer RI et al. J Gerontol 1982;37:323-9. Pontos de corte variam na literatura; ≥ 5 é frequentemente usado no Brasil.',
     itens: [
       { label: '1. Manuseia o próprio dinheiro?', opcoes: PFEFFER },
@@ -50,6 +50,108 @@ NB.add({
 });
 
 function pts(n) { var o = []; for (var i = 0; i <= n; i++) o.push([String(i), i]); return o; }
+
+NB.add({
+  id: 'meem', nome: 'MEEM', grupo: 'Cognição e funcionalidade',
+  sinonimos: 'Mini-Exame do Estado Mental Mini-Mental MMSE Folstein',
+  descricao: 'Mini-Exame do Estado Mental — registre a pontuação de cada domínio (0–30) e compare com a referência por escolaridade.',
+  ref: 'Folstein MF et al. J Psychiatr Res 1975;12:189-98. Brucki SMD et al. Arq Neuropsiquiatr 2003;61:777-81. Bertolucci PHF et al. Arq Neuropsiquiatr 1994;52:1-7.',
+  ocultarPontos: true,
+  itens: [
+    { id: 'ot', label: 'Orientação temporal (dia da semana, dia do mês, mês, ano, hora aproximada)', opcoes: pts(5) },
+    { id: 'oe', label: 'Orientação espacial (local específico, instituição, bairro/rua, cidade, estado)', opcoes: pts(5) },
+    { id: 'mi', label: 'Memória imediata (3 palavras)', opcoes: pts(3) },
+    { id: 'ac', label: 'Atenção e cálculo (100 − 7 sucessivamente, 5 vezes)', opcoes: pts(5) },
+    { id: 'ev', label: 'Evocação (3 palavras)', opcoes: pts(3) },
+    { id: 'no', label: 'Nomeação (relógio e caneta)', opcoes: pts(2) },
+    { id: 're', label: 'Repetição ("Nem aqui, nem ali, nem lá")', opcoes: pts(1) },
+    { id: 'co', label: 'Comando de 3 estágios (pegue o papel com a mão direita, dobre ao meio e coloque no chão)', opcoes: pts(3) },
+    { id: 'le', label: 'Leitura ("Feche os olhos")', opcoes: pts(1) },
+    { id: 'es', label: 'Escrita de uma frase', opcoes: pts(1) },
+    { id: 'de', label: 'Cópia do desenho (pentágonos)', opcoes: pts(1) },
+    { id: 'esc', tipo: 'select', label: 'Escolaridade', opcoes: [['Analfabeto', 0], ['1 a 4 anos', 1], ['5 a 8 anos', 2], ['9 a 11 anos', 3], ['12 anos ou mais', 4]], padrao: 4 }
+  ],
+  calcular: function (v) {
+    var ids = ['ot', 'oe', 'mi', 'ac', 'ev', 'no', 're', 'co', 'le', 'es', 'de'], t = 0, n = 0;
+    ids.forEach(function (k) { if (v[k] != null) { t += v[k]; n++; } });
+    if (n < ids.length) return { valor: t, max: 30, incompleto: n + ' de ' + ids.length + ' domínios preenchidos' };
+    var e = Number(v.esc);
+    var brucki = [20, 25, 26.5, 28, 29][e];
+    var bert = [13, 18, 18, 18, 26][e];
+    var nomeEsc = ['analfabetos', '1–4 anos', '5–8 anos', '9–11 anos', '≥ 12 anos'][e];
+    var det = 'Referência (Brucki 2003, mediana para ' + nomeEsc + '): ' + String(brucki).replace('.', ',') + '. Corte de Bertolucci 1994: < ' + bert + (e === 0 ? ' (analfabetos)' : e === 4 ? ' (alta escolaridade)' : ' (baixa/média escolaridade)') + '.';
+    return t >= brucki ? { valor: t, max: 30, titulo: 'Dentro do esperado para a escolaridade', detalhe: det }
+      : { valor: t, max: 30, titulo: 'Abaixo do esperado para a escolaridade', detalhe: det + (t < bert ? ' Abaixo também do corte de Bertolucci.' : '') };
+  }
+});
+
+NB.add({
+  id: 'ace-r', nome: 'ACE-R', grupo: 'Cognição e funcionalidade',
+  sinonimos: "Addenbrooke's Cognitive Examination Revisado VLOM",
+  descricao: "Addenbrooke's Cognitive Examination – Revisado — some os subtotais dos cinco domínios da folha de aplicação (0–100).",
+  ref: 'Mioshi E et al. Int J Geriatr Psychiatry 2006;21:1078-85. Versão brasileira: Carvalho VA, Caramelli P. Dement Neuropsychol 2007;1:212-6.',
+  itens: [
+    { id: 'ao', tipo: 'numero', label: 'Atenção e orientação', unidade: '/ 18', min: 0, max: 18, passo: 1 },
+    { id: 'me', tipo: 'numero', label: 'Memória', unidade: '/ 26', min: 0, max: 26, passo: 1 },
+    { id: 'fl', tipo: 'numero', label: 'Fluência verbal', unidade: '/ 14', min: 0, max: 14, passo: 1 },
+    { id: 'li', tipo: 'numero', label: 'Linguagem', unidade: '/ 26', min: 0, max: 26, passo: 1 },
+    { id: 've', tipo: 'numero', label: 'Habilidades visuoespaciais', unidade: '/ 16', min: 0, max: 16, passo: 1 },
+    { tipo: 'titulo', label: 'Índice VLOM (opcional)', hint: 'Diferencia doença de Alzheimer de demência frontotemporal: (fluência + linguagem) ÷ (orientação + evocação tardia).' },
+    { id: 'ori', tipo: 'numero', label: 'Orientação (itens de orientação temporal e espacial)', unidade: '/ 10', min: 0, max: 10, passo: 1 },
+    { id: 'evo', tipo: 'numero', label: 'Evocação tardia (nome e endereço)', unidade: '/ 7', min: 0, max: 7, passo: 1 }
+  ],
+  calcular: function (v) {
+    var lim = { ao: 18, me: 26, fl: 14, li: 26, ve: 16 }, t = 0, n = 0, erro = '';
+    Object.keys(lim).forEach(function (k) { if (v[k] != null) { if (v[k] < 0 || v[k] > lim[k]) erro = 'Valor fora da faixa permitida.'; t += v[k]; n++; } });
+    if (erro) return { valor: '—', incompleto: erro };
+    if (n < 5) return { valor: t, max: 100, incompleto: n + ' de 5 domínios preenchidos' };
+    var tit = t <= 78 ? 'Sugere demência' : t < 88 ? 'Zona intermediária' : 'Dentro do esperado';
+    var det = t <= 78 ? 'ACE-R ≤ 78 (corte da versão brasileira para doença de Alzheimer leve).' : t < 88 ? 'Acima do corte brasileiro (78), mas abaixo do corte original (88). Interpretar com a escolaridade.' : 'ACE-R ≥ 88 (corte original).';
+    var html = '';
+    if (v.ori != null && v.evo != null && v.ori + v.evo > 0) {
+      var vlom = (v.fl + v.li) / (v.ori + v.evo);
+      var iv = vlom > 3.2 ? 'sugere doença de Alzheimer' : vlom < 2.2 ? 'sugere demência frontotemporal' : 'indeterminado';
+      det += ' VLOM = ' + NB.fmt(vlom, 2) + ' (' + iv + ').';
+    }
+    html = NB.tabela(['Domínio', 'Pontos'], [['Atenção e orientação', v.ao + '/18'], ['Memória', v.me + '/26'], ['Fluência', v.fl + '/14'], ['Linguagem', v.li + '/26'], ['Visuoespacial', v.ve + '/16']]);
+    return { valor: t, max: 100, titulo: tit, detalhe: det, html: html };
+  }
+});
+
+NB.add({
+  id: 'bbrc', nome: 'BBRC', grupo: 'Cognição e funcionalidade',
+  sinonimos: 'Bateria Breve de Rastreio Cognitivo figuras Nitrini memória tardia',
+  descricao: 'Bateria Breve de Rastreio Cognitivo (teste das 10 figuras) — registre cada subteste; a memória tardia é o principal parâmetro.',
+  ref: 'Nitrini R et al. Arq Neuropsiquiatr 1994;52:457-65. Nitrini R et al. J Int Neuropsychol Soc 2004;10:634-8. Fluência verbal: Brucki SMD et al. Arq Neuropsiquiatr 1997;55:56-61.',
+  itens: [
+    { id: 'nom', tipo: 'numero', label: 'Nomeação (percepção visual e nomeação)', unidade: '/ 10', min: 0, max: 10, passo: 1 },
+    { id: 'inc', tipo: 'numero', label: 'Memória incidental', unidade: '/ 10', min: 0, max: 10, passo: 1 },
+    { id: 'ime', tipo: 'numero', label: 'Memória imediata', unidade: '/ 10', min: 0, max: 10, passo: 1 },
+    { id: 'apr', tipo: 'numero', label: 'Aprendizado', unidade: '/ 10', min: 0, max: 10, passo: 1 },
+    { id: 'flu', tipo: 'numero', label: 'Fluência verbal (animais em 1 minuto)', unidade: 'animais', min: 0, max: 60, passo: 1 },
+    { id: 'rel', tipo: 'numero', label: 'Desenho do relógio (Sunderland)', unidade: '/ 10', min: 0, max: 10, passo: 1 },
+    { id: 'tar', tipo: 'numero', label: 'Memória tardia (5 minutos)', unidade: '/ 10', min: 0, max: 10, passo: 1 },
+    { id: 'rec', tipo: 'numero', label: 'Reconhecimento (acertos − intrusões)', unidade: '/ 10', min: 0, max: 10, passo: 1 },
+    { id: 'esc', tipo: 'select', label: 'Escolaridade', opcoes: [['Menos de 8 anos', 0], ['8 anos ou mais', 1]], padrao: 1 }
+  ],
+  calcular: function (v) {
+    if (v.tar == null) return { valor: '—', incompleto: 'Informe ao menos a memória tardia' };
+    var alta = v.esc === '1';
+    var corteFlu = alta ? 13 : 9;
+    function cel(x, u) { return x == null ? '—' : x + (u || ''); }
+    var linhas = [
+      ['Nomeação', cel(v.nom, '/10'), ''], ['Memória incidental', cel(v.inc, '/10'), ''], ['Memória imediata', cel(v.ime, '/10'), ''],
+      ['Aprendizado', cel(v.apr, '/10'), ''],
+      { cols: ['Fluência verbal', cel(v.flu), v.flu == null ? '' : v.flu < corteFlu ? 'Alterada (< ' + corteFlu + ')' : 'Normal'], destaque: v.flu != null && v.flu < corteFlu },
+      ['Desenho do relógio', cel(v.rel, '/10'), ''],
+      { cols: ['Memória tardia', cel(v.tar, '/10'), v.tar <= 5 ? 'Alterada (≤ 5)' : 'Normal'], destaque: v.tar <= 5 },
+      ['Reconhecimento', cel(v.rec, '/10'), '']
+    ];
+    var html = NB.tabela(['Subteste', 'Resultado', 'Interpretação'], linhas);
+    return v.tar <= 5 ? { valor: v.tar, max: 10, titulo: 'Memória tardia alterada', detalhe: 'Memória tardia ≤ 5 sugere comprometimento da memória episódica.', html: html }
+      : { valor: v.tar, max: 10, titulo: 'Memória tardia preservada', detalhe: 'Memória tardia ≥ 6.', html: html };
+  }
+});
 
 NB.add({
   id: 'moca', nome: 'MoCA', grupo: 'Cognição e funcionalidade',
