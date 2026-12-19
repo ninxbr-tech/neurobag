@@ -3615,3 +3615,667 @@
   subtema: "Outras cefaleias e neuralgia do trigêmeo"
   resumo: "Pequeno ensaio multicêntrico: fosfenitoína IV aliviou de forma rápida e bem tolerada as exacerbações agudas da neuralgia do trigêmeo; resultado preliminar."
   avaliacao_pdf:
+
+# ---------------------------------------------------------------------------
+# EPILEPSIA — ensaios clínicos por subtema
+# ---------------------------------------------------------------------------
+
+- titulo: "Comparison of carbamazepine, phenobarbital, phenytoin, and primidone in partial and secondarily generalized tonic-clonic seizures (VA 118)"
+  autores: "Mattson RH et al."
+  revista: N Engl J Med
+  ano: 1985
+  doi: 10.1056/NEJM198507183130303
+  pubmed: 3925335
+  tema: Epilepsia
+  subtema: "Escolha do fármaco anticrise"
+  resumo: "Ensaio cooperativo do VA: carbamazepina e fenitoína tiveram o maior sucesso global; a primidona foi a menos tolerada. Base para carbamazepina e fenitoína como primeira escolha."
+  avaliacao_pdf:
+
+- titulo: "A comparison of valproate with carbamazepine for the treatment of complex partial seizures and secondarily generalized tonic-clonic seizures in adults (VA 264)"
+  autores: "Mattson RH et al."
+  revista: N Engl J Med
+  ano: 1992
+  doi: 10.1056/NEJM199209103271104
+  pubmed: 1298221
+  tema: Epilepsia
+  subtema: "Escolha do fármaco anticrise"
+  resumo: "Valproato foi tão eficaz quanto a carbamazepina nas crises tônico-clônicas, mas a carbamazepina controlou melhor as crises focais e teve menos efeitos adversos a longo prazo."
+  avaliacao_pdf:
+
+- titulo: "Double-blind comparison of lamotrigine and carbamazepine in newly diagnosed epilepsy"
+  autores: "Brodie MJ et al."
+  revista: Lancet
+  ano: 1995
+  doi: 10.1016/s0140-6736(95)90581-2
+  pubmed: 7710545
+  tema: Epilepsia
+  subtema: "Escolha do fármaco anticrise"
+  resumo: "Na epilepsia recém-diagnosticada, lamotrigina e carbamazepina tiveram eficácia semelhante, mas a lamotrigina foi mais bem tolerada e mais pacientes completaram o estudo."
+  avaliacao_pdf:
+
+- titulo: "New onset geriatric epilepsy (VA 428)"
+  autores: "Rowan AJ et al."
+  revista: Neurology
+  ano: 2005
+  doi: 10.1212/01.WNL.0000167384.68207.3E
+  pubmed: 15955935
+  tema: Epilepsia
+  subtema: "Escolha do fármaco anticrise"
+  resumo: "Na epilepsia de início no idoso, lamotrigina e gabapentina foram mais bem toleradas que a carbamazepina, com controle de crises semelhante."
+  avaliacao_pdf:
+
+- titulo: "Comparison of levetiracetam and controlled-release carbamazepine in newly diagnosed epilepsy"
+  autores: "Brodie MJ et al."
+  revista: Neurology
+  ano: 2007
+  doi: 10.1212/01.wnl.0000252941.50833.4a
+  pubmed: 17283312
+  tema: Epilepsia
+  subtema: "Escolha do fármaco anticrise"
+  resumo: "Na epilepsia recém-diagnosticada, levetiracetam e carbamazepina de liberação controlada tiveram taxas equivalentes de controle de crises."
+  avaliacao_pdf:
+
+- titulo: "The SANAD study of effectiveness of carbamazepine, gabapentin, lamotrigine, oxcarbazepine, or topiramate for treatment of partial epilepsy"
+  autores: "Marson AG et al."
+  revista: Lancet
+  ano: 2007
+  doi: 10.1016/S0140-6736(07)60460-7
+  pubmed: 17382827
+  tema: Epilepsia
+  subtema: "Escolha do fármaco anticrise"
+  resumo: "Ensaio pragmático na epilepsia focal: lamotrigina foi superior à carbamazepina no tempo até a falha do tratamento, sobretudo por melhor tolerabilidade."
+  avaliacao_pdf:
+
+- titulo: "The SANAD study of effectiveness of valproate, lamotrigine, or topiramate for generalised and unclassifiable epilepsy"
+  autores: "Marson AG et al."
+  revista: Lancet
+  ano: 2007
+  doi: 10.1016/S0140-6736(07)60461-9
+  pubmed: 17382828
+  tema: Epilepsia
+  subtema: "Escolha do fármaco anticrise"
+  resumo: "Na epilepsia generalizada ou não classificada, valproato foi mais eficaz que a lamotrigina e mais bem tolerado que o topiramato; os riscos na gestação devem ser considerados."
+  avaliacao_pdf:
+
+- titulo: "Ethosuximide, valproic acid, and lamotrigine in childhood absence epilepsy"
+  autores: "Glauser TA et al."
+  revista: N Engl J Med
+  ano: 2010
+  doi: 10.1056/NEJMoa0902014
+  pubmed: 20200383
+  tema: Epilepsia
+  subtema: "Escolha do fármaco anticrise"
+  resumo: "Na epilepsia de ausência infantil, etossuximida e valproato foram mais eficazes que a lamotrigina, e a etossuximida teve menos efeitos sobre a atenção."
+  avaliacao_pdf:
+
+- titulo: "Efficacy, safety, and tolerability of lacosamide monotherapy versus controlled-release carbamazepine in patients with newly diagnosed epilepsy"
+  autores: "Baulac M et al."
+  revista: Lancet Neurol
+  ano: 2017
+  doi: 10.1016/S1474-4422(16)30292-7
+  pubmed: 27889312
+  tema: Epilepsia
+  subtema: "Escolha do fármaco anticrise"
+  resumo: "Lacosamida foi não inferior à carbamazepina de liberação controlada como monoterapia na epilepsia recém-diagnosticada, com menos abandono por efeitos adversos."
+  avaliacao_pdf:
+
+- titulo: "The SANAD II study of levetiracetam, zonisamide, or lamotrigine for newly diagnosed focal epilepsy"
+  autores: "Marson A et al."
+  revista: Lancet
+  ano: 2021
+  doi: 10.1016/S0140-6736(21)00247-6
+  pubmed: 33838757
+  tema: Epilepsia
+  subtema: "Escolha do fármaco anticrise"
+  resumo: "Na epilepsia focal recém-diagnosticada, levetiracetam e zonisamida não foram não inferiores à lamotrigina, que deve seguir como primeira linha."
+  avaliacao_pdf:
+
+- titulo: "The SANAD II study of valproate versus levetiracetam for newly diagnosed generalised and unclassifiable epilepsy"
+  autores: "Marson A et al."
+  revista: Lancet
+  ano: 2021
+  doi: 10.1016/S0140-6736(21)00246-4
+  pubmed: 33838758
+  tema: Epilepsia
+  subtema: "Escolha do fármaco anticrise"
+  resumo: "Na epilepsia generalizada, levetiracetam não foi não inferior ao valproato; o resultado informa a discussão de risco e benefício em mulheres em idade fértil."
+  avaliacao_pdf:
+
+- titulo: "Early identification of refractory epilepsy"
+  autores: "Kwan P et al."
+  revista: N Engl J Med
+  ano: 2000
+  doi: 10.1056/NEJM200002033420503
+  pubmed: 10660394
+  tema: Epilepsia
+  subtema: "Escolha do fármaco anticrise"
+  resumo: "Coorte prospectiva, não ensaio randomizado: 47% ficaram sem crises com o primeiro fármaco, mas, após falha por ineficácia, só 11% responderam aos seguintes; base do conceito de farmacorresistência."
+  avaliacao_pdf:
+
+- titulo: "Safety and efficacy of adjunctive cenobamate (YKP3089) in patients with uncontrolled focal seizures (C017)"
+  autores: "Krauss GL et al."
+  revista: Lancet Neurol
+  ano: 2020
+  doi: 10.1016/S1474-4422(19)30399-0
+  pubmed: 31734103
+  tema: Epilepsia
+  subtema: "Novos fármacos na epilepsia focal"
+  resumo: "Cenobamato adjuvante reduziu a frequência de crises focais de forma dependente da dose, com taxas de controle total incomuns entre os fármacos novos; os efeitos adversos foram maiores na dose mais alta."
+  avaliacao_pdf:
+
+- titulo: "Efficacy and Safety of XEN1101, a Novel Potassium Channel Opener, in Adults With Focal Epilepsy (X-TOLE)"
+  autores: "French JA et al."
+  revista: JAMA Neurol
+  ano: 2023
+  doi: 10.1001/jamaneurol.2023.3542
+  pubmed: 37812429
+  tema: Epilepsia
+  subtema: "Novos fármacos na epilepsia focal"
+  resumo: "Fase 2b: o abridor de canais de potássio KV7 XEN1101 (azetukalner) reduziu as crises focais de forma dependente da dose."
+  avaliacao_pdf:
+
+- titulo: "Azetukalner in Adults With Focal Seizures (X-TOLE2)"
+  autores: "French JA et al."
+  revista: JAMA Neurol
+  ano: 2026
+  doi: 10.1001/jamaneurol.2026.4141
+  pubmed: 43002431
+  tema: Epilepsia
+  subtema: "Novos fármacos na epilepsia focal"
+  resumo: "Fase 3: azetukalner sem titulação reduziu a mediana de crises focais em 34,5% e 53,2% (contra 10,4% com placebo) em pacientes farmacorresistentes."
+  avaliacao_pdf:
+
+- titulo: "Randomized clinical trial on the efficacy of antiepileptic drugs in reducing the risk of relapse after a first unprovoked tonic-clonic seizure (FIRST)"
+  autores: "First Seizure Trial Group"
+  revista: Neurology
+  ano: 1993
+  doi: 10.1212/wnl.43.3_part_1.478
+  pubmed: 8450987
+  tema: Epilepsia
+  subtema: "Primeira crise e retirada da medicação"
+  resumo: "Tratar a primeira crise tônico-clônica não provocada reduziu o risco de recorrência em 2 anos de 51% para 25%."
+  avaliacao_pdf:
+
+- titulo: "Immediate versus deferred antiepileptic drug treatment for early epilepsy and single seizures (MESS)"
+  autores: "Marson A et al."
+  revista: Lancet
+  ano: 2005
+  doi: 10.1016/S0140-6736(05)66694-9
+  pubmed: 15950714
+  tema: Epilepsia
+  subtema: "Primeira crise e retirada da medicação"
+  resumo: "Tratamento imediato reduziu as crises nos 1 a 2 anos seguintes, mas não alterou a remissão a longo prazo em pacientes com crise única ou crises infrequentes."
+  avaliacao_pdf:
+
+- titulo: "Randomised study of antiepileptic drug withdrawal in patients in remission (MRC)"
+  autores: "Medical Research Council Antiepileptic Drug Withdrawal Study Group"
+  revista: Lancet
+  ano: 1991
+  doi: 
+  pubmed: 1673736
+  tema: Epilepsia
+  subtema: "Primeira crise e retirada da medicação"
+  resumo: "Em pacientes sem crises por pelo menos 2 anos, a retirada lenta da medicação aumentou a recorrência em 2 anos (59% vs 78% sem crises); o risco foi maior com mais de um fármaco e história de crises tônico-clônicas."
+  avaliacao_pdf:
+
+- titulo: "Consequences of antiepileptic drug withdrawal (Akershus Study)"
+  autores: "Lossius MI et al."
+  revista: Epilepsia
+  ano: 2008
+  doi: 10.1111/j.1528-1167.2007.01323.x
+  pubmed: 17888074
+  tema: Epilepsia
+  subtema: "Primeira crise e retirada da medicação"
+  resumo: "Ensaio duplo-cego: a retirada da monoterapia após 2 anos sem crises melhorou o desempenho neuropsicológico, com risco relativo de recorrência de 2,46 em 12 meses, não significativo."
+  avaliacao_pdf:
+
+- titulo: "A comparison of four treatments for generalized convulsive status epilepticus"
+  autores: "Treiman DM et al."
+  revista: N Engl J Med
+  ano: 1998
+  doi: 10.1056/NEJM199809173391202
+  pubmed: 9738086
+  tema: Epilepsia
+  subtema: "Estado de mal epiléptico"
+  resumo: "Como tratamento inicial do estado de mal convulsivo, lorazepam foi mais eficaz que a fenitoína e mais fácil de usar que fenobarbital ou diazepam com fenitoína."
+  avaliacao_pdf:
+
+- titulo: "A comparison of lorazepam, diazepam, and placebo for the treatment of out-of-hospital status epilepticus"
+  autores: "Alldredge BK et al."
+  revista: N Engl J Med
+  ano: 2001
+  doi: 10.1056/NEJMoa002141
+  pubmed: 11547716
+  tema: Epilepsia
+  subtema: "Estado de mal epiléptico"
+  resumo: "Benzodiazepínicos aplicados por paramédicos foram seguros e eficazes no estado de mal fora do hospital, com tendência favorável ao lorazepam sobre o diazepam."
+  avaliacao_pdf:
+
+- titulo: "Safety and efficacy of buccal midazolam versus rectal diazepam for emergency treatment of seizures in children"
+  autores: "McIntyre J et al."
+  revista: Lancet
+  ano: 2005
+  doi: 10.1016/S0140-6736(05)66909-7
+  pubmed: 16023510
+  tema: Epilepsia
+  subtema: "Estado de mal epiléptico"
+  resumo: "Em crianças com crises agudas, midazolam bucal foi mais eficaz que diazepam retal, sem aumento de depressão respiratória."
+  avaliacao_pdf:
+
+- titulo: "Intramuscular versus intravenous therapy for prehospital status epilepticus (RAMPART)"
+  autores: "Silbergleit R et al."
+  revista: N Engl J Med
+  ano: 2012
+  doi: 10.1056/NEJMoa1107494
+  pubmed: 22335736
+  tema: Epilepsia
+  subtema: "Estado de mal epiléptico"
+  resumo: "No atendimento pré-hospitalar, midazolam intramuscular foi pelo menos tão seguro e eficaz quanto lorazepam intravenoso para interromper o estado de mal."
+  avaliacao_pdf:
+
+- titulo: "Randomized Trial of Three Anticonvulsant Medications for Status Epilepticus (ESETT)"
+  autores: "Kapur J et al."
+  revista: N Engl J Med
+  ano: 2019
+  doi: 10.1056/NEJMoa1905795
+  pubmed: 31774955
+  tema: Epilepsia
+  subtema: "Estado de mal epiléptico"
+  resumo: "No estado de mal refratário a benzodiazepínicos, levetiracetam, fosfenitoína e valproato interromperam as crises em cerca de metade dos pacientes, sem diferença entre eles."
+  avaliacao_pdf:
+
+- titulo: "Levetiracetam versus phenytoin for second-line treatment of convulsive status epilepticus in children (ConSEPT)"
+  autores: "Dalziel SR et al."
+  revista: Lancet
+  ano: 2019
+  doi: 10.1016/S0140-6736(19)30722-6
+  pubmed: 31005386
+  tema: Epilepsia
+  subtema: "Estado de mal epiléptico"
+  resumo: "Em crianças, levetiracetam não foi superior à fenitoína como segunda linha no estado de mal convulsivo."
+  avaliacao_pdf:
+
+- titulo: "Levetiracetam versus phenytoin for second-line treatment of paediatric convulsive status epilepticus (EcLiPSE)"
+  autores: "Lyttle MD et al."
+  revista: Lancet
+  ano: 2019
+  doi: 10.1016/S0140-6736(19)30724-X
+  pubmed: 31005385
+  tema: Epilepsia
+  subtema: "Estado de mal epiléptico"
+  resumo: "Levetiracetam não foi significativamente superior à fenitoína em crianças, mas a facilidade de uso e a segurança o tornam alternativa adequada."
+  avaliacao_pdf:
+
+- titulo: "Hypothermia for Neuroprotection in Convulsive Status Epilepticus (HYBERNATUS)"
+  autores: "Legriel S et al."
+  revista: N Engl J Med
+  ano: 2016
+  doi: 10.1056/NEJMoa1608193
+  pubmed: 28002714
+  tema: Epilepsia
+  subtema: "Estado de mal epiléptico"
+  resumo: "No estado de mal convulsivo, hipotermia induzida somada ao tratamento padrão não melhorou o desfecho funcional em 90 dias."
+  avaliacao_pdf:
+
+- titulo: "A randomized, controlled trial of surgery for temporal-lobe epilepsy"
+  autores: "Wiebe S et al."
+  revista: N Engl J Med
+  ano: 2001
+  doi: 10.1056/NEJM200108023450501
+  pubmed: 11484687
+  tema: Epilepsia
+  subtema: "Cirurgia de epilepsia e neuromodulação"
+  resumo: "Primeiro ensaio randomizado de cirurgia de epilepsia: na epilepsia do lobo temporal, a cirurgia foi superior ao tratamento clínico prolongado (58% vs 8% sem crises incapacitantes em 1 ano)."
+  avaliacao_pdf:
+
+- titulo: "Early surgical therapy for drug-resistant temporal lobe epilepsy (ERSET)"
+  autores: "Engel J et al."
+  revista: JAMA
+  ano: 2012
+  doi: 10.1001/jama.2012.220
+  pubmed: 22396514
+  tema: Epilepsia
+  subtema: "Cirurgia de epilepsia e neuromodulação"
+  resumo: "Na epilepsia mesial temporal recém-farmacorresistente, a cirurgia precoce reduziu as crises no segundo ano; o ensaio foi interrompido precocemente por baixo recrutamento."
+  avaliacao_pdf:
+
+- titulo: "Surgery for Drug-Resistant Epilepsy in Children"
+  autores: "Dwivedi R et al."
+  revista: N Engl J Med
+  ano: 2017
+  doi: 10.1056/NEJMoa1615335
+  pubmed: 29069568
+  tema: Epilepsia
+  subtema: "Cirurgia de epilepsia e neuromodulação"
+  resumo: "Em crianças e adolescentes com epilepsia farmacorresistente, a cirurgia levou a 77% de controle total de crises em 12 meses, contra 7% com tratamento clínico."
+  avaliacao_pdf:
+
+- titulo: "Radiosurgery versus open surgery for mesial temporal lobe epilepsy (ROSE)"
+  autores: "Barbaro NM et al."
+  revista: Epilepsia
+  ano: 2018
+  doi: 10.1111/epi.14045
+  pubmed: 29600809
+  tema: Epilepsia
+  subtema: "Cirurgia de epilepsia e neuromodulação"
+  resumo: "Na epilepsia mesial temporal, a lobectomia temporal teve mais remissão de crises que a radiocirurgia estereotáxica, que permanece alternativa para quem não pode ou não quer a cirurgia aberta."
+  avaliacao_pdf:
+
+- titulo: "Intraoperative electrocorticography using high-frequency oscillations or spikes to tailor epilepsy surgery (HFO trial)"
+  autores: "Zweiphenning W et al."
+  revista: Lancet Neurol
+  ano: 2022
+  doi: 10.1016/S1474-4422(22)00311-8
+  pubmed: 36270309
+  tema: Epilepsia
+  subtema: "Cirurgia de epilepsia e neuromodulação"
+  resumo: "Guiar a ressecção por oscilações de alta frequência na eletrocorticografia não foi não inferior a guiar por espículas."
+  avaliacao_pdf:
+
+- titulo: "Vagus nerve stimulation therapy for partial-onset seizures (E05)"
+  autores: "Handforth A et al."
+  revista: Neurology
+  ano: 1998
+  doi: 10.1212/wnl.51.1.48
+  pubmed: 9674777
+  tema: Epilepsia
+  subtema: "Cirurgia de epilepsia e neuromodulação"
+  resumo: "Estimulação do nervo vago em alta intensidade reduziu as crises focais refratárias em relação à baixa intensidade, inaugurando a neuromodulação na epilepsia."
+  avaliacao_pdf:
+
+- titulo: "Electrical stimulation of the anterior nucleus of thalamus for treatment of refractory epilepsy (SANTE)"
+  autores: "Fisher R et al."
+  revista: Epilepsia
+  ano: 2010
+  doi: 10.1111/j.1528-1167.2010.02536.x
+  pubmed: 20331461
+  tema: Epilepsia
+  subtema: "Cirurgia de epilepsia e neuromodulação"
+  resumo: "Estimulação bilateral do núcleo anterior do tálamo reduziu as crises na epilepsia refratária, com benefício mantido por 2 anos e complicações moderadas."
+  avaliacao_pdf:
+
+- titulo: "Responsive cortical stimulation for the treatment of medically intractable partial epilepsy"
+  autores: "Morrell MJ et al."
+  revista: Neurology
+  ano: 2011
+  doi: 10.1212/WNL.0b013e3182302056
+  pubmed: 21917777
+  tema: Epilepsia
+  subtema: "Cirurgia de epilepsia e neuromodulação"
+  resumo: "Estimulação cortical responsiva (sistema RNS) reduziu as crises focais incapacitantes e melhorou a qualidade de vida, sem efeitos sobre humor ou cognição."
+  avaliacao_pdf:
+
+- titulo: "Stiripentol in severe myoclonic epilepsy in infancy (STICLO)"
+  autores: "Chiron C et al."
+  revista: Lancet
+  ano: 2000
+  doi: 10.1016/s0140-6736(00)03157-3
+  pubmed: 11089822
+  tema: Epilepsia
+  subtema: "Encefalopatias epilépticas e síndromes"
+  resumo: "Ensaio dedicado a uma síndrome: estiripentol adjuvante reduziu as crises na epilepsia mioclônica grave da infância (síndrome de Dravet)."
+  avaliacao_pdf:
+
+- titulo: "The United Kingdom Infantile Spasms Study comparing vigabatrin with prednisolone or tetracosactide at 14 days (UKISS)"
+  autores: "Lux AL et al."
+  revista: Lancet
+  ano: 2004
+  doi: 10.1016/S0140-6736(04)17400-X
+  pubmed: 15541450
+  tema: Epilepsia
+  subtema: "Encefalopatias epilépticas e síndromes"
+  resumo: "Nos espasmos infantis, o tratamento hormonal (prednisolona ou tetracosactida) cessou os espasmos com mais frequência que a vigabatrina em 14 dias."
+  avaliacao_pdf:
+
+- titulo: "Safety and effectiveness of hormonal treatment versus hormonal treatment with vigabatrin for infantile spasms (ICISS)"
+  autores: "O'Callaghan FJ et al."
+  revista: Lancet Neurol
+  ano: 2017
+  doi: 10.1016/S1474-4422(16)30294-0
+  pubmed: 27838190
+  tema: Epilepsia
+  subtema: "Encefalopatias epilépticas e síndromes"
+  resumo: "Tratamento hormonal combinado com vigabatrina foi mais eficaz para cessar os espasmos infantis que o hormonal isolado; em 18 meses, porém, não houve melhor desenvolvimento."
+  avaliacao_pdf:
+
+- titulo: "The ketogenic diet for the treatment of childhood epilepsy"
+  autores: "Neal EG et al."
+  revista: Lancet Neurol
+  ano: 2008
+  doi: 10.1016/S1474-4422(08)70092-9
+  pubmed: 18456557
+  tema: Epilepsia
+  subtema: "Encefalopatias epilépticas e síndromes"
+  resumo: "Primeiro ensaio randomizado da dieta cetogênica: reduziu as crises em crianças com epilepsia refratária."
+  avaliacao_pdf:
+
+- titulo: "Classic ketogenic diet versus further antiseizure medicine in infants with drug-resistant epilepsy (KIWE)"
+  autores: "Schoeler NE et al."
+  revista: Lancet Neurol
+  ano: 2023
+  doi: 10.1016/S1474-4422(23)00370-8
+  pubmed: 37977712
+  tema: Epilepsia
+  subtema: "Encefalopatias epilépticas e síndromes"
+  resumo: "Em lactentes com epilepsia farmacorresistente, a dieta cetogênica clássica teve eficácia e tolerabilidade semelhantes às de mais um fármaco anticrise."
+  avaliacao_pdf:
+
+- titulo: "Trial of Cannabidiol for Drug-Resistant Seizures in the Dravet Syndrome"
+  autores: "Devinsky O et al."
+  revista: N Engl J Med
+  ano: 2017
+  doi: 10.1056/NEJMoa1611618
+  pubmed: 28538134
+  tema: Epilepsia
+  subtema: "Encefalopatias epilépticas e síndromes"
+  resumo: "Na síndrome de Dravet, canabidiol reduziu as crises convulsivas mais que o placebo, com mais efeitos adversos, como sonolência e elevação de transaminases."
+  avaliacao_pdf:
+
+- titulo: "Cannabidiol in patients with seizures associated with Lennox-Gastaut syndrome (GWPCARE4)"
+  autores: "Thiele EA et al."
+  revista: Lancet
+  ano: 2018
+  doi: 10.1016/S0140-6736(18)30136-3
+  pubmed: 29395273
+  tema: Epilepsia
+  subtema: "Encefalopatias epilépticas e síndromes"
+  resumo: "Canabidiol adjuvante reduziu as crises de queda na síndrome de Lennox-Gastaut e foi em geral bem tolerado."
+  avaliacao_pdf:
+
+- titulo: "Effect of Cannabidiol on Drop Seizures in the Lennox-Gastaut Syndrome (GWPCARE3)"
+  autores: "Devinsky O et al."
+  revista: N Engl J Med
+  ano: 2018
+  doi: 10.1056/NEJMoa1714631
+  pubmed: 29768152
+  tema: Epilepsia
+  subtema: "Encefalopatias epilépticas e síndromes"
+  resumo: "Canabidiol 10 ou 20 mg/kg/dia reduziu as crises de queda na síndrome de Lennox-Gastaut mais que o placebo."
+  avaliacao_pdf:
+
+- titulo: "Fenfluramine hydrochloride for the treatment of seizures in Dravet syndrome"
+  autores: "Lagae L et al."
+  revista: Lancet
+  ano: 2019
+  doi: 10.1016/S0140-6736(19)32500-0
+  pubmed: 31862249
+  tema: Epilepsia
+  subtema: "Encefalopatias epilépticas e síndromes"
+  resumo: "Na síndrome de Dravet, fenfluramina reduziu acentuadamente as crises convulsivas, sem valvopatia ou hipertensão pulmonar no período do estudo."
+  avaliacao_pdf:
+
+- titulo: "Efficacy and Safety of Fenfluramine for the Treatment of Seizures Associated With Lennox-Gastaut Syndrome"
+  autores: "Knupp KG et al."
+  revista: JAMA Neurol
+  ano: 2022
+  doi: 10.1001/jamaneurol.2022.0829
+  pubmed: 35499850
+  tema: Epilepsia
+  subtema: "Encefalopatias epilépticas e síndromes"
+  resumo: "Na síndrome de Lennox-Gastaut, fenfluramina reduziu as crises de queda mais que o placebo, com benefício particular nas crises tônico-clônicas generalizadas."
+  avaliacao_pdf:
+
+- titulo: "Adjunctive everolimus therapy for treatment-resistant focal-onset seizures associated with tuberous sclerosis (EXIST-3)"
+  autores: "French JA et al."
+  revista: Lancet
+  ano: 2016
+  doi: 10.1016/S0140-6736(16)31419-2
+  pubmed: 27613521
+  tema: Epilepsia
+  subtema: "Encefalopatias epilépticas e síndromes"
+  resumo: "Everolimo adjuvante, inibidor de mTOR, reduziu as crises focais refratárias na esclerose tuberosa."
+  avaliacao_pdf:
+
+- titulo: "Add-on Cannabidiol Treatment for Drug-Resistant Seizures in Tuberous Sclerosis Complex"
+  autores: "Thiele EA et al."
+  revista: JAMA Neurol
+  ano: 2021
+  doi: 10.1001/jamaneurol.2020.4607
+  pubmed: 33346789
+  tema: Epilepsia
+  subtema: "Encefalopatias epilépticas e síndromes"
+  resumo: "Canabidiol reduziu as crises associadas à esclerose tuberosa; a dose de 25 mg/kg/dia teve melhor perfil de segurança que a de 50 mg/kg/dia."
+  avaliacao_pdf:
+
+- titulo: "Safety and efficacy of ganaxolone in patients with CDKL5 deficiency disorder (Marigold)"
+  autores: "Knight EMP et al."
+  revista: Lancet Neurol
+  ano: 2022
+  doi: 10.1016/S1474-4422(22)00077-1
+  pubmed: 35429480
+  tema: Epilepsia
+  subtema: "Encefalopatias epilépticas e síndromes"
+  resumo: "Primeiro ensaio controlado na deficiência de CDKL5: ganaxolona reduziu as crises motoras maiores em relação ao placebo."
+  avaliacao_pdf:
+
+- titulo: "Corticosteroids versus clobazam for treatment of children with epileptic encephalopathy with spike-wave activation in sleep (RESCUE ESES)"
+  autores: "van Arnhem MML et al."
+  revista: Lancet Neurol
+  ano: 2024
+  doi: 10.1016/S1474-4422(23)00409-X
+  pubmed: 38081201
+  tema: Epilepsia
+  subtema: "Encefalopatias epilépticas e síndromes"
+  resumo: "Na encefalopatia com ativação de ponta-onda no sono, corticoide sugeriu melhora do QI em relação ao clobazam; o ensaio foi interrompido sem atingir o tamanho amostral."
+  avaliacao_pdf:
+
+- titulo: "A phase 3, randomized clinical trial of soticlestat as adjunctive therapy for Lennox-Gastaut syndrome (SKYWAY)"
+  autores: "Guerrini R et al."
+  revista: Epilepsia
+  ano: 2026
+  doi: 10.1002/epi.70216
+  pubmed: 41891667
+  tema: Epilepsia
+  subtema: "Encefalopatias epilépticas e síndromes"
+  resumo: "Soticlestate não reduziu as crises de queda na síndrome de Lennox-Gastaut em relação ao placebo."
+  avaliacao_pdf:
+
+- titulo: "Cognitive function at 3 years of age after fetal exposure to antiepileptic drugs (NEAD)"
+  autores: "Meador KJ et al."
+  revista: N Engl J Med
+  ano: 2009
+  doi: 10.1056/NEJMoa0803531
+  pubmed: 19369666
+  tema: Epilepsia
+  subtema: "Epilepsia na gestação"
+  resumo: "Coorte prospectiva: a exposição intrauterina ao valproato associou-se a pior cognição aos 3 anos em comparação com outros fármacos anticrise."
+  avaliacao_pdf:
+
+- titulo: "Fetal antiepileptic drug exposure and cognitive outcomes at age 6 years (NEAD study)"
+  autores: "Meador KJ et al."
+  revista: Lancet Neurol
+  ano: 2013
+  doi: 10.1016/S1474-4422(12)70323-X
+  pubmed: 23352199
+  tema: Epilepsia
+  subtema: "Epilepsia na gestação"
+  resumo: "Aos 6 anos, a exposição fetal ao valproato teve associação dose-dependente com redução do QI e de várias funções cognitivas."
+  avaliacao_pdf:
+
+- titulo: "Comparative risk of major congenital malformations with eight different antiepileptic drugs (EURAP)"
+  autores: "Tomson T et al."
+  revista: Lancet Neurol
+  ano: 2018
+  doi: 10.1016/S1474-4422(18)30107-8
+  pubmed: 29680205
+  tema: Epilepsia
+  subtema: "Epilepsia na gestação"
+  resumo: "Registro prospectivo: o risco de malformações maiores variou conforme o fármaco e a dose; foi maior com valproato e menor com lamotrigina, levetiracetam e oxcarbazepina."
+  avaliacao_pdf:
+
+- titulo: "Changes in Seizure Frequency and Antiepileptic Therapy during Pregnancy (MONEAD)"
+  autores: "Pennell PB et al."
+  revista: N Engl J Med
+  ano: 2020
+  doi: 10.1056/NEJMoa2008663
+  pubmed: 33369356
+  tema: Epilepsia
+  subtema: "Epilepsia na gestação"
+  resumo: "Coorte prospectiva: a frequência de crises na gestação foi semelhante à de mulheres não grávidas, mas as doses precisaram ser ajustadas com frequência."
+  avaliacao_pdf:
+
+- titulo: "A randomized, double-blind study of phenytoin for the prevention of post-traumatic seizures"
+  autores: "Temkin NR et al."
+  revista: N Engl J Med
+  ano: 1990
+  doi: 10.1056/NEJM199008233230801
+  pubmed: 2115976
+  tema: Epilepsia
+  subtema: "Crises sintomáticas agudas e neonatais"
+  resumo: "Após traumatismo cranioencefálico grave, fenitoína reduziu as crises apenas na primeira semana, sem prevenir a epilepsia pós-traumática tardia."
+  avaliacao_pdf:
+
+- titulo: "Safety and efficacy of prophylactic levetiracetam for prevention of epileptic seizures in the acute phase of intracerebral haemorrhage (PEACH)"
+  autores: "Peter-Derex L et al."
+  revista: Lancet Neurol
+  ano: 2022
+  doi: 10.1016/S1474-4422(22)00235-6
+  pubmed: 35963261
+  tema: Epilepsia
+  subtema: "Crises sintomáticas agudas e neonatais"
+  resumo: "Na hemorragia intracerebral, levetiracetam profilático reduziu as crises agudas, sobretudo eletrográficas; o efeito sobre o desfecho funcional não foi estabelecido."
+  avaliacao_pdf:
+
+- titulo: "Safety and efficacy of eslicarbazepine acetate for seizure prevention in patients with stroke at high risk of developing post-stroke epilepsy"
+  autores: "Koepp MJ et al."
+  revista: Lancet Neurol
+  ano: 2026
+  doi: 10.1016/S1474-4422(25)00491-0
+  pubmed: 41722592
+  tema: Epilepsia
+  subtema: "Crises sintomáticas agudas e neonatais"
+  resumo: "Ensaio de antiepileptogênese fase 2a: eslicarbazepina após AVC de alto risco não reduziu a primeira crise não provocada; o ensaio teve poder insuficiente."
+  avaliacao_pdf:
+
+- titulo: "Levetiracetam Versus Phenobarbital for Neonatal Seizures (NEOLEV2)"
+  autores: "Sharpe C et al."
+  revista: Pediatrics
+  ano: 2020
+  doi: 10.1542/peds.2019-3182
+  pubmed: 32385134
+  tema: Epilepsia
+  subtema: "Crises sintomáticas agudas e neonatais"
+  resumo: "Fase 2b: fenobarbital controlou as crises neonatais em 80% contra 28% com levetiracetam, com mais efeitos adversos."
+  avaliacao_pdf:
+
+- titulo: "Mental Health Intervention for Children with Epilepsy (MICE) in addition to usual care versus assessment-enhanced usual care alone"
+  autores: "Bennett SD et al."
+  revista: Lancet
+  ano: 2024
+  doi: 10.1016/S0140-6736(23)02791-5
+  pubmed: 38461840
+  tema: Epilepsia
+  subtema: "Comorbidades psiquiátricas e crises funcionais"
+  resumo: "Em crianças e jovens com epilepsia e transtorno mental comum, uma intervenção psicológica integrada à clínica de epilepsia melhorou os sintomas emocionais e comportamentais."
+  avaliacao_pdf:
+
+- titulo: "Internet Intervention for Functional Seizures"
+  autores: "Higson L et al."
+  revista: JAMA Neurol
+  ano: 2026
+  doi: 10.1001/jamaneurol.2026.3893
+  pubmed: 42931745
+  tema: Epilepsia
+  subtema: "Comorbidades psiquiátricas e crises funcionais"
+  resumo: "Em adultos com crises funcionais confirmadas por vídeo-EEG, uma intervenção autoguiada pela internet reduziu a frequência das crises e a ansiedade em relação ao cuidado padrão."
+  avaliacao_pdf:
