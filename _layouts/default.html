@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}?v={{ site.time | date: '%s' }}">
   <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
 </head>
 <body>
@@ -17,9 +17,9 @@
     {{ content }}
   </main>
   {% include footer.html %}
-  <script src="{{ '/assets/js/site.js' | relative_url }}"></script>
+  <script src="{{ '/assets/js/site.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
   {% if page.scripts %}{% for s in page.scripts %}
-  <script src="{{ s | relative_url }}"></script>
+  <script src="{{ s | relative_url }}?v={{ site.time | date: '%s' }}"></script>
   {% endfor %}{% endif %}
 </body>
 </html>
