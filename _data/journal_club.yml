@@ -1877,3 +1877,857 @@
   resumo: "Na demência moderada a grave, um programa de cuidados paliativos não melhorou os sintomas neuropsiquiátricos em 24 meses."
   avaliacao_pdf:
 
+# ---------------------------------------------------------------------------
+# NEUROIMUNOLOGIA — ensaios clínicos por subtema
+# ---------------------------------------------------------------------------
+
+- titulo: "Interferon beta-1b is effective in relapsing-remitting multiple sclerosis. I. Clinical results"
+  autores: "IFNB Multiple Sclerosis Study Group"
+  revista: Neurology
+  ano: 1993
+  doi: 10.1212/wnl.43.4.655
+  pubmed: 8469318
+  tema: Neuroimunologia
+  subtema: "Esclerose múltipla: primeiros imunomoduladores"
+  resumo: "Primeiro imunomodulador da EM: interferon beta-1b em dose alta reduziu a taxa de surtos e a atividade na RM na EM remitente-recorrente, sem efeito demonstrável na incapacidade."
+  avaliacao_pdf:
+
+- titulo: "Intramuscular interferon beta-1a for disease progression in relapsing multiple sclerosis (MSCRG)"
+  autores: "Jacobs LD et al."
+  revista: Ann Neurol
+  ano: 1996
+  doi: 10.1002/ana.410390304
+  pubmed: 8602746
+  tema: Neuroimunologia
+  subtema: "Esclerose múltipla: primeiros imunomoduladores"
+  resumo: "Interferon beta-1a intramuscular semanal retardou a progressão sustentada da incapacidade e reduziu surtos e lesões captantes de gadolínio na EM recorrente."
+  avaliacao_pdf:
+
+- titulo: "Randomised double-blind placebo-controlled study of interferon beta-1a in relapsing/remitting multiple sclerosis (PRISMS)"
+  autores: "PRISMS Study Group"
+  revista: Lancet
+  ano: 1998
+  doi: 
+  pubmed: 9820297
+  tema: Neuroimunologia
+  subtema: "Esclerose múltipla: primeiros imunomoduladores"
+  resumo: "Interferon beta-1a subcutâneo reduziu surtos, progressão da incapacidade e todos os desfechos de RM, com efeito dependente da dose."
+  avaliacao_pdf:
+
+- titulo: "Copolymer 1 reduces relapse rate and improves disability in relapsing-remitting multiple sclerosis"
+  autores: "Johnson KP et al."
+  revista: Neurology
+  ano: 1995
+  doi: 10.1212/wnl.45.7.1268
+  pubmed: 7617181
+  tema: Neuroimunologia
+  subtema: "Esclerose múltipla: primeiros imunomoduladores"
+  resumo: "Copolímero 1 (acetato de glatirâmer) reduziu a taxa de surtos e melhorou a incapacidade na EM remitente-recorrente; o principal efeito adverso foi a reação no local da injeção."
+  avaliacao_pdf:
+
+- titulo: "Intramuscular interferon beta-1a therapy initiated during a first demyelinating event in multiple sclerosis (CHAMPS)"
+  autores: "Jacobs LD et al."
+  revista: N Engl J Med
+  ano: 2000
+  doi: 10.1056/NEJM200009283431301
+  pubmed: 11006365
+  tema: Neuroimunologia
+  subtema: Síndromes clinicamente e radiologicamente isoladas
+  resumo: "Após um primeiro evento desmielinizante com lesões na RM, iniciar interferon beta-1a intramuscular reduziu a conversão para EM clinicamente definida."
+  avaliacao_pdf:
+
+- titulo: "Effect of early interferon treatment on conversion to definite multiple sclerosis (ETOMS)"
+  autores: "Comi G et al."
+  revista: Lancet
+  ano: 2001
+  doi: 10.1016/s0140-6736(00)04725-5
+  pubmed: 11377645
+  tema: Neuroimunologia
+  subtema: Síndromes clinicamente e radiologicamente isoladas
+  resumo: "Interferon beta-1a subcutâneo iniciado após o primeiro evento reduziu a conversão para EM clinicamente definida e a atividade na RM."
+  avaliacao_pdf:
+
+- titulo: "Treatment with interferon beta-1b delays conversion to clinically definite and McDonald MS in patients with clinically isolated syndromes (BENEFIT)"
+  autores: "Kappos L et al."
+  revista: Neurology
+  ano: 2006
+  doi: 10.1212/01.wnl.0000237641.33768.8d
+  pubmed: 16914693
+  tema: Neuroimunologia
+  subtema: Síndromes clinicamente e radiologicamente isoladas
+  resumo: "Na síndrome clinicamente isolada, interferon beta-1b retardou a conversão para EM clinicamente definida e para EM pelos critérios de McDonald."
+  avaliacao_pdf:
+
+- titulo: "Effect of glatiramer acetate on conversion to clinically definite multiple sclerosis in patients with clinically isolated syndrome (PreCISe)"
+  autores: "Comi G et al."
+  revista: Lancet
+  ano: 2009
+  doi: 10.1016/S0140-6736(09)61259-9
+  pubmed: 19815268
+  tema: Neuroimunologia
+  subtema: Síndromes clinicamente e radiologicamente isoladas
+  resumo: "Na síndrome clinicamente isolada com lesões na RM, acetato de glatirâmer retardou a conversão para EM clinicamente definida."
+  avaliacao_pdf:
+
+- titulo: "Teriflunomide and Time to Clinical Multiple Sclerosis in Patients With Radiologically Isolated Syndrome (TERIS)"
+  autores: "Lebrun-Frénay C et al."
+  revista: JAMA Neurol
+  ano: 2023
+  doi: 10.1001/jamaneurol.2023.2815
+  pubmed: 37603328
+  tema: Neuroimunologia
+  subtema: Síndromes clinicamente e radiologicamente isoladas
+  resumo: "Na síndrome radiologicamente isolada, teriflunomida reduziu em 63% (72% na análise ajustada) o risco de um primeiro evento clínico desmielinizante."
+  avaliacao_pdf:
+
+- titulo: "High-Dose Vitamin D in Clinically Isolated Syndrome Typical of Multiple Sclerosis (D-Lay MS)"
+  autores: "Thouvenot E et al."
+  revista: JAMA
+  ano: 2025
+  doi: 10.1001/jama.2025.1604
+  pubmed: 40063041
+  tema: Neuroimunologia
+  subtema: Síndromes clinicamente e radiologicamente isoladas
+  resumo: "Colecalciferol 100.000 UI a cada 2 semanas reduziu a atividade de doença na síndrome clinicamente isolada e na EM remitente inicial."
+  avaliacao_pdf:
+
+- titulo: "Vitamin D did not reduce multiple sclerosis disease activity after a clinically isolated syndrome"
+  autores: "Butzkueven H et al."
+  revista: Brain
+  ano: 2024
+  doi: 10.1093/brain/awad409
+  pubmed: 38085047
+  tema: Neuroimunologia
+  subtema: Síndromes clinicamente e radiologicamente isoladas
+  resumo: "Ensaio australiano e neozelandês: suplementação de vitamina D3 após síndrome clinicamente isolada de alto risco foi segura, mas não reduziu a atividade da EM."
+  avaliacao_pdf:
+
+- titulo: "A randomized, placebo-controlled trial of natalizumab for relapsing multiple sclerosis (AFFIRM)"
+  autores: "Polman CH et al."
+  revista: N Engl J Med
+  ano: 2006
+  doi: 10.1056/NEJMoa044397
+  pubmed: 16510744
+  tema: Neuroimunologia
+  subtema: "Esclerose múltipla remitente: terapias de alta e moderada eficácia"
+  resumo: "Natalizumabe reduziu a progressão sustentada da incapacidade e a taxa de surtos na EM recorrente, comparado a placebo."
+  avaliacao_pdf:
+
+- titulo: "Natalizumab plus interferon beta-1a for relapsing multiple sclerosis (SENTINEL)"
+  autores: "Rudick RA et al."
+  revista: N Engl J Med
+  ano: 2006
+  doi: 10.1056/NEJMoa044396
+  pubmed: 16510745
+  tema: Neuroimunologia
+  subtema: "Esclerose múltipla remitente: terapias de alta e moderada eficácia"
+  resumo: "Natalizumabe associado ao interferon beta-1a foi mais eficaz que o interferon isolado; casos de LEMP com a combinação levaram ao uso do natalizumabe em monoterapia."
+  avaliacao_pdf:
+
+- titulo: "A placebo-controlled trial of oral fingolimod in relapsing multiple sclerosis (FREEDOMS)"
+  autores: "Kappos L et al."
+  revista: N Engl J Med
+  ano: 2010
+  doi: 10.1056/NEJMoa0909494
+  pubmed: 20089952
+  tema: Neuroimunologia
+  subtema: "Esclerose múltipla remitente: terapias de alta e moderada eficácia"
+  resumo: "Fingolimode oral, primeiro modulador do receptor S1P, reduziu surtos, progressão da incapacidade e desfechos de RM comparado a placebo."
+  avaliacao_pdf:
+
+- titulo: "Oral fingolimod or intramuscular interferon for relapsing multiple sclerosis (TRANSFORMS)"
+  autores: "Cohen JA et al."
+  revista: N Engl J Med
+  ano: 2010
+  doi: 10.1056/NEJMoa0907839
+  pubmed: 20089954
+  tema: Neuroimunologia
+  subtema: "Esclerose múltipla remitente: terapias de alta e moderada eficácia"
+  resumo: "Fingolimode oral foi superior ao interferon beta-1a intramuscular em taxa de surtos e desfechos de RM."
+  avaliacao_pdf:
+
+- titulo: "A placebo-controlled trial of oral cladribine for relapsing multiple sclerosis (CLARITY)"
+  autores: "Giovannoni G et al."
+  revista: N Engl J Med
+  ano: 2010
+  doi: 10.1056/NEJMoa0902533
+  pubmed: 20089960
+  tema: Neuroimunologia
+  subtema: "Esclerose múltipla remitente: terapias de alta e moderada eficácia"
+  resumo: "Cladribina oral em cursos curtos reduziu surtos, progressão da incapacidade e atividade na RM em 96 semanas."
+  avaliacao_pdf:
+
+- titulo: "Randomized trial of oral teriflunomide for relapsing multiple sclerosis (TEMSO)"
+  autores: "O'Connor P et al."
+  revista: N Engl J Med
+  ano: 2011
+  doi: 10.1056/NEJMoa1014656
+  pubmed: 21991951
+  tema: Neuroimunologia
+  subtema: "Esclerose múltipla remitente: terapias de alta e moderada eficácia"
+  resumo: "Teriflunomida reduziu a taxa de surtos e a atividade na RM, e a progressão da incapacidade na dose mais alta, comparada a placebo."
+  avaliacao_pdf:
+
+- titulo: "Placebo-controlled phase 3 study of oral BG-12 for relapsing multiple sclerosis (DEFINE)"
+  autores: "Gold R et al."
+  revista: N Engl J Med
+  ano: 2012
+  doi: 10.1056/NEJMoa1114287
+  pubmed: 22992073
+  tema: Neuroimunologia
+  subtema: "Esclerose múltipla remitente: terapias de alta e moderada eficácia"
+  resumo: "Dimetilfumarato (BG-12) reduziu a proporção de pacientes com surto, a taxa anualizada de surtos, a progressão da incapacidade e as lesões na RM."
+  avaliacao_pdf:
+
+- titulo: "Placebo-controlled phase 3 study of oral BG-12 or glatiramer in multiple sclerosis (CONFIRM)"
+  autores: "Fox RJ et al."
+  revista: N Engl J Med
+  ano: 2012
+  doi: 10.1056/NEJMoa1206328
+  pubmed: 22992072
+  tema: Neuroimunologia
+  subtema: "Esclerose múltipla remitente: terapias de alta e moderada eficácia"
+  resumo: "Dimetilfumarato e acetato de glatirâmer reduziram surtos e melhoraram desfechos de RM em relação ao placebo; o estudo não foi desenhado para comparar os dois ativos."
+  avaliacao_pdf:
+
+- titulo: "Alemtuzumab versus interferon beta 1a as first-line treatment for patients with relapsing-remitting multiple sclerosis (CARE-MS I)"
+  autores: "Cohen JA et al."
+  revista: Lancet
+  ano: 2012
+  doi: 10.1016/S0140-6736(12)61769-3
+  pubmed: 23122652
+  tema: Neuroimunologia
+  subtema: "Esclerose múltipla remitente: terapias de alta e moderada eficácia"
+  resumo: "Em pacientes virgens de tratamento, alemtuzumabe reduziu surtos em relação ao interferon beta-1a, sem diferença significativa na incapacidade sustentada; exige vigilância de autoimunidade secundária."
+  avaliacao_pdf:
+
+- titulo: "Alemtuzumab for patients with relapsing multiple sclerosis after disease-modifying therapy (CARE-MS II)"
+  autores: "Coles AJ et al."
+  revista: Lancet
+  ano: 2012
+  doi: 10.1016/S0140-6736(12)61768-1
+  pubmed: 23122650
+  tema: Neuroimunologia
+  subtema: "Esclerose múltipla remitente: terapias de alta e moderada eficácia"
+  resumo: "Após falha de terapia de primeira linha, alemtuzumabe reduziu surtos e o acúmulo sustentado de incapacidade em relação ao interferon beta-1a."
+  avaliacao_pdf:
+
+- titulo: "Ocrelizumab versus Interferon Beta-1a in Relapsing Multiple Sclerosis (OPERA I e II)"
+  autores: "Hauser SL et al."
+  revista: N Engl J Med
+  ano: 2017
+  doi: 10.1056/NEJMoa1601277
+  pubmed: 28002679
+  tema: Neuroimunologia
+  subtema: "Esclerose múltipla remitente: terapias de alta e moderada eficácia"
+  resumo: "Ocrelizumabe (anti-CD20) teve menos surtos, menos progressão da incapacidade e menos atividade na RM que o interferon beta-1a em 96 semanas."
+  avaliacao_pdf:
+
+- titulo: "Ofatumumab versus Teriflunomide in Multiple Sclerosis (ASCLEPIOS I e II)"
+  autores: "Hauser SL et al."
+  revista: N Engl J Med
+  ano: 2020
+  doi: 10.1056/NEJMoa1917246
+  pubmed: 32757523
+  tema: Neuroimunologia
+  subtema: "Esclerose múltipla remitente: terapias de alta e moderada eficácia"
+  resumo: "Ofatumumabe subcutâneo (anti-CD20) reduziu a taxa anualizada de surtos em relação à teriflunomida."
+  avaliacao_pdf:
+
+- titulo: "Ublituximab versus Teriflunomide in Relapsing Multiple Sclerosis (ULTIMATE I e II)"
+  autores: "Steinman L et al."
+  revista: N Engl J Med
+  ano: 2022
+  doi: 10.1056/NEJMoa2201904
+  pubmed: 36001711
+  tema: Neuroimunologia
+  subtema: "Esclerose múltipla remitente: terapias de alta e moderada eficácia"
+  resumo: "Ublituximabe reduziu a taxa anualizada de surtos e as lesões na RM em relação à teriflunomida, mas não reduziu significativamente a piora da incapacidade."
+  avaliacao_pdf:
+
+- titulo: "Safety and efficacy of rituximab versus dimethyl fumarate in patients with relapsing-remitting multiple sclerosis or clinically isolated syndrome in Sweden (RIFUND-MS)"
+  autores: "Svenningsson A et al."
+  revista: Lancet Neurol
+  ano: 2022
+  doi: 10.1016/S1474-4422(22)00209-5
+  pubmed: 35841908
+  tema: Neuroimunologia
+  subtema: "Esclerose múltipla remitente: terapias de alta e moderada eficácia"
+  resumo: "Ensaio sueco: rituximabe foi superior ao dimetilfumarato na prevenção de surtos em 24 meses na EM remitente inicial."
+  avaliacao_pdf:
+
+- titulo: "Rituximab versus Ocrelizumab in Newly Diagnosed Relapsing Multiple Sclerosis (OVERLORD-MS)"
+  autores: "Torkildsen Ø et al."
+  revista: N Engl J Med
+  ano: 2026
+  doi: 10.1056/NEJMoa2600993
+  pubmed: 42384870
+  tema: Neuroimunologia
+  subtema: "Esclerose múltipla remitente: terapias de alta e moderada eficácia"
+  resumo: "Na EM recorrente recém-diagnosticada, rituximabe foi não inferior ao ocrelizumabe na supressão da atividade na RM entre 6 e 24 meses, com incidência semelhante de eventos adversos."
+  avaliacao_pdf:
+
+- titulo: "Effect of Nonmyeloablative Hematopoietic Stem Cell Transplantation vs Continued Disease-Modifying Therapy on Disease Progression in Patients With Relapsing-Remitting Multiple Sclerosis (MIST)"
+  autores: "Burt RK et al."
+  revista: JAMA
+  ano: 2019
+  doi: 10.1001/jama.2018.18743
+  pubmed: 30644983
+  tema: Neuroimunologia
+  subtema: "Esclerose múltipla remitente: terapias de alta e moderada eficácia"
+  resumo: "Transplante autólogo de células-tronco hematopoiéticas não mieloablativo prolongou o tempo até a progressão em relação à manutenção das terapias modificadoras na EM remitente ativa."
+  avaliacao_pdf:
+
+- titulo: "Safety and efficacy of evobrutinib in relapsing multiple sclerosis (evolutionRMS1 and evolutionRMS2)"
+  autores: "Montalban X et al."
+  revista: Lancet Neurol
+  ano: 2024
+  doi: 10.1016/S1474-4422(24)00328-4
+  pubmed: 39307151
+  tema: Neuroimunologia
+  subtema: "Esclerose múltipla: inibidores de BTK e novos alvos"
+  resumo: "O inibidor de BTK evobrutinibe não foi superior à teriflunomida e teve toxicidade hepática; os achados não apoiam seu uso na EM recorrente."
+  avaliacao_pdf:
+
+- titulo: "Tolebrutinib versus Teriflunomide in Relapsing Multiple Sclerosis (GEMINI 1 e 2)"
+  autores: "Oh J et al."
+  revista: N Engl J Med
+  ano: 2025
+  doi: 10.1056/NEJMoa2415985
+  pubmed: 40202623
+  tema: Neuroimunologia
+  subtema: "Esclerose múltipla: inibidores de BTK e novos alvos"
+  resumo: "Tolebrutinibe não foi superior à teriflunomida na redução da taxa anualizada de surtos na EM recorrente."
+  avaliacao_pdf:
+
+- titulo: "Tolebrutinib in Nonrelapsing Secondary Progressive Multiple Sclerosis (HERCULES)"
+  autores: "Fox RJ et al."
+  revista: N Engl J Med
+  ano: 2025
+  doi: 10.1056/NEJMoa2415988
+  pubmed: 40202696
+  tema: Neuroimunologia
+  subtema: "Esclerose múltipla: inibidores de BTK e novos alvos"
+  resumo: "Na EM secundariamente progressiva sem surtos, tolebrutinibe reduziu o risco de progressão da incapacidade em relação ao placebo; houve elevação de enzimas hepáticas em parte dos pacientes."
+  avaliacao_pdf:
+
+- titulo: "Safety and efficacy of fenebrutinib in relapsing multiple sclerosis (FENopta)"
+  autores: "Bar-Or A et al."
+  revista: Lancet Neurol
+  ano: 2025
+  doi: 10.1016/S1474-4422(25)00174-7
+  pubmed: 40683275
+  tema: Neuroimunologia
+  subtema: "Esclerose múltipla: inibidores de BTK e novos alvos"
+  resumo: "Fase 2: o inibidor de BTK fenebrutinibe foi bem tolerado e reduziu de forma precoce e sustentada novas lesões captantes na RM."
+  avaliacao_pdf:
+
+- titulo: "Remibrutinib versus teriflunomide in relapsing multiple sclerosis (REMODEL-1 e 2)"
+  autores: "Wiendl H et al."
+  revista: Lancet
+  ano: 2026
+  doi: 10.1016/S0140-6736(26)02058-1
+  pubmed: 42915009
+  tema: Neuroimunologia
+  subtema: "Esclerose múltipla: inibidores de BTK e novos alvos"
+  resumo: "Remibrutinibe, inibidor oral de BTK, foi superior à teriflunomida na EM recorrente, com perfil de segurança favorável."
+  avaliacao_pdf:
+
+- titulo: "Inhibition of CD40L with Frexalimab in Multiple Sclerosis"
+  autores: "Vermersch P et al."
+  revista: N Engl J Med
+  ano: 2024
+  doi: 10.1056/NEJMoa2309439
+  pubmed: 38354138
+  tema: Neuroimunologia
+  subtema: "Esclerose múltipla: inibidores de BTK e novos alvos"
+  resumo: "Fase 2: frexalimabe, anticorpo anti-CD40L, reduziu o número de novas lesões captantes de gadolínio em 12 semanas em relação ao placebo."
+  avaliacao_pdf:
+
+- titulo: "Mitoxantrone in progressive multiple sclerosis (MIMS)"
+  autores: "Hartung HP et al."
+  revista: Lancet
+  ano: 2002
+  doi: 10.1016/S0140-6736(02)12023-X
+  pubmed: 12504397
+  tema: Neuroimunologia
+  subtema: Esclerose múltipla progressiva
+  resumo: "Mitoxantrona reduziu a progressão da incapacidade e os surtos na EM secundariamente progressiva e progressiva com surtos; o uso é limitado por cardiotoxicidade e risco de leucemia."
+  avaliacao_pdf:
+
+- titulo: "Ocrelizumab versus Placebo in Primary Progressive Multiple Sclerosis (ORATORIO)"
+  autores: "Montalban X et al."
+  revista: N Engl J Med
+  ano: 2017
+  doi: 10.1056/NEJMoa1606468
+  pubmed: 28002688
+  tema: Neuroimunologia
+  subtema: Esclerose múltipla progressiva
+  resumo: "Primeiro ensaio positivo na EM primariamente progressiva: ocrelizumabe reduziu a progressão clínica e na RM em relação ao placebo."
+  avaliacao_pdf:
+
+- titulo: "Efficacy and safety of ocrelizumab in primary progressive multiple sclerosis, including older patients and those with more advanced disease (ORATORIO-HAND)"
+  autores: "Giovannoni G et al."
+  revista: Lancet
+  ano: 2026
+  doi: 10.1016/S0140-6736(26)00617-3
+  pubmed: 42208561
+  tema: Neuroimunologia
+  subtema: Esclerose múltipla progressiva
+  resumo: "Na EM primariamente progressiva, incluindo pacientes mais velhos e com doença mais avançada, ocrelizumabe retardou a progressão da incapacidade, com efeito maior na função das mãos."
+  avaliacao_pdf:
+
+- titulo: "Siponimod versus placebo in secondary progressive multiple sclerosis (EXPAND)"
+  autores: "Kappos L et al."
+  revista: Lancet
+  ano: 2018
+  doi: 10.1016/S0140-6736(18)30475-6
+  pubmed: 29576505
+  tema: Neuroimunologia
+  subtema: Esclerose múltipla progressiva
+  resumo: "Siponimode reduziu o risco de progressão da incapacidade na EM secundariamente progressiva, com perfil de segurança semelhante ao de outros moduladores S1P."
+  avaliacao_pdf:
+
+- titulo: "Effect of high-dose simvastatin on brain atrophy and disability in secondary progressive multiple sclerosis (MS-STAT)"
+  autores: "Chataway J et al."
+  revista: Lancet
+  ano: 2014
+  doi: 10.1016/S0140-6736(13)62242-4
+  pubmed: 24655729
+  tema: Neuroimunologia
+  subtema: Esclerose múltipla progressiva
+  resumo: "Fase 2: sinvastatina em dose alta reduziu a taxa anual de atrofia cerebral na EM secundariamente progressiva."
+  avaliacao_pdf:
+
+- titulo: "Effect of repurposed simvastatin on disability progression in secondary progressive multiple sclerosis (MS-STAT2)"
+  autores: "Chataway J et al."
+  revista: Lancet
+  ano: 2025
+  doi: 10.1016/S0140-6736(25)01039-6
+  pubmed: 41045938
+  tema: Neuroimunologia
+  subtema: Esclerose múltipla progressiva
+  resumo: "Fase 3: sinvastatina não retardou a progressão da incapacidade na EM secundariamente progressiva; o uso deve ficar restrito às indicações vasculares."
+  avaliacao_pdf:
+
+- titulo: "Efficacy and safety of a bodyweight-adjusted higher dose of ocrelizumab in relapsing (MUSETTE) and primary progressive (GAVOTTE) multiple sclerosis"
+  autores: "Hauser SL et al."
+  revista: Lancet
+  ano: 2026
+  doi: 10.1016/S0140-6736(26)00147-9
+  pubmed: 42208560
+  tema: Neuroimunologia
+  subtema: Esclerose múltipla progressiva
+  resumo: "Ocrelizumabe em dose mais alta ajustada ao peso não melhorou o controle da progressão da incapacidade na EM recorrente nem na primariamente progressiva."
+  avaliacao_pdf:
+
+- titulo: "Risk of new disease activity in patients with multiple sclerosis who continue or discontinue disease-modifying therapies (DISCOMS)"
+  autores: "Corboy JR et al."
+  revista: Lancet Neurol
+  ano: 2023
+  doi: 10.1016/S1474-4422(23)00154-0
+  pubmed: 37353277
+  tema: Neuroimunologia
+  subtema: "Esclerose múltipla: estratégia de tratamento"
+  resumo: "Em pacientes acima de 55 anos sem atividade recente, o ensaio não conseguiu concluir se suspender a terapia modificadora é não inferior a mantê-la; resultado inconclusivo, não um aval à suspensão."
+  avaliacao_pdf:
+
+- titulo: "Discontinuation of First-Line Disease-Modifying Therapy in Patients With Stable Multiple Sclerosis (DOT-MS)"
+  autores: "Coerver EME et al."
+  revista: JAMA Neurol
+  ano: 2025
+  doi: 10.1001/jamaneurol.2024.4164
+  pubmed: 39652340
+  tema: Neuroimunologia
+  subtema: "Esclerose múltipla: estratégia de tratamento"
+  resumo: "Mesmo em pacientes estáveis há mais de 5 anos, suspender a terapia de primeira linha levou à recorrência de atividade inflamatória na RM; o ensaio foi interrompido precocemente."
+  avaliacao_pdf:
+
+- titulo: "Comparison of switching to 6-week dosing of natalizumab versus continuing with 4-week dosing in patients with relapsing-remitting multiple sclerosis (NOVA)"
+  autores: "Foley JF et al."
+  revista: Lancet Neurol
+  ano: 2022
+  doi: 10.1016/S1474-4422(22)00143-0
+  pubmed: 35483387
+  tema: Neuroimunologia
+  subtema: "Esclerose múltipla: estratégia de tratamento"
+  resumo: "Dosagem de natalizumabe a cada 6 semanas manteve eficácia semelhante à dosagem a cada 4 semanas na maioria dos pacientes, estratégia estudada para reduzir o risco de LEMP."
+  avaliacao_pdf:
+
+- titulo: "Ten Years of Ocrelizumab in Relapsing Multiple Sclerosis (OPERA I e II)"
+  autores: "Hauser SL et al."
+  revista: JAMA Neurol
+  ano: 2026
+  doi: 10.1001/jamaneurol.2026.3507
+  pubmed: 42832215
+  tema: Neuroimunologia
+  subtema: "Esclerose múltipla: estratégia de tratamento"
+  resumo: "Dez anos de seguimento: ocrelizumabe contínuo preservou mais a função que o início com 2 anos de atraso, reforçando o tratamento precoce de alta eficácia."
+  avaliacao_pdf:
+
+- titulo: "Five Years of Ublituximab in Multiple Sclerosis (ULTIMATE I e II, extensão aberta)"
+  autores: "Cree BAC et al."
+  revista: JAMA Neurol
+  ano: 2026
+  doi: 10.1001/jamaneurol.2026.0007
+  pubmed: 41697690
+  tema: Neuroimunologia
+  subtema: "Esclerose múltipla: estratégia de tratamento"
+  resumo: "Extensão aberta: 5 anos de ublituximabe mantiveram a taxa de surtos muito baixa, e a maioria dos pacientes permaneceu sem progressão confirmada da incapacidade."
+  avaliacao_pdf:
+
+- titulo: "A randomized, controlled trial of corticosteroids in the treatment of acute optic neuritis (ONTT)"
+  autores: "Beck RW et al."
+  revista: N Engl J Med
+  ano: 1992
+  doi: 10.1056/NEJM199202273260901
+  pubmed: 1734247
+  tema: Neuroimunologia
+  subtema: Neurite óptica e surto desmielinizante
+  resumo: "Na neurite óptica aguda, metilprednisolona intravenosa seguida de prednisona oral acelerou a recuperação visual; prednisona oral isolada, nas doses usadas, foi ineficaz."
+  avaliacao_pdf:
+
+- titulo: "A randomized trial of plasma exchange in acute central nervous system inflammatory demyelinating disease"
+  autores: "Weinshenker BG et al."
+  revista: Ann Neurol
+  ano: 1999
+  doi: 10.1002/1531-8249(199912)46:6<878::aid-ana10>3.0.co;2-q
+  pubmed: 10589540
+  tema: Neuroimunologia
+  subtema: Neurite óptica e surto desmielinizante
+  resumo: "Em surtos desmielinizantes graves do SNC refratários a corticoide, a plasmaférese levou a recuperação neurológica funcionalmente importante em parte relevante dos pacientes."
+  avaliacao_pdf:
+
+- titulo: "Eculizumab in Aquaporin-4-Positive Neuromyelitis Optica Spectrum Disorder (PREVENT)"
+  autores: "Pittock SJ et al."
+  revista: N Engl J Med
+  ano: 2019
+  doi: 10.1056/NEJMoa1900866
+  pubmed: 31050279
+  tema: Neuroimunologia
+  subtema: Neuromielite óptica (NMOSD)
+  resumo: "Na NMOSD AQP4-IgG positiva, eculizumabe reduziu de forma acentuada o risco de surto; não houve diferença significativa nas medidas de progressão da incapacidade."
+  avaliacao_pdf:
+
+- titulo: "Inebilizumab for the treatment of neuromyelitis optica spectrum disorder (N-MOmentum)"
+  autores: "Cree BAC et al."
+  revista: Lancet
+  ano: 2019
+  doi: 10.1016/S0140-6736(19)31817-3
+  pubmed: 31495497
+  tema: Neuroimunologia
+  subtema: Neuromielite óptica (NMOSD)
+  resumo: "Inebilizumabe, anticorpo anti-CD19, reduziu o risco de surto de NMOSD em relação ao placebo."
+  avaliacao_pdf:
+
+- titulo: "Safety and efficacy of inebilizumab for the treatment of neuromyelitis optica spectrum disorder: end-of-study results (N-MOmentum)"
+  autores: "Cree BAC et al."
+  revista: Lancet Neurol
+  ano: 2024
+  doi: 10.1016/S1474-4422(24)00077-2
+  pubmed: 38760098
+  tema: Neuroimunologia
+  subtema: Neuromielite óptica (NMOSD)
+  resumo: "Análise final da fase aberta: o tratamento prolongado com inebilizumabe manteve benefício clínico sustentado na NMOSD."
+  avaliacao_pdf:
+
+- titulo: "Trial of Satralizumab in Neuromyelitis Optica Spectrum Disorder (SAkuraSky)"
+  autores: "Yamamura T et al."
+  revista: N Engl J Med
+  ano: 2019
+  doi: 10.1056/NEJMoa1901747
+  pubmed: 31774956
+  tema: Neuroimunologia
+  subtema: Neuromielite óptica (NMOSD)
+  resumo: "Satralizumabe (anti-receptor de IL-6) associado à imunossupressão reduziu o risco de surto na NMOSD, sem efeito sobre dor ou fadiga."
+  avaliacao_pdf:
+
+- titulo: "Safety and efficacy of satralizumab monotherapy in neuromyelitis optica spectrum disorder (SAkuraStar)"
+  autores: "Traboulsee A et al."
+  revista: Lancet Neurol
+  ano: 2020
+  doi: 10.1016/S1474-4422(20)30078-8
+  pubmed: 32333898
+  tema: Neuroimunologia
+  subtema: Neuromielite óptica (NMOSD)
+  resumo: "Satralizumabe em monoterapia reduziu a taxa de surtos de NMOSD em relação ao placebo; o benefício se concentrou nos pacientes AQP4-IgG positivos."
+  avaliacao_pdf:
+
+- titulo: "Safety and efficacy of rituximab in neuromyelitis optica spectrum disorders (RIN-1)"
+  autores: "Tahara M et al."
+  revista: Lancet Neurol
+  ano: 2020
+  doi: 10.1016/S1474-4422(20)30066-1
+  pubmed: 32199095
+  tema: Neuroimunologia
+  subtema: Neuromielite óptica (NMOSD)
+  resumo: "Ensaio japonês: rituximabe preveniu surtos por 72 semanas na NMOSD AQP4-positiva; amostra pequena e doença pouco ativa limitam as conclusões."
+  avaliacao_pdf:
+
+- titulo: "Long-Term Ravulizumab Efficacy and Safety in AQP4 Antibody-Positive Neuromyelitis Optica Spectrum Disorder: Final CHAMPION-NMOSD Results"
+  autores: "Pittock SJ et al."
+  revista: Neurol Neuroimmunol Neuroinflamm
+  ano: 2026
+  doi: 10.1212/NXI.0000000000200609
+  pubmed: 42441931
+  tema: Neuroimunologia
+  subtema: Neuromielite óptica (NMOSD)
+  resumo: "Resultados finais: ravulizumabe por mais de 3 anos manteve a redução do risco de surto na NMOSD AQP4-positiva, com segurança semelhante à já conhecida."
+  avaliacao_pdf:
+
+- titulo: "Treatment and prognostic factors for long-term outcome in patients with anti-NMDA receptor encephalitis: an observational cohort study"
+  autores: "Titulaer MJ et al."
+  revista: Lancet Neurol
+  ano: 2013
+  doi: 10.1016/S1474-4422(12)70310-1
+  pubmed: 23290630
+  tema: Neuroimunologia
+  subtema: Encefalites autoimunes
+  resumo: "Coorte observacional de 577 pacientes, não ensaio randomizado: a maioria dos pacientes com encefalite anti-NMDAR respondeu à imunoterapia, a de segunda linha foi útil após falha da primeira linha, e a recuperação levou até 18 meses."
+  avaliacao_pdf:
+
+- titulo: "Randomized Placebo-Controlled Trial of Intravenous Immunoglobulin in Autoimmune LGI1/CASPR2 Epilepsy"
+  autores: "Dubey D et al."
+  revista: Ann Neurol
+  ano: 2020
+  doi: 10.1002/ana.25655
+  pubmed: 31782181
+  tema: Neuroimunologia
+  subtema: Encefalites autoimunes
+  resumo: "Pequeno ensaio randomizado: imunoglobulina intravenosa reduziu crises na epilepsia autoimune LGI1/CASPR2, com efeito significativo no subgrupo LGI1; o recrutamento previsto não foi atingido."
+  avaliacao_pdf:
+
+- titulo: "Long-term maintenance of mycophenolate mofetil in anti-NMDA receptor encephalitis (LEARN)"
+  autores: "Gong X et al."
+  revista: J Neurol Neurosurg Psychiatry
+  ano: 2025
+  doi: 10.1136/jnnp-2024-335400
+  pubmed: 40015729
+  tema: Neuroimunologia
+  subtema: Encefalites autoimunes
+  resumo: "Na encefalite anti-NMDAR, micofenolato de mofetila como manutenção após a primeira linha reduziu o risco de recidiva e foi bem tolerado (evidência classe II)."
+  avaliacao_pdf:
+
+# ---------------------------------------------------------------------------
+# NEUROMUSCULAR — ensaios clínicos por subtema
+# ---------------------------------------------------------------------------
+
+- titulo: "Randomized Trial of Thymectomy in Myasthenia Gravis (MGTX)"
+  autores: "Wolfe GI et al."
+  revista: N Engl J Med
+  ano: 2016
+  doi: 10.1056/NEJMoa1602489
+  pubmed: 27509100
+  tema: Neuromuscular
+  subtema: Miastenia gravis
+  resumo: "Na miastenia gravis generalizada AChR-positiva sem timoma, a timectomia melhorou os desfechos clínicos e reduziu a necessidade de prednisona em 3 anos."
+  avaliacao_pdf:
+
+- titulo: "Safety and efficacy of eculizumab in anti-acetylcholine receptor antibody-positive refractory generalised myasthenia gravis (REGAIN)"
+  autores: "Howard JF et al."
+  revista: Lancet Neurol
+  ano: 2017
+  doi: 10.1016/S1474-4422(17)30369-1
+  pubmed: 29066163
+  tema: Neuromuscular
+  subtema: Miastenia gravis
+  resumo: "Na miastenia refratária AChR-positiva, eculizumabe não atingiu o desfecho primário (MG-ADL pela análise worst-rank); análises de sensibilidade e desfechos secundários favoreceram o tratamento."
+  avaliacao_pdf:
+
+- titulo: "Safety, efficacy, and tolerability of efgartigimod in patients with generalised myasthenia gravis (ADAPT)"
+  autores: "Howard JF et al."
+  revista: Lancet Neurol
+  ano: 2021
+  doi: 10.1016/S1474-4422(21)00159-9
+  pubmed: 34146511
+  tema: Neuromuscular
+  subtema: Miastenia gravis
+  resumo: "Efgartigimode, antagonista do FcRn, foi eficaz e bem tolerado na miastenia gravis generalizada, com ciclos guiados pela resposta clínica."
+  avaliacao_pdf:
+
+- titulo: "Terminal Complement Inhibitor Ravulizumab in Generalized Myasthenia Gravis (CHAMPION-MG)"
+  autores: "Vu T et al."
+  revista: NEJM Evid
+  ano: 2022
+  doi: 10.1056/EVIDoa2100066
+  pubmed: 38319212
+  tema: Neuromuscular
+  subtema: Miastenia gravis
+  resumo: "Ravulizumabe, inibidor do complemento terminal de longa ação, trouxe melhora rápida e sustentada na miastenia generalizada AChR-positiva."
+  avaliacao_pdf:
+
+- titulo: "Safety and efficacy of zilucoplan in patients with generalised myasthenia gravis (RAISE)"
+  autores: "Howard JF et al."
+  revista: Lancet Neurol
+  ano: 2023
+  doi: 10.1016/S1474-4422(23)00080-7
+  pubmed: 37059508
+  tema: Neuromuscular
+  subtema: Miastenia gravis
+  resumo: "Zilucoplan, inibidor de C5 subcutâneo autoaplicado, trouxe melhora rápida e clinicamente relevante na miastenia generalizada AChR-positiva."
+  avaliacao_pdf:
+
+- titulo: "Safety and efficacy of rozanolixizumab in patients with generalised myasthenia gravis (MycarinG)"
+  autores: "Bril V et al."
+  revista: Lancet Neurol
+  ano: 2023
+  doi: 10.1016/S1474-4422(23)00077-7
+  pubmed: 37059507
+  tema: Neuromuscular
+  subtema: Miastenia gravis
+  resumo: "Rozanolixizumabe, antagonista do FcRn subcutâneo, melhorou desfechos relatados pelo paciente e pelo investigador na miastenia generalizada."
+  avaliacao_pdf:
+
+- titulo: "Phase 2 Trial of Rituximab in Acetylcholine Receptor Antibody-Positive Generalized Myasthenia Gravis (BeatMG)"
+  autores: "Nowak RJ et al."
+  revista: Neurology
+  ano: 2022
+  doi: 10.1212/WNL.0000000000013121
+  pubmed: 34857535
+  tema: Neuromuscular
+  subtema: Miastenia gravis
+  resumo: "Fase 2: rituximabe foi seguro, mas com baixa probabilidade de efeito poupador de corticoide clinicamente relevante na miastenia AChR-positiva leve a moderada."
+  avaliacao_pdf:
+
+- titulo: "Efficacy and Safety of Rituximab for New-Onset Generalized Myasthenia Gravis (RINOMAX)"
+  autores: "Piehl F et al."
+  revista: JAMA Neurol
+  ano: 2022
+  doi: 10.1001/jamaneurol.2022.2887
+  pubmed: 36121672
+  tema: Neuromuscular
+  subtema: Miastenia gravis
+  resumo: "Na miastenia generalizada de início recente, dose única de rituximabe aumentou a chance de manifestações mínimas e reduziu a necessidade de medicação de resgate."
+  avaliacao_pdf:
+
+- titulo: "A Phase 3 Trial of Inebilizumab in Generalized Myasthenia Gravis (MINT)"
+  autores: "Nowak RJ et al."
+  revista: N Engl J Med
+  ano: 2025
+  doi: 10.1056/NEJMoa2501561
+  pubmed: 40202593
+  tema: Neuromuscular
+  subtema: Miastenia gravis
+  resumo: "Inebilizumabe (anti-CD19) melhorou a função e reduziu a gravidade da miastenia generalizada AChR-positiva ou MuSK-positiva."
+  avaliacao_pdf:
+
+- titulo: "Safety and efficacy of nipocalimab in adults with generalised myasthenia gravis (Vivacity-MG3)"
+  autores: "Antozzi C et al."
+  revista: Lancet Neurol
+  ano: 2025
+  doi: 10.1016/S1474-4422(24)00498-8
+  pubmed: 39862879
+  tema: Neuromuscular
+  subtema: Miastenia gravis
+  resumo: "Nipocalimabe, antagonista do FcRn, associado ao tratamento padrão manteve o controle da doença por 6 meses em uma população ampla com miastenia generalizada."
+  avaliacao_pdf:
+
+- titulo: "Safety and efficacy of satralizumab in patients with generalised myasthenia gravis (LUMINESCE)"
+  autores: "Habib AA et al."
+  revista: Lancet Neurol
+  ano: 2025
+  doi: 10.1016/S1474-4422(24)00514-3
+  pubmed: 39862880
+  tema: Neuromuscular
+  subtema: Miastenia gravis
+  resumo: "Satralizumabe trouxe apenas melhoras pequenas em relação ao placebo na miastenia generalizada AChR-positiva em 24 semanas."
+  avaliacao_pdf:
+
+- titulo: "Efficacy and safety of cemdisiran siRNA in myasthenia gravis (NIMBLE)"
+  autores: "Vu T et al."
+  revista: Lancet
+  ano: 2026
+  doi: 10.1016/S0140-6736(26)00690-2
+  pubmed: 42030965
+  tema: Neuromuscular
+  subtema: Miastenia gravis
+  resumo: "Cemdisiran, RNA de interferência contra C5 aplicado a cada 3 meses, isolado ou combinado, foi eficaz e bem tolerado na miastenia generalizada."
+  avaliacao_pdf:
+
+- titulo: "Efficacy and Safety of Gefurulimab in Generalized Myasthenia Gravis (PREVAIL)"
+  autores: "Gwathmey KG et al."
+  revista: JAMA Neurol
+  ano: 2026
+  doi: 10.1001/jamaneurol.2026.2333
+  pubmed: 42507440
+  tema: Neuromuscular
+  subtema: Miastenia gravis
+  resumo: "Gefurulimabe, inibidor de C5 subcutâneo semanal autoaplicado, trouxe benefício precoce e sustentado na miastenia generalizada AChR-positiva."
+  avaliacao_pdf:
+
+- titulo: "Plasmapheresis and acute Guillain-Barré syndrome"
+  autores: "Guillain-Barré Syndrome Study Group"
+  revista: Neurology
+  ano: 1985
+  doi: 
+  pubmed: 4022342
+  tema: Neuromuscular
+  subtema: Guillain-Barré e PIDC
+  resumo: "Primeiro grande ensaio na síndrome de Guillain-Barré: plasmaférese acelerou a recuperação, com benefício maior quando iniciada nos primeiros 7 dias."
+  avaliacao_pdf:
+
+- titulo: "A randomized trial comparing intravenous immune globulin and plasma exchange in Guillain-Barré syndrome"
+  autores: "van der Meché FG et al."
+  revista: N Engl J Med
+  ano: 1992
+  doi: 10.1056/NEJM199204233261705
+  pubmed: 1552913
+  tema: Neuromuscular
+  subtema: Guillain-Barré e PIDC
+  resumo: "Ensaio holandês: imunoglobulina intravenosa foi pelo menos tão eficaz quanto a plasmaférese na síndrome de Guillain-Barré, e possivelmente superior."
+  avaliacao_pdf:
+
+- titulo: "Randomised trial of plasma exchange, intravenous immunoglobulin, and combined treatments in Guillain-Barré syndrome"
+  autores: "Plasma Exchange/Sandoglobulin Guillain-Barré Syndrome Trial Group"
+  revista: Lancet
+  ano: 1997
+  doi: 
+  pubmed: 9014908
+  tema: Neuromuscular
+  subtema: Guillain-Barré e PIDC
+  resumo: "Na síndrome de Guillain-Barré grave, plasmaférese e imunoglobulina intravenosa tiveram eficácia equivalente; a combinação das duas não trouxe vantagem significativa."
+  avaliacao_pdf:
+
+- titulo: "Second intravenous immunoglobulin dose in patients with Guillain-Barré syndrome with poor prognosis (SID-GBS)"
+  autores: "Walgaard C et al."
+  revista: Lancet Neurol
+  ano: 2021
+  doi: 10.1016/S1474-4422(20)30494-4
+  pubmed: 33743237
+  tema: Neuromuscular
+  subtema: Guillain-Barré e PIDC
+  resumo: "Na síndrome de Guillain-Barré com mau prognóstico, uma segunda dose de imunoglobulina não trouxe benefício e aumentou eventos adversos graves."
+  avaliacao_pdf:
+
+- titulo: "Intravenous immune globulin (10% caprylate-chromatography purified) for the treatment of chronic inflammatory demyelinating polyradiculoneuropathy (ICE)"
+  autores: "Hughes RA et al."
+  revista: Lancet Neurol
+  ano: 2008
+  doi: 10.1016/S1474-4422(07)70329-0
+  pubmed: 18178525
+  tema: Neuromuscular
+  subtema: Guillain-Barré e PIDC
+  resumo: "Maior ensaio em PIDC à época: imunoglobulina intravenosa foi eficaz e segura no curto e no longo prazo."
+  avaliacao_pdf:
+
+- titulo: "Subcutaneous immunoglobulin for maintenance treatment in chronic inflammatory demyelinating polyneuropathy (PATH)"
+  autores: "van Schaik IN et al."
+  revista: Lancet Neurol
+  ano: 2018
+  doi: 10.1016/S1474-4422(17)30378-2
+  pubmed: 29122523
+  tema: Neuromuscular
+  subtema: Guillain-Barré e PIDC
+  resumo: "Na manutenção da PIDC, imunoglobulina subcutânea nas duas doses testadas reduziu recaídas em relação ao placebo e foi bem tolerada."
+  avaliacao_pdf:
+
+- titulo: "Safety, tolerability, and efficacy of subcutaneous efgartigimod in patients with chronic inflammatory demyelinating polyradiculoneuropathy (ADHERE)"
+  autores: "Allen JA et al."
+  revista: Lancet Neurol
+  ano: 2024
+  doi: 10.1016/S1474-4422(24)00309-0
+  pubmed: 39304241
+  tema: Neuromuscular
+  subtema: Guillain-Barré e PIDC
+  resumo: "Ensaio de retirada randomizada: entre respondedores, efgartigimode subcutâneo reduziu o risco de recaída da PIDC em relação ao placebo."
+  avaliacao_pdf:
