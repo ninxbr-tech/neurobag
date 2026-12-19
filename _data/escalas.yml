@@ -11,7 +11,7 @@
 #         cortes, referencia, pdf (opcional), link_oficial (opcional),
 #         calculadora (opcional: id da calculadora, ex.: meem — mostra o
 #         botão "Calculadora" que abre /calculadoras/#meem)
-# Categorias usadas nos filtros: Cognição (pode criar novas)
+# Categorias usadas nos filtros: Cognição, Funções executivas, Funcionalidade (pode criar novas)
 # =================================================================
 
 - sigla: MEEM
@@ -22,18 +22,19 @@
   pontuacao: 0–30
   cortes: "Por escolaridade (Brucki et al., 2003): analfabetos 20; 1–4 anos 25; 5–8 anos 26,5; 9–11 anos 28; ≥ 12 anos 29."
   referencia: Folstein MF et al. J Psychiatr Res 1975. Brucki SMD et al. Arq Neuropsiquiatr 2003;61:777-81.
-  pdf:
+  pdf: meem.pdf
   calculadora: meem
 
-- sigla: MEEM-G
-  nome: Mini-Exame do Estado Mental — versão MEEM-G
+- sigla: MEEM-g
+  nome: Mini-Exame do Estado Mental – grave
   categoria: Cognição
-  descricao: Variante do MEEM. (Descrição e referência a completar.)
+  descricao: Versão para demência moderada a grave, em que o MEEM tem efeito chão — nome, data de nascimento, repetição, comandos, nomeação, desenho, escrita, fluência e soletração.
   tempo: 5–10 min
   pontuacao: 0–30
-  cortes:
-  referencia:
-  pdf:
+  cortes: "Sem ponto de corte na folha; escores menores indicam maior gravidade (útil para seguimento)."
+  referencia: Wajman JR, 2006. Baseado no Severe MMSE — Harrell LE et al. Alzheimer Dis Assoc Disord 2000;14:168-75.
+  pdf: meem-g.pdf
+  calculadora: meem-g
 
 - sigla: MoCA
   nome: Montreal Cognitive Assessment
@@ -42,9 +43,9 @@
   tempo: 10–12 min
   pontuacao: 0–30
   cortes: "< 26 sugere comprometimento (acrescentar 1 ponto se escolaridade ≤ 12 anos). Pontos de corte brasileiros variam conforme escolaridade."
-  referencia: Nasreddine ZS et al. J Am Geriatr Soc 2005;53:695-9. Uso sujeito a licença/certificação em mocacognition.com.
+  referencia: Nasreddine ZS et al. J Am Geriatr Soc 2005;53:695-9. Versão experimental brasileira — Sarmento AL, Bertolucci PHF, Wajman JR (UNIFESP, 2007). Uso sujeito a licença/certificação em mocacognition.com.
   link_oficial: https://mocacognition.com
-  pdf:
+  pdf: moca.pdf
   calculadora: moca
 
 - sigla: ACE-R
@@ -55,7 +56,7 @@
   pontuacao: 0–100
   cortes: "Versão brasileira (Carvalho & Caramelli, 2007): ≤ 78 sugere demência."
   referencia: Mioshi E et al. Int J Geriatr Psychiatry 2006;21:1078-85. Carvalho VA, Caramelli P. Dement Neuropsychol 2007;1:212-6.
-  pdf:
+  pdf: ace-r.pdf
   calculadora: ace-r
 
 - sigla: BBRC
@@ -63,8 +64,30 @@
   categoria: Cognição
   descricao: Memória de figuras (nomeação, incidental, imediata, aprendizado, tardia e reconhecimento), fluência verbal e teste do relógio. Pouco influenciada pela escolaridade.
   tempo: 8–12 min
-  pontuacao: Memória tardia 0–10
-  cortes: "Memória tardia ≤ 5 sugere comprometimento (Nitrini et al.)."
-  referencia: Nitrini R et al. Arq Neuropsiquiatr 1994; Nitrini R et al. J Int Neuropsychol Soc 2004;10:634-8.
-  pdf:
+  pontuacao: Subtestes de 0–10 (sem escore total)
+  cortes: "Aprendizado < 7, memória tardia < 6 e fluência < 13 (alfabetizados) ou < 9 (analfabetos) sugerem comprometimento; reconhecimento < 9 e nomeação < 9 também são anormais."
+  referencia: Nitrini R et al. Arq Neuropsiquiatr 1994;52:457-65; Nitrini R et al. J Int Neuropsychol Soc 2004;10:634-8.
+  pdf: bbrc.pdf
   calculadora: bbrc
+
+- sigla: ADEMEC
+  nome: Avaliação Breve das Funções Executivas
+  categoria: Funções executivas
+  descricao: Vigilância, extensão de dígitos, go/no-go, aplauso, Luria, desenho do relógio, fluência fonêmica, julgamento, provérbios, semelhanças e diferenças (INC – SEDDICC, versão 2016).
+  tempo: 10–15 min
+  pontuacao: 0–25
+  cortes: "Sem ponto de corte na folha; interpretar o padrão de alterações por domínio."
+  referencia: INC — Setor de Demências e de Outros Distúrbios da Cognição e do Comportamento (SEDDICC). Avaliação Breve das Funções Executivas, versão 2016.
+  pdf: ademec.pdf
+  calculadora: ademec
+
+- sigla: Katz
+  nome: Índice de Katz — Atividades Básicas de Vida Diária
+  categoria: Funcionalidade
+  descricao: Banho, vestir-se, uso do vaso sanitário, transferências, continência e alimentação. Resultado expresso pelo número de atividades com dependência.
+  tempo: 5 min
+  pontuacao: 0–6 atividades dependentes
+  cortes: "0 = independente para todas as atividades; 6 = dependente para todas."
+  referencia: Katz S et al. JAMA 1963;185:914-9. Lino VTS et al. Cad Saúde Pública 2008;24:103-12.
+  pdf: katz.pdf
+  calculadora: katz

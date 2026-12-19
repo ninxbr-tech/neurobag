@@ -31,22 +31,26 @@ NB.add({
 });
 
 NB.add({
-    id: 'katz', nome: 'Índice de Katz', grupo: 'Cognição e funcionalidade',
-    descricao: 'Atividades básicas de vida diária — marque as atividades realizadas de forma INDEPENDENTE (0–6).',
-    ref: 'Katz S et al. JAMA 1963;185:914-9. Adaptação brasileira: Lino VTS et al. Cad Saúde Pública 2008;24:103-12.',
-    itens: [
-      { tipo: 'check', label: 'Banho — sem ajuda ou ajuda apenas para uma parte do corpo', pontos: 1 },
-      { tipo: 'check', label: 'Vestir-se — pega as roupas e se veste sem ajuda (exceto amarrar sapatos)', pontos: 1 },
-      { tipo: 'check', label: 'Higiene pessoal — vai ao banheiro, usa e se arruma sem ajuda', pontos: 1 },
-      { tipo: 'check', label: 'Transferência — deita/levanta da cama e cadeira sem ajuda', pontos: 1 },
-      { tipo: 'check', label: 'Continência — controle completo de urina e fezes', pontos: 1 },
-      { tipo: 'check', label: 'Alimentação — alimenta-se sem ajuda (exceto cortar carne/passar manteiga)', pontos: 1 }
-    ],
-    interpretar: function (t) {
-      if (t >= 5) return { titulo: 'Independente', detalhe: t + ' de 6 atividades independentes' };
-      if (t >= 3) return { titulo: 'Dependência parcial (moderada)', detalhe: t + ' de 6 atividades independentes' };
-      return { titulo: 'Dependência importante', detalhe: t + ' de 6 atividades independentes' };
-    }
+  id: 'katz', nome: 'Índice de Katz', grupo: 'Cognição e funcionalidade',
+  sinonimos: 'atividades básicas de vida diária ABVD',
+  descricao: 'Atividades básicas de vida diária — marque a descrição que melhor se adapta em cada área. O resultado é o número de atividades em que o paciente é dependente (0–6).',
+  ref: 'Katz S et al. JAMA 1963;185:914-9. Adaptação brasileira: Lino VTS et al. Cad Saúde Pública 2008;24:103-12. Ajuda parcial no banho (uma parte do corpo), para amarrar sapatos ou para cortar carne/passar manteiga não caracteriza dependência.',
+  ocultarPontos: true,
+  itens: [
+    { id: 'ban', label: 'Tomar banho (leito, banheira ou chuveiro)', opcoes: [['Não recebe ajuda', 0], ['Recebe ajuda para lavar apenas uma parte do corpo (ex.: costas ou uma perna)', 0], ['Recebe ajuda para lavar mais de uma parte do corpo, ou não toma banho sozinho', 1]] },
+    { id: 'ves', label: 'Vestir-se', opcoes: [['Pega as roupas e veste-se completamente, sem ajuda', 0], ['Pega as roupas e veste-se sem ajuda, exceto para amarrar os sapatos', 0], ['Recebe ajuda para pegar as roupas ou vestir-se, ou permanece parcial ou completamente sem roupa', 1]] },
+    { id: 'vas', label: 'Uso do vaso sanitário', opcoes: [['Vai ao banheiro, limpa-se e ajeita as roupas sem ajuda (pode usar bengala, andador, cadeira de rodas, comadre/urinol à noite)', 0], ['Recebe ajuda para ir ao banheiro, limpar-se, ajeitar as roupas ou usar comadre/urinol', 1], ['Não vai ao banheiro para as eliminações fisiológicas', 1]] },
+    { id: 'tra', label: 'Transferências', opcoes: [['Deita-se e sai da cama, senta-se e levanta-se da cadeira sem ajuda (pode usar bengala ou andador)', 0], ['Deita-se e sai da cama e/ou senta-se e levanta-se da cadeira com ajuda', 1], ['Não sai da cama', 1]] },
+    { id: 'con', label: 'Continência', opcoes: [['Controla inteiramente a micção e a evacuação', 0], ['Tem "acidentes" ocasionais', 1], ['Necessita de ajuda para manter o controle; usa cateter ou é incontinente', 1]] },
+    { id: 'ali', label: 'Alimentação', opcoes: [['Alimenta-se sem ajuda', 0], ['Alimenta-se sozinho, mas recebe ajuda para cortar carne ou passar manteiga no pão', 0], ['Recebe ajuda para alimentar-se, ou é alimentado parcial ou totalmente por sonda ou via intravenosa', 1]] }
+  ],
+  calcular: function (v) {
+    var ks = ['ban', 'ves', 'vas', 'tra', 'con', 'ali'], n = 0, d = 0;
+    ks.forEach(function (k) { if (v[k] != null) { n++; d += v[k]; } });
+    if (n < 6) return { valor: d, max: 6, incompleto: n + ' de 6 áreas avaliadas' };
+    var nomes = ['INDEPENDENTE para todas as atividades', 'Dependente para UMA atividade', 'Dependente para DUAS atividades', 'Dependente para TRÊS atividades', 'Dependente para QUATRO atividades', 'Dependente para CINCO atividades', 'Dependente para TODAS as atividades'];
+    return { valor: d, max: 6, titulo: d + ' — ' + nomes[d], detalhe: d === 0 ? 'Independente nas atividades básicas de vida diária' : d <= 2 ? 'Dependência parcial' : 'Dependência importante' };
+  }
 });
 
 function pts(n) { var o = []; for (var i = 0; i <= n; i++) o.push([String(i), i]); return o; }
@@ -119,37 +123,109 @@ NB.add({
 });
 
 NB.add({
+  id: 'meem-g', nome: 'MEEM-g (grave)', grupo: 'Cognição e funcionalidade',
+  sinonimos: 'Mini Exame do Estado Mental grave Severe Mini-Mental SMMSE Wajman demência grave',
+  descricao: 'Mini Exame do Estado Mental – grave — avaliação de pacientes com demência moderada a grave, em quem o MEEM tem efeito chão (0–30).',
+  ref: 'Versão brasileira: Wajman JR, 2006. Instrumento original: Harrell LE et al. Alzheimer Dis Assoc Disord 2000;14:168-75 (Severe Mini-Mental State Examination).',
+  ocultarPontos: true,
+  itens: [
+    { tipo: 'titulo', label: 'Nome do paciente', hint: '1 ponto se a resposta for próxima do correto; 3 pontos se completamente correta.' },
+    { id: 'n1', label: 'Primeiro nome', opcoes: [['Incorreto', 0], ['Próximo do correto (1)', 1], ['Completamente correto (3)', 3]] },
+    { id: 'n2', label: 'Último nome', opcoes: [['Incorreto', 0], ['Próximo do correto (1)', 1], ['Completamente correto (3)', 3]] },
+    { id: 'dn', label: 'Data de nascimento', opcoes: [['Incorreta', 0], ['Qualquer elemento correto (1)', 1], ['Completamente correta (2)', 2]] },
+    { id: 'rp', label: 'Repita as palavras: pássaro, casa, sombrinha (1 ponto cada)', opcoes: pts(3) },
+    { tipo: 'titulo', label: 'Siga as instruções', hint: '1 ponto por atender o comando; 2 pontos por manter o comando após 5 segundos, até que se ordene que pare.' },
+    { id: 'mao', label: 'Levante a sua mão', opcoes: [['Não atende', 0], ['Atende (1)', 1], ['Atende e mantém (2)', 2]] },
+    { id: 'olh', label: 'Feche os seus olhos', opcoes: [['Não atende', 0], ['Atende (1)', 1], ['Atende e mantém (2)', 2]] },
+    { id: 'nom', label: 'Nomeação de objetos simples: caneta, relógio, sapato (1 ponto cada)', opcoes: pts(3) },
+    { id: 'cir', label: 'Desenhe um círculo (a partir de um comando)', opcoes: pts(1) },
+    { id: 'qua', label: 'Cópia de um quadrado', opcoes: pts(1) },
+    { tipo: 'titulo', label: 'Escrever o nome', hint: '1 ponto se a resposta for aproximada; 2 pontos se completamente correta.' },
+    { id: 'e1', label: 'Primeiro nome', opcoes: [['Incorreto', 0], ['Aproximado (1)', 1], ['Completamente correto (2)', 2]] },
+    { id: 'e2', label: 'Último nome', opcoes: [['Incorreto', 0], ['Aproximado (1)', 1], ['Completamente correto (2)', 2]] },
+    { id: 'flu', label: 'Fluência de animais (número em 1 minuto)', opcoes: [['Nenhum', 0], ['1–2 animais (1)', 1], ['3–4 animais (2)', 2], ['Mais de 4 animais (3)', 3]] },
+    { id: 'boi', label: 'Soletre a palavra "BOI" (1 ponto por letra dita na ordem correta)', opcoes: pts(3) }
+  ],
+  calcular: function (v) {
+    var ks = ['n1', 'n2', 'dn', 'rp', 'mao', 'olh', 'nom', 'cir', 'qua', 'e1', 'e2', 'flu', 'boi'], t = 0, n = 0;
+    ks.forEach(function (k) { if (v[k] != null) { t += v[k]; n++; } });
+    if (n < ks.length) return { valor: t, max: 30, incompleto: n + ' de ' + ks.length + ' itens preenchidos' };
+    return { valor: t, max: 30, titulo: 'MEEM-g ' + t + '/30', detalhe: 'Escores menores indicam maior gravidade. Útil para acompanhar a evolução na demência avançada.' };
+  }
+});
+
+function bin(lbl, hint) { return { label: lbl, hint: hint, opcoes: [['Alterado / não realizou', 0], ['Normal', 1]] }; }
+function dois(lbl, hint) { return { label: lbl, hint: hint, opcoes: [['0', 0], ['1', 1], ['2', 2]] }; }
+NB.add({
+  id: 'ademec', nome: 'Avaliação Breve das Funções Executivas', grupo: 'Cognição e funcionalidade',
+  sinonimos: 'ADEMEC SEDDICC INC funções executivas go no go Luria aplauso digit span vigilância',
+  descricao: 'Bateria breve de funções executivas (INC – SEDDICC, versão 2016): atenção, memória operacional, controle inibitório, flexibilidade mental, fluência, julgamento e abstração (0–25).',
+  ref: 'INC — Setor de Demências e de Outros Distúrbios da Cognição e do Comportamento (SEDDICC). Avaliação Breve das Funções Executivas, versão 2016. Desenho do relógio: Sunderland T et al. J Am Geriatr Soc 1989;37:725-9.',
+  ocultarPontos: true,
+  itens: [
+    bin('1. Teste de vigilância (bater na mesa ao ouvir a letra "A")', 'Não se atribuem pontos se ≥ 2 erros.'),
+    bin('2a. Extensão de dígitos — ordem direta', 'Normal: acerto de 7 ± 2 dígitos.'),
+    bin('2b. Extensão de dígitos — ordem inversa', 'Normal: acerto de 5 ± 2 dígitos.'),
+    bin('3. Go – No go (controle inibitório)', 'Levantar a mão com 1 batida; não levantar com 2 batidas.'),
+    bin('4. Teste do aplauso (flexibilidade mental)', 'Perseveração quando ultrapassa o número de palmas.'),
+    bin('5. Luria "punho-borda-palma" (flexibilidade mental)'),
+    { label: '6. Desenho do relógio (Sunderland)', hint: 'Pontuação de 1 a 10 aplicada em folha separada.', opcoes: [['0 — não realizado', 0], ['1', 1], ['2', 2], ['3', 3], ['4', 4], ['5', 5], ['6', 6], ['7', 7], ['8', 8], ['9', 9], ['10', 10]] },
+    bin('7. Fluência verbal fonêmica (letra "P" ou FAR, 1 minuto)', 'Excluir nomes próprios e variantes gramaticais.'),
+    dois('8. Julgamento e resolução de problemas', 'Localizar um amigo em cidade desconhecida; fumaça saindo da janela do vizinho (1 ponto cada).'),
+    dois('9. Abstração — provérbios', '"Água mole em pedra dura…"; "Cavalo dado não se olha os dentes" (1 ponto cada).'),
+    dois('10. Semelhanças', 'Carro e avião; relógio e régua (1 ponto cada).'),
+    dois('11. Diferenças', 'Mentira e engano; preguiça e ficar à toa (1 ponto cada).')
+  ],
+  calcular: function (v) {
+    var t = 0, n = 0, tot = 0;
+    Object.keys(v).forEach(function (k) { tot++; if (v[k] != null) { t += v[k]; n++; } });
+    if (n < tot) return { valor: t, max: 25, incompleto: n + ' de ' + tot + ' itens preenchidos' };
+    return { valor: t, max: 25, titulo: 'Total ' + t + '/25', detalhe: 'A folha não define ponto de corte; interpretar o padrão de alterações por domínio no contexto clínico.' };
+  }
+});
+
+NB.add({
   id: 'bbrc', nome: 'BBRC', grupo: 'Cognição e funcionalidade',
   sinonimos: 'Bateria Breve de Rastreio Cognitivo figuras Nitrini memória tardia',
-  descricao: 'Bateria Breve de Rastreio Cognitivo (teste das 10 figuras) — registre cada subteste; a memória tardia é o principal parâmetro.',
-  ref: 'Nitrini R et al. Arq Neuropsiquiatr 1994;52:457-65. Nitrini R et al. J Int Neuropsychol Soc 2004;10:634-8. Fluência verbal: Brucki SMD et al. Arq Neuropsiquiatr 1997;55:56-61.',
+  descricao: 'Bateria Breve de Rastreio Cognitivo (teste das 10 figuras) — registre cada subteste. Aprendizado, memória tardia e fluência verbal são os mais importantes para o diagnóstico de demência.',
+  ref: 'Nitrini R et al. Arq Neuropsiquiatr 1994;52:457-65. Nitrini R et al. J Int Neuropsychol Soc 2004;10:634-8. Critérios de interpretação conforme a folha da bateria.',
   itens: [
-    { id: 'nom', tipo: 'numero', label: 'Nomeação (percepção visual e nomeação)', unidade: '/ 10', min: 0, max: 10, passo: 1 },
-    { id: 'inc', tipo: 'numero', label: 'Memória incidental', unidade: '/ 10', min: 0, max: 10, passo: 1 },
+    { id: 'per', tipo: 'numero', label: 'Percepção visual correta', unidade: '/ 10', min: 0, max: 10, passo: 1 },
+    { id: 'nom', tipo: 'numero', label: 'Nomeação correta', unidade: '/ 10', min: 0, max: 10, passo: 1 },
+    { id: 'inc', tipo: 'numero', label: 'Memória incidental', unidade: '/ 10', min: 0, max: 10, passo: 1, hint: 'Não é usada para o diagnóstico.' },
     { id: 'ime', tipo: 'numero', label: 'Memória imediata', unidade: '/ 10', min: 0, max: 10, passo: 1 },
     { id: 'apr', tipo: 'numero', label: 'Aprendizado', unidade: '/ 10', min: 0, max: 10, passo: 1 },
     { id: 'flu', tipo: 'numero', label: 'Fluência verbal (animais em 1 minuto)', unidade: 'animais', min: 0, max: 60, passo: 1 },
-    { id: 'rel', tipo: 'numero', label: 'Desenho do relógio (Sunderland)', unidade: '/ 10', min: 0, max: 10, passo: 1 },
+    { id: 'rel', tipo: 'numero', label: 'Desenho do relógio (Sunderland, 1–10)', unidade: '/ 10', min: 0, max: 10, passo: 1, hint: 'Mais influenciado pela escolaridade; útil na demência com corpos de Lewy.' },
     { id: 'tar', tipo: 'numero', label: 'Memória tardia (5 minutos)', unidade: '/ 10', min: 0, max: 10, passo: 1 },
-    { id: 'rec', tipo: 'numero', label: 'Reconhecimento (acertos − intrusões)', unidade: '/ 10', min: 0, max: 10, passo: 1 },
-    { id: 'esc', tipo: 'select', label: 'Escolaridade', opcoes: [['Menos de 8 anos', 0], ['8 anos ou mais', 1]], padrao: 1 }
+    { id: 'rec', tipo: 'numero', label: 'Reconhecimento (corretas − intrusões)', unidade: '/ 10', min: -10, max: 10, passo: 1 },
+    { id: 'esc', tipo: 'select', label: 'Escolaridade', opcoes: [['Alfabetizado', 1], ['Analfabeto', 0]], padrao: 1 }
   ],
   calcular: function (v) {
-    if (v.tar == null) return { valor: '—', incompleto: 'Informe ao menos a memória tardia' };
-    var alta = v.esc === '1';
-    var corteFlu = alta ? 13 : 9;
-    function cel(x, u) { return x == null ? '—' : x + (u || ''); }
-    var linhas = [
-      ['Nomeação', cel(v.nom, '/10'), ''], ['Memória incidental', cel(v.inc, '/10'), ''], ['Memória imediata', cel(v.ime, '/10'), ''],
-      ['Aprendizado', cel(v.apr, '/10'), ''],
-      { cols: ['Fluência verbal', cel(v.flu), v.flu == null ? '' : v.flu < corteFlu ? 'Alterada (< ' + corteFlu + ')' : 'Normal'], destaque: v.flu != null && v.flu < corteFlu },
-      ['Desenho do relógio', cel(v.rel, '/10'), ''],
-      { cols: ['Memória tardia', cel(v.tar, '/10'), v.tar <= 5 ? 'Alterada (≤ 5)' : 'Normal'], destaque: v.tar <= 5 },
-      ['Reconhecimento', cel(v.rec, '/10'), '']
+    var cortes = [
+      ['per', 'Percepção visual', 9, '/10', '≥ 9 (mais de um erro sugere distúrbio perceptivo)'],
+      ['nom', 'Nomeação', 9, '/10', '≥ 9 (mais de um erro sugere distúrbio de nomeação)'],
+      ['inc', 'Memória incidental', null, '/10', 'Não usada no diagnóstico'],
+      ['ime', 'Memória imediata', 5, '/10', '≥ 5 (abaixo indica comprometimento da atenção)'],
+      ['apr', 'Aprendizado', 7, '/10', '≥ 7'],
+      ['flu', 'Fluência verbal', v.esc === '0' ? 9 : 13, '', v.esc === '0' ? '≥ 9 (analfabetos)' : '≥ 13 (alfabetizados)'],
+      ['rel', 'Desenho do relógio', null, '/10', '10–6 relógio e números corretos'],
+      ['tar', 'Memória tardia', 6, '/10', '≥ 6'],
+      ['rec', 'Reconhecimento', 9, '/10', '≥ 9 (normal = 10)']
     ];
-    var html = NB.tabela(['Subteste', 'Resultado', 'Interpretação'], linhas);
-    return v.tar <= 5 ? { valor: v.tar, max: 10, titulo: 'Memória tardia alterada', detalhe: 'Memória tardia ≤ 5 sugere comprometimento da memória episódica.', html: html }
-      : { valor: v.tar, max: 10, titulo: 'Memória tardia preservada', detalhe: 'Memória tardia ≥ 6.', html: html };
+    var preench = cortes.filter(function (c) { return v[c[0]] != null; }).length;
+    if (!preench) return { valor: '—', incompleto: 'Preencha os subtestes realizados' };
+    var alterados = [];
+    var linhas = cortes.map(function (c) {
+      var x = v[c[0]], alt = x != null && c[2] != null && x < c[2];
+      if (alt) alterados.push(c[1].toLowerCase());
+      return { cols: [c[1], x == null ? '—' : x + c[3], c[4], x == null ? '' : c[2] == null ? '' : alt ? 'Alterado' : 'Normal'], destaque: alt };
+    });
+    var html = NB.tabela(['Subteste', 'Resultado', 'Esperado', ''], linhas);
+    var chave = ['apr', 'tar', 'flu'].filter(function (k) { var c = cortes.filter(function (y) { return y[0] === k; })[0]; return v[k] != null && v[k] < c[2]; });
+    var tit = chave.length ? 'Sugere comprometimento cognitivo' : alterados.length ? 'Alterações em subtestes não principais' : 'Sem alterações nos subtestes preenchidos';
+    return { valor: alterados.length, unidade: 'subteste(s) alterado(s)', titulo: tit,
+      detalhe: (alterados.length ? 'Alterados: ' + alterados.join(', ') + '. ' : '') + 'Principais para demência (DA/vascular): aprendizado < 7, memória tardia < 6 e fluência < 13.', html: html };
   }
 });
 
