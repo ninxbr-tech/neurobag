@@ -48,7 +48,9 @@
   revista: N Engl J Med
   ano: 2023
   doi: 10.1056/NEJMoa2212948
+  pubmed: 36449413
   tema: Demências
+  subtema: Terapias anti-amiloide
   resumo: Anticorpo anti-protofibrilas de beta-amiloide reduziu o declínio clínico em 18 meses na doença de Alzheimer inicial; discute-se relevância clínica e ARIA.
   avaliacao_pdf:
 
@@ -956,5 +958,922 @@
   tema: Cerebrovascular
   subtema: Cuidados gerais
   resumo: "Mobilização muito precoce e em maior quantidade nas primeiras 24 horas reduziu a chance de desfecho favorável em 3 meses."
+  avaliacao_pdf:
+
+# -----------------------------------------------------------------
+# DEMÊNCIAS — ensaios clínicos por subtema
+# -----------------------------------------------------------------
+
+- titulo: "A 24-week, double-blind, placebo-controlled trial of donepezil in patients with Alzheimer's disease"
+  autores: "Rogers SL et al."
+  revista: Neurology
+  ano: 1998
+  doi: 10.1212/wnl.50.1.136
+  pubmed: 9443470
+  tema: Demências
+  subtema: Anticolinesterásicos e memantina
+  resumo: "Ensaio de 24 semanas: donepezila melhorou a cognição e a função global no Alzheimer leve a moderado, com efeitos adversos leves e transitórios."
+  avaliacao_pdf:
+
+- titulo: "Efficacy and safety of rivastigmine in patients with Alzheimer's disease"
+  autores: "Rösler M et al."
+  revista: BMJ
+  ano: 1999
+  doi: 10.1136/bmj.318.7184.633
+  pubmed: 10066203
+  tema: Demências
+  subtema: Anticolinesterásicos e memantina
+  resumo: "Rivastigmina melhorou a cognição, as atividades de vida diária e a avaliação global no Alzheimer leve a moderadamente grave."
+  avaliacao_pdf:
+
+- titulo: "Galantamine in AD: a 6-month randomized, placebo-controlled trial with a 6-month extension (Galantamine USA-1)"
+  autores: "Raskind MA et al."
+  revista: Neurology
+  ano: 2000
+  doi: 10.1212/wnl.54.12.2261
+  pubmed: 10881250
+  tema: Demências
+  subtema: Anticolinesterásicos e memantina
+  resumo: "Galantamina melhorou a cognição e a função global em 6 meses, com manutenção da cognição e da função por 12 meses."
+  avaliacao_pdf:
+
+- titulo: "Long-term donepezil treatment in 565 patients with Alzheimer's disease (AD2000)"
+  autores: "Courtney C et al."
+  revista: Lancet
+  ano: 2004
+  doi: 10.1016/S0140-6736(04)16499-4
+  pubmed: 15220031
+  tema: Demências
+  subtema: Anticolinesterásicos e memantina
+  resumo: "Ensaio independente de longo prazo: os benefícios da donepezila ficaram abaixo dos limiares clinicamente relevantes e o tratamento não foi custo-efetivo."
+  avaliacao_pdf:
+
+- titulo: "Memantine in moderate-to-severe Alzheimer's disease"
+  autores: "Reisberg B et al."
+  revista: N Engl J Med
+  ano: 2003
+  doi: 10.1056/NEJMoa013128
+  pubmed: 12672860
+  tema: Demências
+  subtema: Anticolinesterásicos e memantina
+  resumo: "Memantina reduziu a deterioração clínica no Alzheimer moderado a grave, fase até então sem tratamento aprovado."
+  avaliacao_pdf:
+
+- titulo: "Memantine treatment in patients with moderate to severe Alzheimer disease already receiving donepezil"
+  autores: "Tariot PN et al."
+  revista: JAMA
+  ano: 2004
+  doi: 10.1001/jama.291.3.317
+  pubmed: 14734594
+  tema: Demências
+  subtema: Anticolinesterásicos e memantina
+  resumo: "No Alzheimer moderado a grave já em uso de donepezila, acrescentar memantina melhorou cognição, atividades de vida diária e avaliação global."
+  avaliacao_pdf:
+
+- titulo: "Donepezil and memantine for moderate-to-severe Alzheimer's disease (DOMINO)"
+  autores: "Howard R et al."
+  revista: N Engl J Med
+  ano: 2012
+  doi: 10.1056/NEJMoa1106668
+  pubmed: 22397651
+  tema: Demências
+  subtema: Anticolinesterásicos e memantina
+  resumo: "No Alzheimer moderado a grave, manter a donepezila trouxe benefício cognitivo acima da diferença mínima clinicamente importante; a memantina teve benefício menor."
+  avaliacao_pdf:
+
+- titulo: "A controlled trial of selegiline, alpha-tocopherol, or both as treatment for Alzheimer's disease"
+  autores: "Sano M et al."
+  revista: N Engl J Med
+  ano: 1997
+  doi: 10.1056/NEJM199704243361704
+  pubmed: 9110909
+  tema: Demências
+  subtema: Anticolinesterásicos e memantina
+  resumo: "No Alzheimer moderadamente grave, selegilina ou alfa-tocoferol retardaram a progressão da doença."
+  avaliacao_pdf:
+
+- titulo: "Effect of vitamin E and memantine on functional decline in Alzheimer disease (TEAM-AD)"
+  autores: "Dysken MW et al."
+  revista: JAMA
+  ano: 2014
+  doi: 10.1001/jama.2013.282834
+  pubmed: 24381967
+  tema: Demências
+  subtema: Anticolinesterásicos e memantina
+  resumo: "No Alzheimer leve a moderado, vitamina E em dose alta retardou o declínio funcional; memantina não teve efeito significativo."
+  avaliacao_pdf:
+
+- titulo: "Vitamin E and donepezil for the treatment of mild cognitive impairment"
+  autores: "Petersen RC et al."
+  revista: N Engl J Med
+  ano: 2005
+  doi: 10.1056/NEJMoa050151
+  pubmed: 15829527
+  tema: Demências
+  subtema: Anticolinesterásicos e memantina
+  resumo: "No comprometimento cognitivo leve, vitamina E não trouxe benefício; donepezila reduziu a progressão para Alzheimer apenas nos primeiros 12 meses."
+  avaliacao_pdf:
+
+- titulo: "Clinical effects of Abeta immunization (AN1792) in patients with AD in an interrupted trial"
+  autores: "Gilman S et al."
+  revista: Neurology
+  ano: 2005
+  doi: 10.1212/01.WNL.0000159740.16984.3C
+  pubmed: 15883316
+  tema: Demências
+  subtema: Terapias anti-amiloide
+  resumo: "Primeira imunização ativa contra beta-amiloide, interrompida por meningoencefalite; os dados sugeriram que a imunoterapia poderia ser útil."
+  avaliacao_pdf:
+
+- titulo: "A phase 3 trial of semagacestat for treatment of Alzheimer's disease"
+  autores: "Doody RS et al."
+  revista: N Engl J Med
+  ano: 2013
+  doi: 10.1056/NEJMoa1210951
+  pubmed: 23883379
+  tema: Demências
+  subtema: Terapias anti-amiloide
+  resumo: "O inibidor de gama-secretase semagacestat não melhorou a cognição e piorou a função na dose mais alta, com mais eventos adversos."
+  avaliacao_pdf:
+
+- titulo: "Two phase 3 trials of bapineuzumab in mild-to-moderate Alzheimer's disease"
+  autores: "Salloway S et al."
+  revista: N Engl J Med
+  ano: 2014
+  doi: 10.1056/NEJMoa1304839
+  pubmed: 24450891
+  tema: Demências
+  subtema: Terapias anti-amiloide
+  resumo: "Bapineuzumabe não melhorou os desfechos clínicos no Alzheimer leve a moderado, apesar de efeitos em biomarcadores nos portadores de APOE ε4."
+  avaliacao_pdf:
+
+- titulo: "Phase 3 trials of solanezumab for mild-to-moderate Alzheimer's disease (EXPEDITION 1 e 2)"
+  autores: "Doody RS et al."
+  revista: N Engl J Med
+  ano: 2014
+  doi: 10.1056/NEJMoa1312889
+  pubmed: 24450890
+  tema: Demências
+  subtema: Terapias anti-amiloide
+  resumo: "Solanezumabe, anticorpo que se liga ao amiloide monomérico, não melhorou a cognição nem a função no Alzheimer leve a moderado."
+  avaliacao_pdf:
+
+- titulo: "Trial of Solanezumab for Mild Dementia Due to Alzheimer's Disease (EXPEDITION3)"
+  autores: "Honig LS et al."
+  revista: N Engl J Med
+  ano: 2018
+  doi: 10.1056/NEJMoa1705971
+  pubmed: 29365294
+  tema: Demências
+  subtema: Terapias anti-amiloide
+  resumo: "Solanezumabe no Alzheimer leve não alterou significativamente o declínio cognitivo."
+  avaliacao_pdf:
+
+- titulo: "Randomized Trial of Verubecestat for Mild-to-Moderate Alzheimer's Disease"
+  autores: "Egan MF et al."
+  revista: N Engl J Med
+  ano: 2018
+  doi: 10.1056/NEJMoa1706441
+  pubmed: 29719179
+  tema: Demências
+  subtema: Terapias anti-amiloide
+  resumo: "O inibidor de BACE verubecestat não reduziu o declínio cognitivo ou funcional e teve eventos adversos relacionados ao tratamento."
+  avaliacao_pdf:
+
+- titulo: "A trial of gantenerumab or solanezumab in dominantly inherited Alzheimer's disease (DIAN-TU)"
+  autores: "Salloway S et al."
+  revista: Nat Med
+  ano: 2021
+  doi: 10.1038/s41591-021-01369-8
+  pubmed: 34155411
+  tema: Demências
+  subtema: Terapias anti-amiloide
+  resumo: "No Alzheimer autossômico dominante, gantenerumabe e solanezumabe não retardaram o declínio cognitivo nos participantes sintomáticos."
+  avaliacao_pdf:
+
+- titulo: "Two Randomized Phase 3 Studies of Aducanumab in Early Alzheimer's Disease (EMERGE e ENGAGE)"
+  autores: "Budd Haeberlein S et al."
+  revista: J Prev Alzheimers Dis
+  ano: 2022
+  doi: 10.14283/jpad.2022.30
+  pubmed: 35542991
+  tema: Demências
+  subtema: Terapias anti-amiloide
+  resumo: "Aducanumabe: o EMERGE atingiu os desfechos clínicos e o ENGAGE não; resultados discordantes que geraram a controvérsia da aprovação."
+  avaliacao_pdf:
+
+- titulo: "Donanemab in Early Alzheimer's Disease (TRAILBLAZER-ALZ)"
+  autores: "Mintun MA et al."
+  revista: N Engl J Med
+  ano: 2021
+  doi: 10.1056/NEJMoa2100708
+  pubmed: 33720637
+  tema: Demências
+  subtema: Terapias anti-amiloide
+  resumo: "Fase 2: donanemabe melhorou o escore composto de cognição e atividades de vida diária em 76 semanas, com resultados secundários mistos."
+  avaliacao_pdf:
+
+- titulo: "Donanemab in Early Symptomatic Alzheimer Disease (TRAILBLAZER-ALZ 2)"
+  autores: "Sims JR et al."
+  revista: JAMA
+  ano: 2023
+  doi: 10.1001/jama.2023.13239
+  pubmed: 37459141
+  tema: Demências
+  subtema: Terapias anti-amiloide
+  resumo: "Fase 3: donanemabe retardou a progressão clínica em 76 semanas no Alzheimer sintomático inicial, sobretudo com carga baixa ou intermediária de tau."
+  avaliacao_pdf:
+
+- titulo: "Two Phase 3 Trials of Gantenerumab in Early Alzheimer's Disease (GRADUATE I e II)"
+  autores: "Bateman RJ et al."
+  revista: N Engl J Med
+  ano: 2023
+  doi: 10.1056/NEJMoa2304430
+  pubmed: 37966285
+  tema: Demências
+  subtema: Terapias anti-amiloide
+  resumo: "Gantenerumabe reduziu a placa amiloide em 116 semanas, mas não retardou o declínio clínico."
+  avaliacao_pdf:
+
+- titulo: "Trial of Solanezumab in Preclinical Alzheimer's Disease (A4)"
+  autores: "Sperling RA et al."
+  revista: N Engl J Med
+  ano: 2023
+  doi: 10.1056/NEJMoa2305032
+  pubmed: 37458272
+  tema: Demências
+  subtema: Terapias anti-amiloide
+  resumo: "No Alzheimer pré-clínico com amiloide elevado, solanezumabe não retardou o declínio cognitivo em 240 semanas."
+  avaliacao_pdf:
+
+- titulo: "Safety and efficacy of long-term gantenerumab treatment in dominantly inherited Alzheimer's disease (DIAN-TU OLE)"
+  autores: "Bateman RJ et al."
+  revista: Lancet Neurol
+  ano: 2025
+  doi: 10.1016/S1474-4422(25)00024-9
+  pubmed: 40120616
+  tema: Demências
+  subtema: Terapias anti-amiloide
+  resumo: "Extensão aberta: remoção amiloide parcial não teve efeito clínico, mas a remoção completa e prolongada pode ter adiado o início dos sintomas; o desenho limita as conclusões."
+  avaliacao_pdf:
+
+- titulo: "Safety and efficacy of crenezumab in cognitively unimpaired carriers of the PSEN1 Glu280Ala mutation at risk for autosomal-dominant Alzheimer's disease in Colombia (API ADAD Colombia Trial)"
+  autores: "Tariot PN et al."
+  revista: Lancet Neurol
+  ano: 2026
+  doi: 10.1016/S1474-4422(25)00426-0
+  pubmed: 41579901
+  tema: Demências
+  subtema: Terapias anti-amiloide
+  resumo: "Crenezumabe por 5 a 8 anos em portadores assintomáticos da mutação PSEN1 E280A não trouxe benefício clínico."
+  avaliacao_pdf:
+
+- titulo: "A randomized, double-blind, phase 2b proof-of-concept clinical trial in early Alzheimer's disease with lecanemab, an anti-Aβ protofibril antibody (BAN2401-G000-201)"
+  autores: "Swanson CJ et al."
+  revista: Alzheimers Res Ther
+  ano: 2021
+  doi: 10.1186/s13195-021-00813-8
+  pubmed: 33865446
+  tema: Demências
+  subtema: Terapias anti-amiloide
+  resumo: "Fase 2b do lecanemabe: o desfecho primário de 12 meses não foi atingido, mas as análises de 18 meses mostraram redução do amiloide e menor declínio clínico."
+  avaliacao_pdf:
+
+- titulo: "Lecanemab in patients with early Alzheimer's disease: detailed results on biomarker, cognitive, and clinical effects from the randomized and open-label extension of the phase 2 proof-of-concept study"
+  autores: "McDade E et al."
+  revista: Alzheimers Res Ther
+  ano: 2022
+  doi: 10.1186/s13195-022-01124-2
+  pubmed: 36544184
+  tema: Demências
+  subtema: Terapias anti-amiloide
+  resumo: "Fase 2 com extensão aberta: lecanemabe reduziu a placa amiloide e retardou o declínio; a redução rápida do amiloide se correlacionou com benefício clínico."
+  avaliacao_pdf:
+
+- titulo: "Lecanemab Clarity AD: Quality-of-Life Results from a Randomized, Double-Blind Phase 3 Trial in Early Alzheimer's Disease"
+  autores: "Cohen S et al."
+  revista: J Prev Alzheimers Dis
+  ano: 2023
+  doi: 10.14283/jpad.2023.123
+  pubmed: 37874099
+  tema: Demências
+  subtema: Terapias anti-amiloide
+  resumo: "Qualidade de vida no Clarity AD: lecanemabe preservou relativamente a qualidade de vida e reduziu o aumento da sobrecarga do cuidador."
+  avaliacao_pdf:
+
+- titulo: "Updated safety results from phase 3 lecanemab study in early Alzheimer's disease (Clarity AD)"
+  autores: "Honig LS et al."
+  revista: Alzheimers Res Ther
+  ano: 2024
+  doi: 10.1186/s13195-024-01441-8
+  pubmed: 38730496
+  tema: Demências
+  subtema: Terapias anti-amiloide
+  resumo: "Segurança atualizada do Clarity AD: os eventos mais comuns foram reações infusionais, ARIA-H e ARIA-E; detalha incidência, monitorização e manejo."
+  avaliacao_pdf:
+
+- titulo: "Clarity AD: Asian regional analysis of a phase III trial of lecanemab in early Alzheimer's disease"
+  autores: "Chen C et al."
+  revista: J Prev Alzheimers Dis
+  ano: 2025
+  doi: 10.1016/j.tjpad.2025.100160
+  pubmed: 40189473
+  tema: Demências
+  subtema: Terapias anti-amiloide
+  resumo: "Subgrupo asiático do Clarity AD: eficácia, biomarcadores e segurança semelhantes à população geral, com menos ARIA e reações infusionais."
+  avaliacao_pdf:
+
+- titulo: "Lecanemab for treatment of individuals with early Alzheimer's Disease (AD) who are apolipoprotein E ε4 (ApoE ε4) non-carriers or heterozygotes (Clarity AD)"
+  autores: "Perry R et al."
+  revista: J Prev Alzheimers Dis
+  ano: 2026
+  doi: 10.1016/j.tjpad.2026.100507
+  pubmed: 41689888
+  tema: Demências
+  subtema: Terapias anti-amiloide
+  resumo: "Em não portadores ou heterozigotos para APOE ε4, lecanemabe retardou a progressão e reduziu o amiloide, com benefício crescente ao longo do tempo."
+  avaliacao_pdf:
+
+- titulo: "Long-term safety and efficacy of lecanemab in early Alzheimer's disease: Results from the clarity AD open-label extension study"
+  autores: "van Dyck CH et al."
+  revista: Alzheimers Dement
+  ano: 2025
+  doi: 10.1002/alz.70905
+  pubmed: 41355080
+  tema: Demências
+  subtema: Terapias anti-amiloide
+  resumo: "Extensão aberta do Clarity AD: o benefício continuou a aumentar até 36 meses; os resultados no subgrupo com baixa carga patológica apoiam o início precoce."
+  avaliacao_pdf:
+
+- titulo: "Lecanemab Treatment in a Specialty Memory Clinic"
+  autores: "Paczynski M et al."
+  revista: JAMA Neurol
+  ano: 2025
+  doi: 10.1001/jamaneurol.2025.1232
+  pubmed: 40354064
+  tema: Demências
+  subtema: Terapias anti-amiloide
+  resumo: "Experiência de vida real: 234 pacientes iniciaram lecanemabe em uma clínica de memória em 14 meses, com eventos adversos graves, incluindo ARIA, manejáveis."
+  avaliacao_pdf:
+
+- titulo: "Lecanemab: Appropriate Use Recommendations"
+  autores: "Cummings J et al."
+  revista: J Prev Alzheimers Dis
+  ano: 2023
+  doi: 10.14283/jpad.2023.30
+  pubmed: 37357276
+  tema: Demências
+  subtema: Terapias anti-amiloide
+  resumo: "Recomendações de uso apropriado do lecanemabe: seleção de pacientes, monitorização por ressonância, manejo de ARIA e comunicação com paciente e cuidador."
+  avaliacao_pdf:
+
+- titulo: "Efficacy and safety of oral semaglutide 14 mg (flexible dose) in early-stage symptomatic Alzheimer's disease (evoke and evoke+)"
+  autores: "Cummings JL et al."
+  revista: Lancet
+  ano: 2026
+  doi: 10.1016/S0140-6736(26)00459-9
+  pubmed: 41865758
+  tema: Demências
+  subtema: Outros alvos terapêuticos
+  resumo: "Semaglutida oral não retardou a progressão clínica no Alzheimer sintomático inicial."
+  avaliacao_pdf:
+
+- titulo: "Liraglutide in mild to moderate Alzheimer's disease"
+  autores: "Edison P et al."
+  revista: Nat Med
+  ano: 2026
+  doi: 10.1038/s41591-025-04106-7
+  pubmed: 41326666
+  tema: Demências
+  subtema: Outros alvos terapêuticos
+  resumo: "Fase 2b: liraglutida não alterou os desfechos clínicos no Alzheimer leve a moderado em pacientes sem diabetes."
+  avaliacao_pdf:
+
+- titulo: "Valacyclovir Treatment of Early Symptomatic Alzheimer Disease (VALAD)"
+  autores: "Devanand DP et al."
+  revista: JAMA
+  ano: 2026
+  doi: 10.1001/jama.2025.21738
+  pubmed: 41405855
+  tema: Demências
+  subtema: Outros alvos terapêuticos
+  resumo: "Valaciclovir não foi eficaz no Alzheimer sintomático inicial com sorologia positiva para herpes simples e não é recomendado."
+  avaliacao_pdf:
+
+- titulo: "Ceperognastat in Early Symptomatic Alzheimer Disease"
+  autores: "Fleisher AS et al."
+  revista: JAMA
+  ano: 2026
+  doi: 10.1001/jama.2026.12768
+  pubmed: 42441396
+  tema: Demências
+  subtema: Outros alvos terapêuticos
+  resumo: "Ceperognastate, inibidor de OGA dirigido à patologia tau, não retardou a progressão do Alzheimer sintomático inicial."
+  avaliacao_pdf:
+
+- titulo: "Safety, tolerability, and efficacy of bepranemab in people living with prodromal-to-mild Alzheimer's disease"
+  autores: "Barton ME et al."
+  revista: Lancet Neurol
+  ano: 2027
+  doi: 10.1016/S1474-4422(26)00357-1
+  pubmed: 43008775
+  tema: Demências
+  subtema: Outros alvos terapêuticos
+  resumo: "Bepranemabe, anticorpo anti-tau, foi seguro mas não atingiu o desfecho primário no Alzheimer prodrômico a leve."
+  avaliacao_pdf:
+
+- titulo: "The TREM2 agonistic antibody AL002 in early Alzheimer's disease"
+  autores: "Mummery CJ et al."
+  revista: Nat Med
+  ano: 2026
+  doi: 10.1038/s41591-026-04273-1
+  pubmed: 41787076
+  tema: Demências
+  subtema: Outros alvos terapêuticos
+  resumo: "Primeiro ensaio de anticorpo agonista de TREM2 (AL002) no Alzheimer inicial: negativo, com alterações semelhantes a ARIA."
+  avaliacao_pdf:
+
+- titulo: "Deferiprone in Alzheimer Disease"
+  autores: "Ayton S et al."
+  revista: JAMA Neurol
+  ano: 2025
+  doi: 10.1001/jamaneurol.2024.3733
+  pubmed: 39495531
+  tema: Demências
+  subtema: Outros alvos terapêuticos
+  resumo: "Deferiprona reduziu o ferro hipocampal, mas acelerou o declínio cognitivo no Alzheimer inicial, sugerindo dano."
+  avaliacao_pdf:
+
+- titulo: "Effect of Levetiracetam on Cognition in Patients With Alzheimer Disease With and Without Epileptiform Activity"
+  autores: "Vossel K et al."
+  revista: JAMA Neurol
+  ano: 2021
+  doi: 10.1001/jamaneurol.2021.3310
+  pubmed: 34570177
+  tema: Demências
+  subtema: Outros alvos terapêuticos
+  resumo: "Levetiracetam não melhorou o desfecho primário no Alzheimer; em análise pré-especificada, melhorou tarefas cognitivas nos pacientes com atividade epileptiforme."
+  avaliacao_pdf:
+
+- titulo: "Low-Dose Lithium for Mild Cognitive Impairment"
+  autores: "Gildengers AG et al."
+  revista: JAMA Neurol
+  ano: 2026
+  doi: 10.1001/jamaneurol.2026.0072
+  pubmed: 41770546
+  tema: Demências
+  subtema: Outros alvos terapêuticos
+  resumo: "Ensaio piloto de lítio em dose baixa no comprometimento cognitivo leve: viável e seguro, sem atingir os desfechos coprimários."
+  avaliacao_pdf:
+
+- titulo: "Effectiveness of atypical antipsychotic drugs in patients with Alzheimer's disease (CATIE-AD)"
+  autores: "Schneider LS et al."
+  revista: N Engl J Med
+  ano: 2006
+  doi: 10.1056/NEJMoa061240
+  pubmed: 17035647
+  tema: Demências
+  subtema: Sintomas neuropsiquiátricos
+  resumo: "Os efeitos adversos dos antipsicóticos atípicos anularam a vantagem de eficácia no tratamento de psicose, agressividade ou agitação no Alzheimer."
+  avaliacao_pdf:
+
+- titulo: "The dementia antipsychotic withdrawal trial (DART-AD): long-term follow-up"
+  autores: "Ballard C et al."
+  revista: Lancet Neurol
+  ano: 2009
+  doi: 10.1016/S1474-4422(08)70295-3
+  pubmed: 19138567
+  tema: Demências
+  subtema: Sintomas neuropsiquiátricos
+  resumo: "Seguimento de longo prazo: manter o antipsicótico no Alzheimer aumentou a mortalidade em relação à suspensão."
+  avaliacao_pdf:
+
+- titulo: "Relapse risk after discontinuation of risperidone in Alzheimer's disease"
+  autores: "Devanand DP et al."
+  revista: N Engl J Med
+  ano: 2012
+  doi: 10.1056/NEJMoa1114058
+  pubmed: 23075176
+  tema: Demências
+  subtema: Sintomas neuropsiquiátricos
+  resumo: "Em pacientes com psicose ou agitação que responderam à risperidona, a suspensão aumentou o risco de recaída."
+  avaliacao_pdf:
+
+- titulo: "Effect of citalopram on agitation in Alzheimer disease (CitAD)"
+  autores: "Porsteinsson AP et al."
+  revista: JAMA
+  ano: 2014
+  doi: 10.1001/jama.2014.93
+  pubmed: 24549548
+  tema: Demências
+  subtema: Sintomas neuropsiquiátricos
+  resumo: "Citalopram somado à intervenção psicossocial reduziu a agitação e a sobrecarga do cuidador no Alzheimer, com efeitos cognitivos e cardíacos adversos."
+  avaliacao_pdf:
+
+- titulo: "Escitalopram for agitation in Alzheimer's dementia (S-CitAD)"
+  autores: "Rajji TK et al."
+  revista: Nat Med
+  ano: 2025
+  doi: 10.1038/s41591-025-03569-y
+  pubmed: 40133524
+  tema: Demências
+  subtema: Sintomas neuropsiquiátricos
+  resumo: "Escitalopram não foi eficaz para agitação no Alzheimer e associou-se a atraso de condução cardíaca."
+  avaliacao_pdf:
+
+- titulo: "Sertraline or mirtazapine for depression in dementia (HTA-SADD)"
+  autores: "Banerjee S et al."
+  revista: Lancet
+  ano: 2011
+  doi: 10.1016/S0140-6736(11)60830-1
+  pubmed: 21764118
+  tema: Demências
+  subtema: Sintomas neuropsiquiátricos
+  resumo: "Na depressão da demência, sertralina e mirtazapina não foram melhores que placebo e causaram mais eventos adversos."
+  avaliacao_pdf:
+
+- titulo: "Study of mirtazapine for agitated behaviours in dementia (SYMBAD)"
+  autores: "Banerjee S et al."
+  revista: Lancet
+  ano: 2021
+  doi: 10.1016/S0140-6736(21)01210-1
+  pubmed: 34688369
+  tema: Demências
+  subtema: Sintomas neuropsiquiátricos
+  resumo: "Mirtazapina não reduziu a agitação na demência em relação ao placebo, com possível aumento da mortalidade."
+  avaliacao_pdf:
+
+- titulo: "Evaluation of the safety, tolerability, and efficacy of pimavanserin versus placebo in patients with Alzheimer's disease psychosis"
+  autores: "Ballard C et al."
+  revista: Lancet Neurol
+  ano: 2018
+  doi: 10.1016/S1474-4422(18)30039-5
+  pubmed: 29452684
+  tema: Demências
+  subtema: Sintomas neuropsiquiátricos
+  resumo: "Pimavanserina mostrou eficácia na psicose do Alzheimer na semana 6, sem piora cognitiva."
+  avaliacao_pdf:
+
+- titulo: "Trial of Pimavanserin in Dementia-Related Psychosis (HARMONY)"
+  autores: "Tariot PN et al."
+  revista: N Engl J Med
+  ano: 2021
+  doi: 10.1056/NEJMoa2034634
+  pubmed: 34289275
+  tema: Demências
+  subtema: Sintomas neuropsiquiátricos
+  resumo: "Na psicose relacionada à demência, manter a pimavanserina após resposta reduziu o risco de recaída em relação à suspensão."
+  avaliacao_pdf:
+
+- titulo: "Brexpiprazole for the Treatment of Agitation in Alzheimer Dementia"
+  autores: "Lee D et al."
+  revista: JAMA Neurol
+  ano: 2023
+  doi: 10.1001/jamaneurol.2023.3810
+  pubmed: 37930669
+  tema: Demências
+  subtema: Sintomas neuropsiquiátricos
+  resumo: "Brexpiprazol reduziu a agitação no Alzheimer em 12 semanas em relação ao placebo."
+  avaliacao_pdf:
+
+- titulo: "Prevention of dementia in randomised double-blind placebo-controlled Systolic Hypertension in Europe (Syst-Eur) trial"
+  autores: "Forette F et al."
+  revista: Lancet
+  ano: 1998
+  doi: 10.1016/s0140-6736(98)03086-4
+  pubmed: 9802273
+  tema: Demências
+  subtema: Prevenção e fatores de risco
+  resumo: "Em idosos com hipertensão sistólica isolada, o tratamento anti-hipertensivo reduziu a incidência de demência."
+  avaliacao_pdf:
+
+- titulo: "Effects of cognitive training interventions with older adults (ACTIVE)"
+  autores: "Ball K et al."
+  revista: JAMA
+  ano: 2002
+  doi: 10.1001/jama.288.18.2271
+  pubmed: 12425704
+  tema: Demências
+  subtema: Prevenção e fatores de risco
+  resumo: "O treino cognitivo melhorou de forma duradoura as habilidades treinadas em idosos, com pouca transferência para a função diária."
+  avaliacao_pdf:
+
+- titulo: "Estrogen plus progestin and the incidence of dementia and mild cognitive impairment in postmenopausal women (WHIMS)"
+  autores: "Shumaker SA et al."
+  revista: JAMA
+  ano: 2003
+  doi: 10.1001/jama.289.20.2651
+  pubmed: 12771112
+  tema: Demências
+  subtema: Prevenção e fatores de risco
+  resumo: "Estrogênio com progestágeno aumentou o risco de demência provável em mulheres na pós-menopausa com 65 anos ou mais."
+  avaliacao_pdf:
+
+- titulo: "Ginkgo biloba for prevention of dementia (GEM)"
+  autores: "DeKosky ST et al."
+  revista: JAMA
+  ano: 2008
+  doi: 10.1001/jama.2008.683
+  pubmed: 19017911
+  tema: Demências
+  subtema: Prevenção e fatores de risco
+  resumo: "Ginkgo biloba não reduziu a incidência de demência ou de Alzheimer em idosos com cognição normal ou comprometimento leve."
+  avaliacao_pdf:
+
+- titulo: "A 2 year multidomain intervention of diet, exercise, cognitive training, and vascular risk monitoring versus control to prevent cognitive decline in at-risk elderly people (FINGER)"
+  autores: "Ngandu T et al."
+  revista: Lancet
+  ano: 2015
+  doi: 10.1016/S0140-6736(15)60461-5
+  pubmed: 25771249
+  tema: Demências
+  subtema: Prevenção e fatores de risco
+  resumo: "Intervenção multidomínio de 2 anos (dieta, exercício, treino cognitivo e controle vascular) melhorou ou manteve a cognição em idosos de risco."
+  avaliacao_pdf:
+
+- titulo: "Effectiveness of a 6-year multidomain vascular care intervention to prevent dementia (preDIVA)"
+  autores: "Moll van Charante EP et al."
+  revista: Lancet
+  ano: 2016
+  doi: 10.1016/S0140-6736(16)30950-3
+  pubmed: 27474376
+  tema: Demências
+  subtema: Prevenção e fatores de risco
+  resumo: "Intervenção vascular multidomínio conduzida por enfermagem por 6 anos não reduziu a demência em idosos não selecionados."
+  avaliacao_pdf:
+
+- titulo: "Effect of long-term omega 3 polyunsaturated fatty acid supplementation with or without multidomain intervention on cognitive function in elderly adults with memory complaints (MAPT)"
+  autores: "Andrieu S et al."
+  revista: Lancet Neurol
+  ano: 2017
+  doi: 10.1016/S1474-4422(17)30040-6
+  pubmed: 28359749
+  tema: Demências
+  subtema: Prevenção e fatores de risco
+  resumo: "Ômega-3 e intervenção multidomínio, isolados ou combinados, não alteraram o declínio cognitivo em 3 anos em idosos com queixa de memória."
+  avaliacao_pdf:
+
+- titulo: "Effect of Intensive vs Standard Blood Pressure Control on Probable Dementia (SPRINT MIND)"
+  autores: "Williamson JD et al."
+  revista: JAMA
+  ano: 2019
+  doi: 10.1001/jama.2018.21442
+  pubmed: 30688979
+  tema: Demências
+  subtema: Prevenção e fatores de risco
+  resumo: "Meta de pressão sistólica < 120 mmHg não reduziu significativamente a demência provável, mas reduziu o comprometimento cognitivo leve."
+  avaliacao_pdf:
+
+- titulo: "Randomized placebo-controlled trial of the effects of aspirin on dementia and cognitive decline (ASPREE)"
+  autores: "Ryan J et al."
+  revista: Neurology
+  ano: 2020
+  doi: 10.1212/WNL.0000000000009277
+  pubmed: 32213642
+  tema: Demências
+  subtema: Prevenção e fatores de risco
+  resumo: "Aspirina em dose baixa em idosos saudáveis não reduziu demência, comprometimento cognitivo leve nem declínio cognitivo."
+  avaliacao_pdf:
+
+- titulo: "Effects of a Polypill, Aspirin, and the Combination of Both on Cognitive and Functional Outcomes"
+  autores: "Bosch JJ et al."
+  revista: JAMA Neurol
+  ano: 2023
+  doi: 10.1001/jamaneurol.2022.5088
+  pubmed: 36716007
+  tema: Demências
+  subtema: Prevenção e fatores de risco
+  resumo: "Em idosos com fatores de risco vascular, polipílula com ou sem aspirina não teve efeito sobre a cognição e a função."
+  avaliacao_pdf:
+
+- titulo: "Trial of the MIND Diet for Prevention of Cognitive Decline in Older Persons"
+  autores: "Barnes LL et al."
+  revista: N Engl J Med
+  ano: 2023
+  doi: 10.1056/NEJMoa2302368
+  pubmed: 37466280
+  tema: Demências
+  subtema: Prevenção e fatores de risco
+  resumo: "Em idosos sem comprometimento cognitivo e com história familiar de demência, a dieta MIND não diferiu da dieta controle em cognição e ressonância em 3 anos."
+  avaliacao_pdf:
+
+- titulo: "Hearing intervention versus health education control to reduce cognitive decline in older adults with hearing loss in the USA (ACHIEVE)"
+  autores: "Lin FR et al."
+  revista: Lancet
+  ano: 2023
+  doi: 10.1016/S0140-6736(23)01406-X
+  pubmed: 37478886
+  tema: Demências
+  subtema: Prevenção e fatores de risco
+  resumo: "Intervenção auditiva não reduziu o declínio cognitivo em 3 anos no total, mas houve efeito no subgrupo de maior risco."
+  avaliacao_pdf:
+
+- titulo: "Hearing Intervention for Older Adults With Mild Cognitive Impairment (CHOICE)"
+  autores: "Chen Y et al."
+  revista: JAMA Neurol
+  ano: 2026
+  doi: 10.1001/jamaneurol.2026.3395
+  pubmed: 42804222
+  tema: Demências
+  subtema: Prevenção e fatores de risco
+  resumo: "No comprometimento cognitivo leve com perda auditiva, aparelho auditivo não reduziu a incidência de demência em 24 meses."
+  avaliacao_pdf:
+
+- titulo: "Blood pressure reduction and all-cause dementia in people with uncontrolled hypertension"
+  autores: "He J et al."
+  revista: Nat Med
+  ano: 2025
+  doi: 10.1038/s41591-025-03616-8
+  pubmed: 40258956
+  tema: Demências
+  subtema: Prevenção e fatores de risco
+  resumo: "Ensaio por conglomerados na China: a redução intensiva da pressão em hipertensos não controlados reduziu a demência por todas as causas."
+  avaliacao_pdf:
+
+- titulo: "An online multidomain lifestyle intervention to prevent cognitive decline in at-risk older adults (Maintain Your Brain)"
+  autores: "Brodaty H et al."
+  revista: Nat Med
+  ano: 2025
+  doi: 10.1038/s41591-024-03351-6
+  pubmed: 39875685
+  tema: Demências
+  subtema: Prevenção e fatores de risco
+  resumo: "Intervenção multidomínio online de 3 anos melhorou a cognição em idosos de risco, com potencial de aplicação populacional."
+  avaliacao_pdf:
+
+- titulo: "Structured vs Self-Guided Multidomain Lifestyle Interventions for Global Cognitive Function (US POINTER)"
+  autores: "Baker LD et al."
+  revista: JAMA
+  ano: 2025
+  doi: 10.1001/jama.2025.12923
+  pubmed: 40720610
+  tema: Demências
+  subtema: Prevenção e fatores de risco
+  resumo: "Em idosos de risco, a intervenção multidomínio estruturada e mais intensa trouxe maior benefício cognitivo global que a autoguiada."
+  avaliacao_pdf:
+
+- titulo: "Effects of Exercise and Intensive Vascular Risk Reduction on Cognitive Function in Older Adults"
+  autores: "Zhang R et al."
+  revista: JAMA Neurol
+  ano: 2026
+  doi: 10.1001/jamaneurol.2026.0359
+  pubmed: 41870419
+  tema: Demências
+  subtema: Prevenção e fatores de risco
+  resumo: "Exercício, redução intensiva do risco vascular ou ambos não melhoraram significativamente a cognição em idosos com história familiar ou queixa cognitiva."
+  avaliacao_pdf:
+
+- titulo: "Multidomain lifestyle intervention for the prevention of cognitive decline in at-risk older adults in Latin America (LatAm-FINGERS)"
+  autores: "Crivelli L et al."
+  revista: Lancet
+  ano: 2026
+  doi: 10.1016/S0140-6736(26)01278-X
+  pubmed: 42442374
+  tema: Demências
+  subtema: Prevenção e fatores de risco
+  resumo: "Versão latino-americana do FINGER, com participação brasileira: a intervenção adaptada foi viável e melhorou mais a cognição que orientações de saúde."
+  avaliacao_pdf:
+
+- titulo: "Revascularization of Asymptomatic Carotid Artery Stenosis: Cognitive Results of the CREST-2 Randomized Trials"
+  autores: "Lazar RM et al."
+  revista: JAMA
+  ano: 2026
+  doi: 10.1001/jama.2026.14703
+  pubmed: 42747844
+  tema: Demências
+  subtema: Prevenção e fatores de risco
+  resumo: "Na estenose carotídea assintomática grave, a revascularização somada ao tratamento clínico intensivo não melhorou a cognição em até 4 anos."
+  avaliacao_pdf:
+
+- titulo: "Clinical Effect of Early vs Late Amyloid Positron Emission Tomography in Memory Clinic Patients (AMYPAD-DPMS)"
+  autores: "Altomare D et al."
+  revista: JAMA Neurol
+  ano: 2023
+  doi: 10.1001/jamaneurol.2023.0997
+  pubmed: 37155177
+  tema: Demências
+  subtema: Diagnóstico e biomarcadores
+  resumo: "Em clínica de memória, o PET amiloide precoce permitiu diagnóstico etiológico com confiança muito alta já em 3 meses."
+  avaliacao_pdf:
+
+- titulo: "Non-literacy biased, culturally fair cognitive detection tool in primary care patients with cognitive concerns (5-Cog)"
+  autores: "Verghese J et al."
+  revista: Nat Med
+  ano: 2024
+  doi: 10.1038/s41591-024-03012-8
+  pubmed: 38834847
+  tema: Demências
+  subtema: Diagnóstico e biomarcadores
+  resumo: "Ferramenta de rastreio cognitivo sem viés de escolaridade melhorou o diagnóstico e o manejo de queixas cognitivas na atenção primária."
+  avaliacao_pdf:
+
+- titulo: "Earlier Disclosure of Blood-Based Biomarkers, Diagnostic Certainty, and Clinical Management"
+  autores: "Estragués-Gázquez I et al."
+  revista: JAMA Neurol
+  ano: 2026
+  doi: 10.1001/jamaneurol.2026.3497
+  pubmed: 42832237
+  tema: Demências
+  subtema: Diagnóstico e biomarcadores
+  resumo: "A revelação precoce de biomarcadores sanguíneos aumentou a certeza diagnóstica e antecipou o manejo, sem aumentar o sofrimento emocional."
+  avaliacao_pdf:
+
+- titulo: "Efficacy of rivastigmine in dementia with Lewy bodies"
+  autores: "McKeith I et al."
+  revista: Lancet
+  ano: 2000
+  doi: 10.1016/S0140-6736(00)03399-7
+  pubmed: 11145488
+  tema: Demências
+  subtema: Outras demências
+  resumo: "Na demência com corpos de Lewy, rivastigmina trouxe efeitos comportamentais clínica e estatisticamente significativos."
+  avaliacao_pdf:
+
+- titulo: "Rivastigmine for dementia associated with Parkinson's disease (EXPRESS)"
+  autores: "Emre M et al."
+  revista: N Engl J Med
+  ano: 2004
+  doi: 10.1056/NEJMoa041470
+  pubmed: 15590953
+  tema: Demências
+  subtema: Outras demências
+  resumo: "Na demência da doença de Parkinson, rivastigmina trouxe melhora moderada, com mais náusea, vômitos e tremor."
+  avaliacao_pdf:
+
+- titulo: "Bilateral Deep Brain Stimulation of the Nucleus Basalis of Meynert for Parkinson Disease Dementia"
+  autores: "Gratwicke J et al."
+  revista: JAMA Neurol
+  ano: 2018
+  doi: 10.1001/jamaneurol.2017.3762
+  pubmed: 29255885
+  tema: Demências
+  subtema: Outras demências
+  resumo: "Estimulação cerebral profunda do núcleo basal de Meynert na demência do Parkinson foi segura, mas não melhorou a cognição."
+  avaliacao_pdf:
+
+- titulo: "Intranasal oxytocin for apathy in people with frontotemporal dementia (FOXY)"
+  autores: "Coleman KKL et al."
+  revista: Lancet Neurol
+  ano: 2025
+  doi: 10.1016/S1474-4422(24)00456-3
+  pubmed: 39862881
+  tema: Demências
+  subtema: Outras demências
+  resumo: "Na demência frontotemporal, ocitocina intranasal intermitente foi bem tolerada e associou-se a pequena redução da apatia."
+  avaliacao_pdf:
+
+- titulo: "A Randomized Trial of Shunting for Idiopathic Normal-Pressure Hydrocephalus"
+  autores: "Luciano MG et al."
+  revista: N Engl J Med
+  ano: 2025
+  doi: 10.1056/NEJMoa2503109
+  pubmed: 40960253
+  tema: Demências
+  subtema: Outras demências
+  resumo: "Na hidrocefalia de pressão normal idiopática com resposta à drenagem, a derivação ativa melhorou a velocidade da marcha em 3 meses em relação à derivação fechada (placebo)."
+  avaliacao_pdf:
+
+- titulo: "Safety, tolerability, and efficacy of acetazolamide in idiopathic normal pressure hydrocephalus (DRAIN) in Sweden"
+  autores: "Virhammar J et al."
+  revista: Lancet Neurol
+  ano: 2026
+  doi: 10.1016/S1474-4422(26)00126-2
+  pubmed: 42127932
+  tema: Demências
+  subtema: Outras demências
+  resumo: "Na hidrocefalia de pressão normal idiopática, acetazolamida não melhorou a marcha e foi mal tolerada."
+  avaliacao_pdf:
+
+- titulo: "Isosorbide Mononitrate and Cilostazol Treatment in Patients With Symptomatic Cerebral Small Vessel Disease (LACI-2)"
+  autores: "Wardlaw JM et al."
+  revista: JAMA Neurol
+  ano: 2023
+  doi: 10.1001/jamaneurol.2023.1526
+  pubmed: 37222252
+  tema: Demências
+  subtema: Outras demências
+  resumo: "Na doença de pequenos vasos sintomática, mononitrato de isossorbida e cilostazol foram viáveis e seguros, com sinais de redução de AVC e comprometimento cognitivo."
+  avaliacao_pdf:
+
+- titulo: "Health System, Community-Based, or Usual Dementia Care for Persons With Dementia and Caregivers (D-CARE)"
+  autores: "Reuben DB et al."
+  revista: JAMA
+  ano: 2025
+  doi: 10.1001/jama.2024.25056
+  pubmed: 39878968
+  tema: Demências
+  subtema: Cuidado e serviços
+  resumo: "Programas de cuidado em demência baseados no sistema de saúde ou na comunidade não diferiram entre si nem do cuidado usual nos sintomas comportamentais e na sobrecarga do cuidador."
+  avaliacao_pdf:
+
+- titulo: "Palliative Care Program for Community-Dwelling Individuals With Dementia and Caregivers (IN-PEACE)"
+  autores: "Sachs GA et al."
+  revista: JAMA
+  ano: 2025
+  doi: 10.1001/jama.2024.25845
+  pubmed: 39878993
+  tema: Demências
+  subtema: Cuidado e serviços
+  resumo: "Na demência moderada a grave, um programa de cuidados paliativos não melhorou os sintomas neuropsiquiátricos em 24 meses."
   avaliacao_pdf:
 
