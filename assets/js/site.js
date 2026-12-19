@@ -58,13 +58,4 @@
     var initial = location.hash.slice(1);
     show(wrap.querySelector('[data-tab="' + initial + '"]') ? initial : (btns[0] && btns[0].getAttribute('data-tab')));
   });
-
-  // Imprimir PDF: abre o PDF em nova aba e chama a impressão
-  document.querySelectorAll('[data-print-pdf]').forEach(function (btn) {
-    btn.addEventListener('click', function (e) {
-      e.preventDefault();
-      var w = window.open(btn.getAttribute('href'), '_blank');
-      if (w) { w.addEventListener('load', function () { try { w.print(); } catch (err) {} }); }
-    });
-  });
 })();

@@ -2,7 +2,7 @@
 layout: page
 title: Escalas para impressão
 kicker: Ferramentas de consultório
-lead: Baixe e imprima os principais testes de avaliação cognitiva para usar durante a consulta, ou abra a calculadora correspondente.
+lead: Abra o PDF, baixe ou imprima os principais testes de avaliação cognitiva para usar durante a consulta, ou abra a calculadora correspondente.
 permalink: /escalas/
 ---
 {% assign itens = site.data.escalas %}
@@ -36,8 +36,7 @@ permalink: /escalas/
       {% if e.referencia %}<p class="meta">{{ e.referencia }}</p>{% endif %}
       <div class="card-actions">
         {% if e.pdf and arquivo %}
-          <a class="btn btn-sm btn-primary" href="{{ path | relative_url }}" download>Baixar PDF</a>
-          <a class="btn btn-sm btn-outline" href="{{ path | relative_url }}" target="_blank" rel="noopener" data-print-pdf>Imprimir</a>
+          <a class="btn btn-sm btn-primary" href="{{ path | relative_url }}" target="_blank" rel="noopener" title="Abrir o PDF em nova aba para baixar ou imprimir">PDF</a>
         {% else %}
           <span class="btn btn-sm" aria-disabled="true">Em breve</span>
         {% endif %}
