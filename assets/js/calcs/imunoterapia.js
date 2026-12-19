@@ -58,4 +58,47 @@ NB.add({
   }
 });
 
+NB.add({
+  id: 'kps', nome: 'Escala de Karnofsky (KPS)', grupo: 'Neuro-oncologia e imunoterapia',
+  sinonimos: 'Karnofsky Performance Status performance funcional oncologia',
+  descricao: 'Karnofsky Performance Scale — capacidade funcional em pacientes oncológicos (0–100).',
+  ref: 'Karnofsky DA, Burchenal JH. In: MacLeod CM (ed). Evaluation of Chemotherapeutic Agents. Columbia Univ Press, 1949:191-205. Equivalência com ECOG aproximada (Buccheri G et al. Eur J Cancer 1996;32A:1135-41).',
+  unidade: '%',
+  itens: [{ id: 'k', label: 'Selecione a descrição que melhor se aplica', opcoes: [
+    ['100 — Normal; sem queixas; sem evidência de doença', 100],
+    ['90 — Capaz de atividade normal; sinais ou sintomas menores', 90],
+    ['80 — Atividade normal com esforço; alguns sinais ou sintomas', 80],
+    ['70 — Cuida de si; incapaz de atividade normal ou trabalho ativo', 70],
+    ['60 — Requer assistência ocasional, mas cuida da maior parte das suas necessidades', 60],
+    ['50 — Requer assistência considerável e cuidados médicos frequentes', 50],
+    ['40 — Incapacitado; requer cuidados e assistência especiais', 40],
+    ['30 — Gravemente incapacitado; hospitalização indicada, embora a morte não seja iminente', 30],
+    ['20 — Muito doente; hospitalização e tratamento de suporte ativo necessários', 20],
+    ['10 — Moribundo; processo fatal progredindo rapidamente', 10],
+    ['0 — Morto', 0]], ocultarPontos: true }],
+  interpretar: function (t) {
+    var cat = t >= 80 ? 'Capaz de atividade normal e de trabalhar; sem necessidade de cuidados especiais' : t >= 50 ? 'Incapaz de trabalhar; vive em casa e cuida da maioria das necessidades; necessidade variável de ajuda' : t > 0 ? 'Incapaz de cuidar de si; requer cuidados institucionais ou hospitalares equivalentes' : 'Óbito';
+    var ecog = t >= 90 ? 0 : t >= 70 ? 1 : t >= 50 ? 2 : t >= 30 ? 3 : t >= 10 ? 4 : 5;
+    return { titulo: 'KPS ' + t + '%', detalhe: cat + '. ECOG equivalente aproximado: ' + ecog + '.' };
+  }
+});
+
+NB.add({
+  id: 'ecog', nome: 'ECOG (Zubrod)', grupo: 'Neuro-oncologia e imunoterapia',
+  sinonimos: 'Eastern Cooperative Oncology Group performance status Zubrod WHO PS',
+  descricao: 'Eastern Cooperative Oncology Group — status de performance (0–5).',
+  ref: 'Oken MM et al. Am J Clin Oncol 1982;5:649-55.',
+  itens: [{ id: 'e', label: 'Selecione o grau', ocultarPontos: true, opcoes: [
+    ['0 — Totalmente ativo; capaz de realizar todas as atividades prévias à doença sem restrição', 0],
+    ['1 — Restrito em atividades fisicamente extenuantes, mas ambulatorial e capaz de trabalho leve ou sedentário', 1],
+    ['2 — Ambulatorial e capaz de autocuidado, mas incapaz de trabalhar; fora do leito > 50% do tempo de vigília', 2],
+    ['3 — Autocuidado limitado; no leito ou cadeira > 50% do tempo de vigília', 3],
+    ['4 — Completamente incapacitado; sem autocuidado; totalmente restrito ao leito ou cadeira', 4],
+    ['5 — Morto', 5]] }],
+  interpretar: function (t) {
+    var kps = ['90–100', '70–80', '50–60', '30–40', '10–20', '0'][t];
+    return { titulo: 'ECOG ' + t, detalhe: 'KPS equivalente aproximado: ' + kps + '%.' };
+  }
+});
+
 })();

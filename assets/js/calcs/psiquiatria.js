@@ -63,4 +63,24 @@ NB.add({
   }
 });
 
+NB.add({
+  id: 'gad7', nome: 'GAD-7', grupo: 'Psiquiatria',
+  sinonimos: 'Generalized Anxiety Disorder 7 ansiedade generalizada TAG',
+  descricao: 'Generalized Anxiety Disorder – 7: rastreio e gravidade de sintomas ansiosos. "Nas últimas 2 semanas, com que frequência você foi incomodado(a) por…" (0–21).',
+  ref: 'Spitzer RL, Kroenke K, Williams JBW, Löwe B. Arch Intern Med 2006;166:1092-7.',
+  itens: [
+    'Sentir-se nervoso(a), ansioso(a) ou muito tenso(a)',
+    'Não ser capaz de impedir ou de controlar as preocupações',
+    'Preocupar-se muito com diversas coisas',
+    'Dificuldade para relaxar',
+    'Ficar tão agitado(a) que se torna difícil permanecer sentado(a)',
+    'Ficar facilmente aborrecido(a) ou irritado(a)',
+    'Sentir medo como se algo horrível fosse acontecer'
+  ].map(function (t, i) { return { label: (i + 1) + '. ' + t, opcoes: [['Nenhuma vez', 0], ['Vários dias', 1], ['Mais da metade dos dias', 2], ['Quase todos os dias', 3]] }; }),
+  interpretar: function (t) {
+    var g = t <= 4 ? 'Ansiedade mínima' : t <= 9 ? 'Ansiedade leve' : t <= 14 ? 'Ansiedade moderada' : 'Ansiedade grave';
+    return { titulo: g, detalhe: (t >= 10 ? 'Escore ≥ 10: transtorno de ansiedade generalizada provável — confirmar com avaliação clínica.' : 'Escore < 10: rastreio negativo para TAG.') + ' Faixas: 0–4 mínima, 5–9 leve, 10–14 moderada, 15–21 grave.' };
+  }
+});
+
 })();

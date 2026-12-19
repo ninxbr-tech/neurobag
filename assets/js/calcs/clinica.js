@@ -77,4 +77,71 @@ NB.add({
   }
 });
 
+NB.add({
+  id: 'charlson', nome: 'Índice de Comorbidades de Charlson', grupo: 'Clínica e distúrbios metabólicos',
+  sinonimos: 'Charlson Comorbidity Index CCI comorbidade mortalidade sobrevida',
+  descricao: 'Prediz mortalidade em 10 anos a partir das comorbidades, com ajuste opcional para idade. Em cada par (hepatopatia, diabetes, tumor), conta apenas a forma mais grave.',
+  ref: 'Charlson ME et al. J Chronic Dis 1987;40:373-83. Ajuste por idade: Charlson M et al. J Clin Epidemiol 1994;47:1245-51. Sobrevida estimada em 10 anos = 0,983^(e^(0,9 × índice)).',
+  itens: [
+    { id: 'idade', tipo: 'numero', label: 'Idade', unidade: 'anos', min: 0, max: 120, passo: 1 },
+    { tipo: 'titulo', label: '1 ponto' },
+    { id: 'iam', tipo: 'check', label: 'Infarto agudo do miocárdio (história, não apenas alterações no ECG)', pontos: 1 },
+    { id: 'icc', tipo: 'check', label: 'Insuficiência cardíaca congestiva', pontos: 1 },
+    { id: 'dvp', tipo: 'check', label: 'Doença vascular periférica (inclui aneurisma de aorta ≥ 6 cm)', pontos: 1 },
+    { id: 'avc', tipo: 'check', label: 'Doença cerebrovascular (AVC com sequela leve ou nenhuma, ou AIT)', pontos: 1 },
+    { id: 'dem', tipo: 'check', label: 'Demência', pontos: 1 },
+    { id: 'dpoc', tipo: 'check', label: 'Doença pulmonar crônica', pontos: 1 },
+    { id: 'dtc', tipo: 'check', label: 'Doença do tecido conjuntivo', pontos: 1 },
+    { id: 'ulc', tipo: 'check', label: 'Doença ulcerosa péptica', pontos: 1 },
+    { id: 'hep1', tipo: 'check', label: 'Hepatopatia leve (hepatite crônica ou cirrose sem hipertensão portal)', pontos: 1 },
+    { id: 'dm1', tipo: 'check', label: 'Diabetes sem lesão de órgão-alvo (excluídos os tratados só com dieta)', pontos: 1 },
+    { tipo: 'titulo', label: '2 pontos' },
+    { id: 'hemi', tipo: 'check', label: 'Hemiplegia', pontos: 2 },
+    { id: 'renal', tipo: 'check', label: 'Doença renal moderada a grave (creatinina > 3 mg/dL, diálise, transplante, uremia)', pontos: 2 },
+    { id: 'dm2', tipo: 'check', label: 'Diabetes com lesão de órgão-alvo (retinopatia, nefropatia, neuropatia)', pontos: 2 },
+    { id: 'tum', tipo: 'check', label: 'Tumor sólido sem metástase (nos últimos 5 anos)', pontos: 2 },
+    { id: 'leu', tipo: 'check', label: 'Leucemia (aguda ou crônica)', pontos: 2 },
+    { id: 'lin', tipo: 'check', label: 'Linfoma', pontos: 2 },
+    { tipo: 'titulo', label: '3 pontos' },
+    { id: 'hep3', tipo: 'check', label: 'Hepatopatia moderada a grave (cirrose com hipertensão portal ± sangramento varicoso)', pontos: 3 },
+    { tipo: 'titulo', label: '6 pontos' },
+    { id: 'meta', tipo: 'check', label: 'Tumor sólido metastático', pontos: 6 },
+    { id: 'aids', tipo: 'check', label: 'AIDS (não apenas HIV positivo)', pontos: 6 }
+  ],
+  calcular: function (v) {
+    var p = { iam: 1, icc: 1, dvp: 1, avc: 1, dem: 1, dpoc: 1, dtc: 1, ulc: 1, hep1: 1, dm1: 1, hemi: 2, renal: 2, dm2: 2, tum: 2, leu: 2, lin: 2, hep3: 3, meta: 6, aids: 6 };
+    var sel = {}; Object.keys(p).forEach(function (k) { sel[k] = !!v[k]; });
+    if (sel.hep3) sel.hep1 = false;
+    if (sel.dm2) sel.dm1 = false;
+    if (sel.meta) sel.tum = false;
+    var cci = 0; Object.keys(p).forEach(function (k) { if (sel[k]) cci += p[k]; });
+    var id = v.idade, ip = id == null ? 0 : id >= 80 ? 4 : id >= 70 ? 3 : id >= 60 ? 2 : id >= 50 ? 1 : 0;
+    var tot = cci + ip;
+    var sob = Math.pow(0.983, Math.exp(0.9 * tot)) * 100;
+    return { valor: tot, unidade: 'pontos', titulo: 'Sobrevida estimada em 10 anos: ' + NB.fmt(sob, 0) + '%',
+      detalhe: 'Comorbidades: ' + cci + ' ponto(s)' + (id == null ? ' (idade não informada — sem ajuste)' : '; idade: +' + ip + ' (50–59 = 1, 60–69 = 2, 70–79 = 3, ≥ 80 = 4)') + '.' };
+  }
+});
+
+NB.add({
+  id: 'imc', nome: 'IMC (Índice de Massa Corporal)', grupo: 'Clínica e distúrbios metabólicos',
+  sinonimos: 'índice de massa corporal BMI body mass index obesidade peso altura',
+  descricao: 'Peso (kg) ÷ altura² (m²), com a classificação da OMS para adultos.',
+  ref: 'World Health Organization. Obesity: preventing and managing the global epidemic. WHO Technical Report Series 894, 2000.',
+  itens: [
+    { id: 'peso', tipo: 'numero', label: 'Peso', unidade: 'kg', min: 1, max: 400, passo: 0.1 },
+    { id: 'alt', tipo: 'numero', label: 'Altura', unidade: 'cm', min: 50, max: 250, passo: 1 }
+  ],
+  calcular: function (v) {
+    if (!v.peso || !v.alt) return { valor: '—', incompleto: 'Informe peso e altura' };
+    var m = v.alt / 100, imc = v.peso / (m * m);
+    var c = imc < 18.5 ? 'Baixo peso' : imc < 25 ? 'Peso normal' : imc < 30 ? 'Sobrepeso' : imc < 35 ? 'Obesidade grau I' : imc < 40 ? 'Obesidade grau II' : 'Obesidade grau III';
+    var linhas = [['< 18,5', 'Baixo peso', imc < 18.5], ['18,5–24,9', 'Peso normal', imc >= 18.5 && imc < 25], ['25,0–29,9', 'Sobrepeso', imc >= 25 && imc < 30], ['30,0–34,9', 'Obesidade grau I', imc >= 30 && imc < 35], ['35,0–39,9', 'Obesidade grau II', imc >= 35 && imc < 40], ['≥ 40', 'Obesidade grau III', imc >= 40]]
+      .map(function (r) { return { cols: [r[0], r[1]], destaque: r[2] }; });
+    return { valor: NB.fmt(imc, 1), unidade: 'kg/m²', titulo: c,
+      detalhe: 'Peso correspondente ao IMC normal para ' + v.alt + ' cm: ' + NB.fmt(18.5 * m * m, 1) + '–' + NB.fmt(24.9 * m * m, 1) + ' kg.',
+      html: NB.tabela(['IMC (kg/m²)', 'Classificação (OMS)'], linhas) };
+  }
+});
+
 })();
