@@ -2731,3 +2731,887 @@
   subtema: Guillain-Barré e PIDC
   resumo: "Ensaio de retirada randomizada: entre respondedores, efgartigimode subcutâneo reduziu o risco de recaída da PIDC em relação ao placebo."
   avaliacao_pdf:
+
+# ---------------------------------------------------------------------------
+# CEFALEIA — ensaios clínicos por subtema
+# ---------------------------------------------------------------------------
+
+- titulo: "Treatment of migraine attacks with sumatriptan"
+  autores: "Subcutaneous Sumatriptan International Study Group"
+  revista: N Engl J Med
+  ano: 1991
+  doi: 10.1056/NEJM199108013250504
+  pubmed: 1647495
+  tema: Cefaleia
+  subtema: "Tratamento agudo da enxaqueca"
+  resumo: "Ensaio que introduziu os triptanos: sumatriptano 6 mg subcutâneo foi altamente eficaz, rápido e bem tolerado na crise de enxaqueca; uma segunda dose não trouxe benefício adicional a quem não respondeu à primeira."
+  avaliacao_pdf:
+
+- titulo: "Sumatriptan-naproxen for acute treatment of migraine"
+  autores: "Brandes JL et al."
+  revista: JAMA
+  ano: 2007
+  doi: 10.1001/jama.297.13.1443
+  pubmed: 17405970
+  tema: Cefaleia
+  subtema: "Tratamento agudo da enxaqueca"
+  resumo: "A combinação de sumatriptano e naproxeno em comprimido único foi superior a cada medicamento isolado no tratamento da crise de enxaqueca."
+  avaliacao_pdf:
+
+- titulo: "Ubrogepant for the Treatment of Migraine (ACHIEVE I)"
+  autores: "Dodick DW et al."
+  revista: N Engl J Med
+  ano: 2019
+  doi: 10.1056/NEJMoa1813049
+  pubmed: 31800988
+  tema: Cefaleia
+  subtema: "Tratamento agudo da enxaqueca"
+  resumo: "Ubrogepanto, primeiro gepanto aprovado para a crise, levou a mais pacientes livres de dor e do sintoma mais incômodo em 2 horas do que o placebo."
+  avaliacao_pdf:
+
+- titulo: "Effect of Ubrogepant vs Placebo on Pain and the Most Bothersome Associated Symptom in the Acute Treatment of Migraine (ACHIEVE II)"
+  autores: "Lipton RB et al."
+  revista: JAMA
+  ano: 2019
+  doi: 10.1001/jama.2019.16711
+  pubmed: 31742631
+  tema: Cefaleia
+  subtema: "Tratamento agudo da enxaqueca"
+  resumo: "Ubrogepanto 50 mg e 25 mg aumentaram a taxa de ausência de dor em 2 horas; a ausência do sintoma mais incômodo foi significativa apenas com 50 mg."
+  avaliacao_pdf:
+
+- titulo: "Rimegepant, an Oral Calcitonin Gene-Related Peptide Receptor Antagonist, for Migraine"
+  autores: "Lipton RB et al."
+  revista: N Engl J Med
+  ano: 2019
+  doi: 10.1056/NEJMoa1811090
+  pubmed: 31291516
+  tema: Cefaleia
+  subtema: "Tratamento agudo da enxaqueca"
+  resumo: "Rimegepanto oral, antagonista do receptor do CGRP, deixou mais pacientes livres de dor e do sintoma mais incômodo em 2 horas do que o placebo."
+  avaliacao_pdf:
+
+- titulo: "Efficacy, safety, and tolerability of rimegepant orally disintegrating tablet for the acute treatment of migraine"
+  autores: "Croop R et al."
+  revista: Lancet
+  ano: 2019
+  doi: 10.1016/S0140-6736(19)31606-X
+  pubmed: 31311674
+  tema: Cefaleia
+  subtema: "Tratamento agudo da enxaqueca"
+  resumo: "Rimegepanto 75 mg em comprimido orodispersível foi superior ao placebo na crise de enxaqueca, com tolerabilidade semelhante à do placebo."
+  avaliacao_pdf:
+
+- titulo: "Safety, tolerability, and efficacy of zavegepant 10 mg nasal spray for the acute treatment of migraine in the USA"
+  autores: "Lipton RB et al."
+  revista: Lancet Neurol
+  ano: 2023
+  doi: 10.1016/S1474-4422(22)00517-8
+  pubmed: 36804093
+  tema: Cefaleia
+  subtema: "Tratamento agudo da enxaqueca"
+  resumo: "Zavegepanto 10 mg em spray nasal foi eficaz no tratamento agudo da enxaqueca, opção para quem tem náusea ou precisa de início rápido."
+  avaliacao_pdf:
+
+- titulo: "Lasmiditan is an effective acute treatment for migraine (SAMURAI)"
+  autores: "Kuca B et al."
+  revista: Neurology
+  ano: 2018
+  doi: 10.1212/WNL.0000000000006641
+  pubmed: 30446595
+  tema: Cefaleia
+  subtema: "Tratamento agudo da enxaqueca"
+  resumo: "Lasmiditana, agonista 5-HT1F sem efeito vasoconstritor, foi eficaz na crise de enxaqueca em pacientes com muitos fatores de risco cardiovascular; tontura foi o efeito adverso mais comum."
+  avaliacao_pdf:
+
+- titulo: "Phase 3 randomized, placebo-controlled, double-blind study of lasmiditan for acute treatment of migraine (SPARTAN)"
+  autores: "Goadsby PJ et al."
+  revista: Brain
+  ano: 2019
+  doi: 10.1093/brain/awz134
+  pubmed: 31132795
+  tema: Cefaleia
+  subtema: "Tratamento agudo da enxaqueca"
+  resumo: "Segundo ensaio fase 3: todas as doses de lasmiditana foram eficazes em 2 horas, com eficácia e segurança consistentes com o SAMURAI."
+  avaliacao_pdf:
+
+- titulo: "Randomized, controlled trial of lasmiditan over four migraine attacks (CENTURION)"
+  autores: "Ashina M et al."
+  revista: Cephalalgia
+  ano: 2021
+  doi: 10.1177/0333102421989232
+  pubmed: 33541117
+  tema: Cefaleia
+  subtema: "Tratamento agudo da enxaqueca"
+  resumo: "Lasmiditana 100 e 200 mg mostrou eficácia precoce e sustentada, consistente ao longo de quatro crises consecutivas."
+  avaliacao_pdf:
+
+- titulo: "Ubrogepant for the treatment of migraine attacks during the prodrome (PRODROME)"
+  autores: "Dodick DW et al."
+  revista: Lancet
+  ano: 2023
+  doi: 10.1016/S0140-6736(23)01683-5
+  pubmed: 37979595
+  tema: Cefaleia
+  subtema: "Tratamento agudo da enxaqueca"
+  resumo: "Ensaio cruzado: tomar ubrogepanto durante o pródromo, antes da dor, reduziu a progressão para cefaleia moderada a grave."
+  avaliacao_pdf:
+
+- titulo: "Effects of Intravenous Eptinezumab vs Placebo on Headache Pain and Most Bothersome Symptom When Initiated During a Migraine Attack (RELIEF)"
+  autores: "Winner PK et al."
+  revista: JAMA
+  ano: 2021
+  doi: 10.1001/jama.2021.7665
+  pubmed: 34128999
+  tema: Cefaleia
+  subtema: "Tratamento agudo da enxaqueca"
+  resumo: "Em pacientes candidatos à profilaxia, eptinezumabe intravenoso iniciado durante uma crise encurtou o tempo até a resolução da dor e do sintoma mais incômodo."
+  avaliacao_pdf:
+
+- titulo: "Randomized study of IV prochlorperazine plus diphenhydramine vs IV hydromorphone for migraine"
+  autores: "Friedman BW et al."
+  revista: Neurology
+  ano: 2017
+  doi: 10.1212/WNL.0000000000004642
+  pubmed: 29046364
+  tema: Cefaleia
+  subtema: "Tratamento agudo da enxaqueca"
+  resumo: "No pronto-socorro, hidromorfona IV foi muito menos eficaz que proclorperazina com difenidramina e não deve ser primeira linha na crise de enxaqueca."
+  avaliacao_pdf:
+
+- titulo: "Rizatriptan vs Placebo for Attacks of Vestibular Migraine"
+  autores: "Staab JP et al."
+  revista: JAMA Neurol
+  ano: 2025
+  doi: 10.1001/jamaneurol.2025.1006
+  pubmed: 40354049
+  tema: Cefaleia
+  subtema: "Tratamento agudo da enxaqueca"
+  resumo: "Rizatriptano não foi eficaz em 1 hora para crises de enxaqueca vestibular e teve benefício limitado em 24 horas; os achados não apoiam seu uso nessa indicação."
+  avaliacao_pdf:
+
+- titulo: "Prophylactic treatment of migraine with angiotensin converting enzyme inhibitor (lisinopril)"
+  autores: "Schrader H et al."
+  revista: BMJ
+  ano: 2001
+  doi: 10.1136/bmj.322.7277.19
+  pubmed: 11141144
+  tema: Cefaleia
+  subtema: "Profilaxia oral"
+  resumo: "Ensaio cruzado: o inibidor da ECA lisinopril teve efeito profilático clinicamente relevante na enxaqueca."
+  avaliacao_pdf:
+
+- titulo: "Prophylactic treatment of migraine with an angiotensin II receptor blocker"
+  autores: "Tronvik E et al."
+  revista: JAMA
+  ano: 2003
+  doi: 10.1001/jama.289.1.65
+  pubmed: 12503978
+  tema: Cefaleia
+  subtema: "Profilaxia oral"
+  resumo: "Ensaio cruzado norueguês: candesartana foi eficaz na profilaxia da enxaqueca, com tolerabilidade semelhante à do placebo."
+  avaliacao_pdf:
+
+- titulo: "Topiramate in migraine prevention (MIGR-001)"
+  autores: "Silberstein SD et al."
+  revista: Arch Neurol
+  ano: 2004
+  doi: 10.1001/archneur.61.4.490
+  pubmed: 15096395
+  tema: Cefaleia
+  subtema: "Profilaxia oral"
+  resumo: "Topiramato 100 ou 200 mg/dia foi eficaz como profilaxia da enxaqueca episódica."
+  avaliacao_pdf:
+
+- titulo: "Topiramate for migraine prevention (MIGR-002)"
+  autores: "Brandes JL et al."
+  revista: JAMA
+  ano: 2004
+  doi: 10.1001/jama.291.8.965
+  pubmed: 14982912
+  tema: Cefaleia
+  subtema: "Profilaxia oral"
+  resumo: "Topiramato reduziu a frequência de enxaqueca já no primeiro mês, com efeito mantido durante toda a fase duplo-cega."
+  avaliacao_pdf:
+
+- titulo: "Efficacy and safety of topiramate for the treatment of chronic migraine"
+  autores: "Silberstein SD et al."
+  revista: Headache
+  ano: 2007
+  doi: 10.1111/j.1526-4610.2006.00684.x
+  pubmed: 17300356
+  tema: Cefaleia
+  subtema: "Profilaxia oral"
+  resumo: "Na enxaqueca crônica, topiramato em torno de 100 mg/dia reduziu os dias de enxaqueca em relação ao placebo."
+  avaliacao_pdf:
+
+- titulo: "Candesartan versus placebo for migraine prevention in patients with episodic migraine"
+  autores: "Øie LR et al."
+  revista: Lancet Neurol
+  ano: 2025
+  doi: 10.1016/S1474-4422(25)00269-8
+  pubmed: 40975098
+  tema: Cefaleia
+  subtema: "Profilaxia oral"
+  resumo: "Ensaio fase 2 triplo-cego: candesartana 16 mg/dia foi eficaz e bem tolerada na profilaxia da enxaqueca episódica, reforçando uma opção antiga e barata."
+  avaliacao_pdf:
+
+- titulo: "Atogepant for the Preventive Treatment of Migraine (ADVANCE)"
+  autores: "Ailani J et al."
+  revista: N Engl J Med
+  ano: 2021
+  doi: 10.1056/NEJMoa2035908
+  pubmed: 34407343
+  tema: Cefaleia
+  subtema: "Profilaxia oral"
+  resumo: "Atogepanto oral diário reduziu os dias de enxaqueca e de cefaleia em 12 semanas na enxaqueca episódica; constipação e náusea foram os efeitos adversos mais comuns."
+  avaliacao_pdf:
+
+- titulo: "Atogepant for the preventive treatment of chronic migraine (PROGRESS)"
+  autores: "Pozo-Rosich P et al."
+  revista: Lancet
+  ano: 2023
+  doi: 10.1016/S0140-6736(23)01049-8
+  pubmed: 37516125
+  tema: Cefaleia
+  subtema: "Profilaxia oral"
+  resumo: "Na enxaqueca crônica, atogepanto 30 mg duas vezes ao dia e 60 mg uma vez ao dia reduziram os dias de enxaqueca em 12 semanas."
+  avaliacao_pdf:
+
+- titulo: "Safety and efficacy of atogepant for the preventive treatment of episodic migraine in adults for whom conventional oral preventive treatments have failed (ELEVATE)"
+  autores: "Tassorelli C et al."
+  revista: Lancet Neurol
+  ano: 2024
+  doi: 10.1016/S1474-4422(24)00025-5
+  pubmed: 38364831
+  tema: Cefaleia
+  subtema: "Profilaxia oral"
+  resumo: "Após falha de 2 a 4 profiláticos orais convencionais, atogepanto 60 mg/dia reduziu os dias de enxaqueca na enxaqueca episódica."
+  avaliacao_pdf:
+
+- titulo: "Oral rimegepant for preventive treatment of migraine"
+  autores: "Croop R et al."
+  revista: Lancet
+  ano: 2021
+  doi: 10.1016/S0140-6736(20)32544-7
+  pubmed: 33338437
+  tema: Cefaleia
+  subtema: "Profilaxia oral"
+  resumo: "Rimegepanto tomado em dias alternados foi eficaz na profilaxia da enxaqueca, com tolerabilidade semelhante à do placebo."
+  avaliacao_pdf:
+
+- titulo: "Efficacy and Safety of 2 Rimegepant Dosing Regimens for the Prevention of Episodic Migraine"
+  autores: "Goadsby PJ et al."
+  revista: Neurology
+  ano: 2026
+  doi: 10.1212/WNL.0000000000218773
+  pubmed: 43056654
+  tema: Cefaleia
+  subtema: "Profilaxia oral"
+  resumo: "Rimegepanto 75 mg em dose diária e em dias alternados foi superior ao placebo na prevenção da enxaqueca episódica; o estudo não comparou os dois regimes entre si."
+  avaliacao_pdf:
+
+- titulo: "Tolerability, safety, and efficacy of atogepant versus topiramate in adults with migraine (TEMPLE)"
+  autores: "Reuter U et al."
+  revista: Lancet Neurol
+  ano: 2026
+  doi: 10.1016/S1474-4422(26)00214-0
+  pubmed: 42492556
+  tema: Cefaleia
+  subtema: "Profilaxia oral"
+  resumo: "Comparação direta: atogepanto 60 mg/dia teve melhor tolerabilidade e eficácia que o topiramato ao longo de 24 semanas."
+  avaliacao_pdf:
+
+- titulo: "A Controlled Trial of Erenumab for Episodic Migraine (STRIVE)"
+  autores: "Goadsby PJ et al."
+  revista: N Engl J Med
+  ano: 2017
+  doi: 10.1056/NEJMoa1705848
+  pubmed: 29171821
+  tema: Cefaleia
+  subtema: "Anticorpos anti-CGRP e anti-PACAP"
+  resumo: "Erenumabe, anticorpo contra o receptor do CGRP, reduziu a frequência de enxaqueca, o impacto funcional e o uso de medicação aguda em 6 meses na enxaqueca episódica."
+  avaliacao_pdf:
+
+- titulo: "ARISE: A Phase 3 randomized trial of erenumab for episodic migraine"
+  autores: "Dodick DW et al."
+  revista: Cephalalgia
+  ano: 2018
+  doi: 10.1177/0333102418759786
+  pubmed: 29471679
+  tema: Cefaleia
+  subtema: "Anticorpos anti-CGRP e anti-PACAP"
+  resumo: "Erenumabe 70 mg mensal reduziu os dias de enxaqueca e o uso de medicação específica na enxaqueca episódica, sem melhora significativa nas medidas de função física."
+  avaliacao_pdf:
+
+- titulo: "Safety and efficacy of erenumab for preventive treatment of chronic migraine"
+  autores: "Tepper S et al."
+  revista: Lancet Neurol
+  ano: 2017
+  doi: 10.1016/S1474-4422(17)30083-2
+  pubmed: 28460892
+  tema: Cefaleia
+  subtema: "Anticorpos anti-CGRP e anti-PACAP"
+  resumo: "Na enxaqueca crônica, erenumabe 70 e 140 mg reduziu os dias de enxaqueca, com segurança semelhante à do placebo."
+  avaliacao_pdf:
+
+- titulo: "Efficacy and tolerability of erenumab in patients with episodic migraine in whom two-to-four previous preventive treatments were unsuccessful (LIBERTY)"
+  autores: "Reuter U et al."
+  revista: Lancet
+  ano: 2018
+  doi: 10.1016/S0140-6736(18)32534-0
+  pubmed: 30360965
+  tema: Cefaleia
+  subtema: "Anticorpos anti-CGRP e anti-PACAP"
+  resumo: "Erenumabe foi eficaz na enxaqueca episódica após falha ou intolerância a 2 a 4 profiláticos."
+  avaliacao_pdf:
+
+- titulo: "Erenumab versus topiramate for the prevention of migraine (HER-MES)"
+  autores: "Reuter U et al."
+  revista: Cephalalgia
+  ano: 2022
+  doi: 10.1177/03331024211053571
+  pubmed: 34743579
+  tema: Cefaleia
+  subtema: "Anticorpos anti-CGRP e anti-PACAP"
+  resumo: "Comparação direta: erenumabe teve menos abandono por efeitos adversos e maior eficácia que o topiramato."
+  avaliacao_pdf:
+
+- titulo: "Early Use of Erenumab vs Nonspecific Oral Migraine Preventives (APPRAISE)"
+  autores: "Pozo-Rosich P et al."
+  revista: JAMA Neurol
+  ano: 2024
+  doi: 10.1001/jamaneurol.2024.0368
+  pubmed: 38526461
+  tema: Cefaleia
+  subtema: "Anticorpos anti-CGRP e anti-PACAP"
+  resumo: "Após falha de 1 ou 2 profiláticos, usar erenumabe cedo deu mais resposta sustentada, adesão e tolerabilidade em 12 meses do que continuar com profiláticos orais."
+  avaliacao_pdf:
+
+- titulo: "Fremanezumab for the Preventive Treatment of Chronic Migraine (HALO CM)"
+  autores: "Silberstein SD et al."
+  revista: N Engl J Med
+  ano: 2017
+  doi: 10.1056/NEJMoa1709038
+  pubmed: 29171818
+  tema: Cefaleia
+  subtema: "Anticorpos anti-CGRP e anti-PACAP"
+  resumo: "Fremanezumabe reduziu a frequência de cefaleia na enxaqueca crônica em 12 semanas; reações no local da injeção foram comuns."
+  avaliacao_pdf:
+
+- titulo: "Effect of Fremanezumab Compared With Placebo for Prevention of Episodic Migraine (HALO EM)"
+  autores: "Dodick DW et al."
+  revista: JAMA
+  ano: 2018
+  doi: 10.1001/jama.2018.4853
+  pubmed: 29800211
+  tema: Cefaleia
+  subtema: "Anticorpos anti-CGRP e anti-PACAP"
+  resumo: "Na enxaqueca episódica, fremanezumabe mensal ou trimestral reduziu em 1,3 a 1,5 dia os dias de enxaqueca por mês em relação ao placebo."
+  avaliacao_pdf:
+
+- titulo: "Fremanezumab versus placebo for migraine prevention in patients with documented failure to up to four migraine preventive medication classes (FOCUS)"
+  autores: "Ferrari MD et al."
+  revista: Lancet
+  ano: 2019
+  doi: 10.1016/S0140-6736(19)31946-4
+  pubmed: 31427046
+  tema: Cefaleia
+  subtema: "Anticorpos anti-CGRP e anti-PACAP"
+  resumo: "Fremanezumabe foi eficaz e bem tolerado em enxaqueca de difícil tratamento, com falha de até quatro classes de profiláticos."
+  avaliacao_pdf:
+
+- titulo: "Fremanezumab for the Treatment of Patients With Migraine and Comorbid Major Depressive Disorder (UNITE)"
+  autores: "Lipton RB et al."
+  revista: JAMA Neurol
+  ano: 2025
+  doi: 10.1001/jamaneurol.2025.0806
+  pubmed: 40323613
+  tema: Cefaleia
+  subtema: "Anticorpos anti-CGRP e anti-PACAP"
+  resumo: "Em pacientes com enxaqueca e depressão maior, fremanezumabe reduziu os dias de enxaqueca e também os sintomas depressivos."
+  avaliacao_pdf:
+
+- titulo: "Evaluation of Galcanezumab for the Prevention of Episodic Migraine (EVOLVE-1)"
+  autores: "Stauffer VL et al."
+  revista: JAMA Neurol
+  ano: 2018
+  doi: 10.1001/jamaneurol.2018.1212
+  pubmed: 29813147
+  tema: Cefaleia
+  subtema: "Anticorpos anti-CGRP e anti-PACAP"
+  resumo: "Galcanezumabe mensal reduziu os dias de enxaqueca e melhorou a funcionalidade na enxaqueca episódica."
+  avaliacao_pdf:
+
+- titulo: "Efficacy and safety of galcanezumab for the prevention of episodic migraine (EVOLVE-2)"
+  autores: "Skljarevski V et al."
+  revista: Cephalalgia
+  ano: 2018
+  doi: 10.1177/0333102418779543
+  pubmed: 29848108
+  tema: Cefaleia
+  subtema: "Anticorpos anti-CGRP e anti-PACAP"
+  resumo: "Segundo ensaio fase 3 na enxaqueca episódica: galcanezumabe 120 ou 240 mg mensal foi eficaz, seguro e bem tolerado."
+  avaliacao_pdf:
+
+- titulo: "Galcanezumab in chronic migraine (REGAIN)"
+  autores: "Detke HC et al."
+  revista: Neurology
+  ano: 2018
+  doi: 10.1212/WNL.0000000000006640
+  pubmed: 30446596
+  tema: Cefaleia
+  subtema: "Anticorpos anti-CGRP e anti-PACAP"
+  resumo: "Na enxaqueca crônica, as duas doses de galcanezumabe reduziram os dias de enxaqueca por mês em relação ao placebo."
+  avaliacao_pdf:
+
+- titulo: "Safety and efficacy of galcanezumab in patients for whom previous migraine preventive medication from two to four categories had failed (CONQUER)"
+  autores: "Mulleners WM et al."
+  revista: Lancet Neurol
+  ano: 2020
+  doi: 10.1016/S1474-4422(20)30279-9
+  pubmed: 32949542
+  tema: Cefaleia
+  subtema: "Anticorpos anti-CGRP e anti-PACAP"
+  resumo: "Galcanezumabe foi superior ao placebo em pacientes com falha de profiláticos de 2 a 4 classes."
+  avaliacao_pdf:
+
+- titulo: "Eptinezumab in episodic migraine (PROMISE-1)"
+  autores: "Ashina M et al."
+  revista: Cephalalgia
+  ano: 2020
+  doi: 10.1177/0333102420905132
+  pubmed: 32075406
+  tema: Cefaleia
+  subtema: "Anticorpos anti-CGRP e anti-PACAP"
+  resumo: "Eptinezumabe intravenoso trimestral reduziu a frequência de enxaqueca na enxaqueca episódica."
+  avaliacao_pdf:
+
+- titulo: "Efficacy and safety of eptinezumab in patients with chronic migraine (PROMISE-2)"
+  autores: "Lipton RB et al."
+  revista: Neurology
+  ano: 2020
+  doi: 10.1212/WNL.0000000000009169
+  pubmed: 32209650
+  tema: Cefaleia
+  subtema: "Anticorpos anti-CGRP e anti-PACAP"
+  resumo: "Na enxaqueca crônica, eptinezumabe IV reduziu os dias de enxaqueca a partir do dia seguinte à infusão e ao longo de 12 semanas."
+  avaliacao_pdf:
+
+- titulo: "Safety and efficacy of eptinezumab for migraine prevention in patients with two-to-four previous preventive treatment failures (DELIVER)"
+  autores: "Ashina M et al."
+  revista: Lancet Neurol
+  ano: 2022
+  doi: 10.1016/S1474-4422(22)00185-5
+  pubmed: 35716692
+  tema: Cefaleia
+  subtema: "Anticorpos anti-CGRP e anti-PACAP"
+  resumo: "Eptinezumabe reduziu os dias de enxaqueca em pacientes com falha prévia de 2 a 4 profiláticos."
+  avaliacao_pdf:
+
+- titulo: "A Monoclonal Antibody to PACAP for Migraine Prevention (HOPE)"
+  autores: "Ashina M et al."
+  revista: N Engl J Med
+  ano: 2024
+  doi: 10.1056/NEJMoa2314577
+  pubmed: 39231342
+  tema: Cefaleia
+  subtema: "Anticorpos anti-CGRP e anti-PACAP"
+  resumo: "Fase 2: infusão única de anticorpo contra o PACAP (Lu AG09222) reduziu a frequência de enxaqueca em 4 semanas, abrindo um novo alvo além do CGRP."
+  avaliacao_pdf:
+
+- titulo: "OnabotulinumtoxinA for treatment of chronic migraine: results from the double-blind phase of the PREEMPT 1 trial"
+  autores: "Aurora SK et al."
+  revista: Cephalalgia
+  ano: 2010
+  doi: 10.1177/0333102410364676
+  pubmed: 20647170
+  tema: Cefaleia
+  subtema: "Enxaqueca crônica e cefaleia por uso excessivo de medicamentos"
+  resumo: "Na enxaqueca crônica, a toxina botulínica A não atingiu o desfecho primário (episódios de cefaleia), mas reduziu os dias de cefaleia e de enxaqueca."
+  avaliacao_pdf:
+
+- titulo: "OnabotulinumtoxinA for treatment of chronic migraine: results from the double-blind phase of the PREEMPT 2 trial"
+  autores: "Diener HC et al."
+  revista: Cephalalgia
+  ano: 2010
+  doi: 10.1177/0333102410364677
+  pubmed: 20647171
+  tema: Cefaleia
+  subtema: "Enxaqueca crônica e cefaleia por uso excessivo de medicamentos"
+  resumo: "A toxina botulínica A foi eficaz na profilaxia da enxaqueca crônica; com o PREEMPT 1, sustentou a aprovação do protocolo de 31 a 39 pontos."
+  avaliacao_pdf:
+
+- titulo: "Comparison of 3 Treatment Strategies for Medication Overuse Headache"
+  autores: "Carlsen LN et al."
+  revista: JAMA Neurol
+  ano: 2020
+  doi: 10.1001/jamaneurol.2020.1179
+  pubmed: 32453406
+  tema: Cefaleia
+  subtema: "Enxaqueca crônica e cefaleia por uso excessivo de medicamentos"
+  resumo: "Na cefaleia por uso excessivo de medicamentos, as três estratégias funcionaram, mas a retirada combinada com profilaxia desde o início foi a recomendada."
+  avaliacao_pdf:
+
+- titulo: "Patient-Centered Treatment of Chronic Migraine With Medication Overuse (MOTS)"
+  autores: "Schwedt TJ et al."
+  revista: Neurology
+  ano: 2022
+  doi: 10.1212/WNL.0000000000200117
+  pubmed: 35169011
+  tema: Cefaleia
+  subtema: "Enxaqueca crônica e cefaleia por uso excessivo de medicamentos"
+  resumo: "Ensaio pragmático: na enxaqueca crônica com uso excessivo de medicação, iniciar profilaxia sem trocar ou limitar o analgésico foi não inferior a trocar e limitar."
+  avaliacao_pdf:
+
+- titulo: "Eptinezumab With Patient Education for Chronic Migraine and Medication-Overuse Headache (RESOLUTION)"
+  autores: "Jensen RH et al."
+  revista: Neurology
+  ano: 2026
+  doi: 10.1212/WNL.0000000000214863
+  pubmed: 41886713
+  tema: Cefaleia
+  subtema: "Enxaqueca crônica e cefaleia por uso excessivo de medicamentos"
+  resumo: "Na enxaqueca crônica com cefaleia por uso excessivo de medicamentos, eptinezumabe somado à educação do paciente foi superior ao placebo desde as primeiras semanas."
+  avaliacao_pdf:
+
+- titulo: "OnabotulinumtoxinA Injections Targeting the Sphenopalatine Ganglion for Chronic Migraine"
+  autores: "Wergeland T et al."
+  revista: JAMA Neurol
+  ano: 2026
+  doi: 10.1001/jamaneurol.2026.4622
+  pubmed: 43156265
+  tema: Cefaleia
+  subtema: "Enxaqueca crônica e cefaleia por uso excessivo de medicamentos"
+  resumo: "Injeções de toxina botulínica dirigidas ao gânglio esfenopalatino não reduziram os dias de cefaleia na enxaqueca crônica refratária e tiveram mais eventos adversos."
+  avaliacao_pdf:
+
+- titulo: "Single-pulse transcranial magnetic stimulation for acute treatment of migraine with aura"
+  autores: "Lipton RB et al."
+  revista: Lancet Neurol
+  ano: 2010
+  doi: 10.1016/S1474-4422(10)70054-5
+  pubmed: 20206581
+  tema: Cefaleia
+  subtema: "Neuromodulação, intervenções não farmacológicas e FOP"
+  resumo: "Estimulação magnética transcraniana de pulso único aplicada cedo na enxaqueca com aura aumentou a ausência de dor em 2 horas em relação ao sham."
+  avaliacao_pdf:
+
+- titulo: "Migraine prevention with a supraorbital transcutaneous stimulator (PREMICE)"
+  autores: "Schoenen J et al."
+  revista: Neurology
+  ano: 2013
+  doi: 10.1212/WNL.0b013e3182825055
+  pubmed: 23390177
+  tema: Cefaleia
+  subtema: "Neuromodulação, intervenções não farmacológicas e FOP"
+  resumo: "Estimulação transcutânea supraorbital foi eficaz e segura como profilaxia da enxaqueca, com ganho terapêutico de 26%."
+  avaliacao_pdf:
+
+- titulo: "Noninvasive vagus nerve stimulation as acute therapy for migraine: The randomized PRESTO study"
+  autores: "Tassorelli C et al."
+  revista: Neurology
+  ano: 2018
+  doi: 10.1212/WNL.0000000000005857
+  pubmed: 29907608
+  tema: Cefaleia
+  subtema: "Neuromodulação, intervenções não farmacológicas e FOP"
+  resumo: "Estimulação vagal não invasiva foi eficaz no tratamento agudo da enxaqueca episódica entre 30 e 60 minutos após o início da crise."
+  avaliacao_pdf:
+
+- titulo: "Remote Electrical Neuromodulation (REN) Relieves Acute Migraine"
+  autores: "Yarnitsky D et al."
+  revista: Headache
+  ano: 2019
+  doi: 10.1111/head.13551
+  pubmed: 31074005
+  tema: Cefaleia
+  subtema: "Neuromodulação, intervenções não farmacológicas e FOP"
+  resumo: "Neuromodulação elétrica remota aplicada no braço aliviou a dor e o sintoma mais incômodo da crise de enxaqueca melhor do que o sham."
+  avaliacao_pdf:
+
+- titulo: "Migraine Intervention With STARFlex Technology (MIST) trial"
+  autores: "Dowson A et al."
+  revista: Circulation
+  ano: 2008
+  doi: 10.1161/CIRCULATIONAHA.107.727271
+  pubmed: 18316488
+  tema: Cefaleia
+  subtema: "Neuromodulação, intervenções não farmacológicas e FOP"
+  resumo: "O fechamento do forame oval patente não teve efeito significativo nos desfechos primários ou secundários na enxaqueca com aura refratária."
+  avaliacao_pdf:
+
+- titulo: "Percutaneous Closure of Patent Foramen Ovale in Patients With Migraine: The PREMIUM Trial"
+  autores: "Tobis JM et al."
+  revista: J Am Coll Cardiol
+  ano: 2017
+  doi: 10.1016/j.jacc.2017.09.1105
+  pubmed: 29191325
+  tema: Cefaleia
+  subtema: "Neuromodulação, intervenções não farmacológicas e FOP"
+  resumo: "O fechamento percutâneo do forame oval patente não atingiu o desfecho primário de redução da frequência de enxaqueca."
+  avaliacao_pdf:
+
+- titulo: "Acupuncture for patients with migraine (ART)"
+  autores: "Linde K et al."
+  revista: JAMA
+  ano: 2005
+  doi: 10.1001/jama.293.17.2118
+  pubmed: 15870415
+  tema: Cefaleia
+  subtema: "Neuromodulação, intervenções não farmacológicas e FOP"
+  resumo: "Acupuntura não foi mais eficaz que acupuntura sham na profilaxia da enxaqueca, embora ambas tenham sido melhores que a lista de espera."
+  avaliacao_pdf:
+
+- titulo: "Efficacy of acupuncture for the prophylaxis of migraine (GERAC)"
+  autores: "Diener HC et al."
+  revista: Lancet Neurol
+  ano: 2006
+  doi: 10.1016/S1474-4422(06)70382-9
+  pubmed: 16545747
+  tema: Cefaleia
+  subtema: "Neuromodulação, intervenções não farmacológicas e FOP"
+  resumo: "Acupuntura verdadeira, acupuntura sham e tratamento padrão tiveram resultados semelhantes na profilaxia da enxaqueca."
+  avaliacao_pdf:
+
+- titulo: "Exercise as migraine prophylaxis"
+  autores: "Varkey E et al."
+  revista: Cephalalgia
+  ano: 2011
+  doi: 10.1177/0333102411419681
+  pubmed: 21890526
+  tema: Cefaleia
+  subtema: "Neuromodulação, intervenções não farmacológicas e FOP"
+  resumo: "Exercício aeróbico três vezes por semana reduziu as crises de forma semelhante ao relaxamento e ao topiramato, opção para quem não quer medicação diária."
+  avaliacao_pdf:
+
+- titulo: "Treatment of acute cluster headache with sumatriptan"
+  autores: "Sumatriptan Cluster Headache Study Group"
+  revista: N Engl J Med
+  ano: 1991
+  doi: 10.1056/NEJM199108013250505
+  pubmed: 1647496
+  tema: Cefaleia
+  subtema: "Cefaleia em salvas"
+  resumo: "Sumatriptano subcutâneo foi eficaz e bem tolerado nas crises agudas de cefaleia em salvas."
+  avaliacao_pdf:
+
+- titulo: "Verapamil in the prophylaxis of episodic cluster headache"
+  autores: "Leone M et al."
+  revista: Neurology
+  ano: 2000
+  doi: 10.1212/wnl.54.6.1382
+  pubmed: 10746617
+  tema: Cefaleia
+  subtema: "Cefaleia em salvas"
+  resumo: "Pequeno ensaio duplo-cego: verapamil reduziu a frequência das crises e o uso de medicação abortiva na cefaleia em salvas episódica."
+  avaliacao_pdf:
+
+- titulo: "High-flow oxygen for treatment of cluster headache"
+  autores: "Cohen AS et al."
+  revista: JAMA
+  ano: 2009
+  doi: 10.1001/jama.2009.1855
+  pubmed: 19996400
+  tema: Cefaleia
+  subtema: "Cefaleia em salvas"
+  resumo: "Oxigênio inalatório de alto fluxo no início da crise deixou mais pacientes sem dor em 15 minutos do que o ar comprimido."
+  avaliacao_pdf:
+
+- titulo: "Suboccipital steroid injections for transitional treatment of patients with more than two cluster headache attacks per day"
+  autores: "Leroux E et al."
+  revista: Lancet Neurol
+  ano: 2011
+  doi: 10.1016/S1474-4422(11)70186-7
+  pubmed: 21903477
+  tema: Cefaleia
+  subtema: "Cefaleia em salvas"
+  resumo: "Infiltrações suboccipitais de corticoide (cortivazol) reduziram rapidamente as crises em pacientes com mais de duas crises por dia, episódicos ou crônicos."
+  avaliacao_pdf:
+
+- titulo: "Stimulation of the sphenopalatine ganglion (SPG) for cluster headache treatment. Pathway CH-1"
+  autores: "Schoenen J et al."
+  revista: Cephalalgia
+  ano: 2013
+  doi: 10.1177/0333102412473667
+  pubmed: 23314784
+  tema: Cefaleia
+  subtema: "Cefaleia em salvas"
+  resumo: "Estimulação sob demanda do gânglio esfenopalatino aliviou a dor das crises na cefaleia em salvas crônica, com redução de crises observada em parte dos pacientes."
+  avaliacao_pdf:
+
+- titulo: "Non-Invasive Vagus Nerve Stimulation for the ACute Treatment of Cluster Headache (ACT1)"
+  autores: "Silberstein SD et al."
+  revista: Headache
+  ano: 2016
+  doi: 10.1111/head.12896
+  pubmed: 27593728
+  tema: Cefaleia
+  subtema: "Cefaleia em salvas"
+  resumo: "Estimulação vagal não invasiva não foi superior ao sham na população total, mas trouxe benefício nas crises da forma episódica, não da crônica."
+  avaliacao_pdf:
+
+- titulo: "Trial of Galcanezumab in Prevention of Episodic Cluster Headache"
+  autores: "Goadsby PJ et al."
+  revista: N Engl J Med
+  ano: 2019
+  doi: 10.1056/NEJMoa1813440
+  pubmed: 31291515
+  tema: Cefaleia
+  subtema: "Cefaleia em salvas"
+  resumo: "Galcanezumabe 300 mg mensal reduziu a frequência semanal de crises na cefaleia em salvas episódica nas semanas 1 a 3."
+  avaliacao_pdf:
+
+- titulo: "Phase 3 randomized, placebo-controlled study of galcanezumab in patients with chronic cluster headache"
+  autores: "Dodick DW et al."
+  revista: Cephalalgia
+  ano: 2020
+  doi: 10.1177/0333102420905321
+  pubmed: 32050782
+  tema: Cefaleia
+  subtema: "Cefaleia em salvas"
+  resumo: "Na cefaleia em salvas crônica, galcanezumabe 300 mg não atingiu os desfechos primário e secundários, sugerindo biologia distinta da forma episódica."
+  avaliacao_pdf:
+
+- titulo: "Safety and efficacy of prednisone versus placebo in short-term prevention of episodic cluster headache (PredCH)"
+  autores: "Obermann M et al."
+  revista: Lancet Neurol
+  ano: 2021
+  doi: 10.1016/S1474-4422(20)30363-X
+  pubmed: 33245858
+  tema: Cefaleia
+  subtema: "Cefaleia em salvas"
+  resumo: "Prednisona oral foi eficaz como prevenção de curto prazo na cefaleia em salvas episódica, apoiando seu uso enquanto o verapamil é titulado."
+  avaliacao_pdf:
+
+- titulo: "Efficacy and Safety of Eptinezumab in Episodic Cluster Headache"
+  autores: "Jensen RH et al."
+  revista: JAMA Neurol
+  ano: 2025
+  doi: 10.1001/jamaneurol.2025.1317
+  pubmed: 40388178
+  tema: Cefaleia
+  subtema: "Cefaleia em salvas"
+  resumo: "Na cefaleia em salvas episódica, eptinezumabe não reduziu significativamente o número de crises em relação ao placebo."
+  avaliacao_pdf:
+
+- titulo: "Cognitive behavioral therapy plus amitriptyline for chronic migraine in children and adolescents"
+  autores: "Powers SW et al."
+  revista: JAMA
+  ano: 2013
+  doi: 10.1001/jama.2013.282533
+  pubmed: 24368463
+  tema: Cefaleia
+  subtema: "Enxaqueca na infância e adolescência"
+  resumo: "Em crianças e adolescentes com enxaqueca crônica, terapia cognitivo-comportamental somada à amitriptilina reduziu mais os dias de cefaleia e a incapacidade do que educação com amitriptilina."
+  avaliacao_pdf:
+
+- titulo: "Trial of Amitriptyline, Topiramate, and Placebo for Pediatric Migraine (CHAMP)"
+  autores: "Powers SW et al."
+  revista: N Engl J Med
+  ano: 2017
+  doi: 10.1056/NEJMoa1610384
+  pubmed: 27788026
+  tema: Cefaleia
+  subtema: "Enxaqueca na infância e adolescência"
+  resumo: "Amitriptilina e topiramato não foram superiores ao placebo na enxaqueca pediátrica e tiveram mais efeitos adversos; a resposta ao placebo foi alta."
+  avaliacao_pdf:
+
+- titulo: "Fremanezumab in Children and Adolescents with Episodic Migraine"
+  autores: "Hershey AD et al."
+  revista: N Engl J Med
+  ano: 2026
+  doi: 10.1056/NEJMoa2504546
+  pubmed: 41534042
+  tema: Cefaleia
+  subtema: "Enxaqueca na infância e adolescência"
+  resumo: "Em crianças e adolescentes com enxaqueca episódica, fremanezumabe reduziu os dias de enxaqueca e de cefaleia em relação ao placebo."
+  avaliacao_pdf:
+
+- titulo: "Effect of acetazolamide on visual function in patients with idiopathic intracranial hypertension and mild visual loss (IIHTT)"
+  autores: "Wall M et al."
+  revista: JAMA
+  ano: 2014
+  doi: 10.1001/jama.2014.3312
+  pubmed: 24756514
+  tema: Cefaleia
+  subtema: "Hipertensão intracraniana idiopática"
+  resumo: "Na hipertensão intracraniana idiopática com perda visual leve, acetazolamida somada à dieta hipossódica de perda de peso trouxe melhora modesta do campo visual em relação à dieta isolada."
+  avaliacao_pdf:
+
+- titulo: "Effectiveness of Bariatric Surgery vs Community Weight Management Intervention for the Treatment of Idiopathic Intracranial Hypertension (IIH:WT)"
+  autores: "Mollan SP et al."
+  revista: JAMA Neurol
+  ano: 2021
+  doi: 10.1001/jamaneurol.2021.0659
+  pubmed: 33900360
+  tema: Cefaleia
+  subtema: "Hipertensão intracraniana idiopática"
+  resumo: "Cirurgia bariátrica foi superior ao programa comunitário de perda de peso na redução da pressão intracraniana, com melhora sustentada em 2 anos."
+  avaliacao_pdf:
+
+- titulo: "The effect of GLP-1RA exenatide on idiopathic intracranial hypertension (IIH:Pressure)"
+  autores: "Mitchell JL et al."
+  revista: Brain
+  ano: 2023
+  doi: 10.1093/brain/awad003
+  pubmed: 36907221
+  tema: Cefaleia
+  subtema: "Hipertensão intracraniana idiopática"
+  resumo: "Pequeno ensaio fase 2 com telemetria: o agonista de GLP-1 exenatida reduziu a pressão intracraniana em horas, justificando ensaio fase 3."
+  avaliacao_pdf:
+
+- titulo: "Management of chronic tension-type headache with tricyclic antidepressant medication, stress management therapy, and their combination"
+  autores: "Holroyd KA et al."
+  revista: JAMA
+  ano: 2001
+  doi: 10.1001/jama.285.17.2208
+  pubmed: 11325322
+  tema: Cefaleia
+  subtema: "Outras cefaleias e neuralgia do trigêmeo"
+  resumo: "Na cefaleia tensional crônica, antidepressivo tricíclico e manejo de estresse foram modestamente eficazes, e a combinação aumentou a chance de resposta clinicamente significativa."
+  avaliacao_pdf:
+
+- titulo: "Clinical trial of carbazepine (tegretol) in trigeminal neuralgia"
+  autores: "Campbell FG et al."
+  revista: J Neurol Neurosurg Psychiatry
+  ano: 1966
+  doi: 10.1136/jnnp.29.3.265
+  pubmed: 5327969
+  tema: Cefaleia
+  subtema: "Outras cefaleias e neuralgia do trigêmeo"
+  resumo: "Um dos primeiros ensaios controlados com placebo da carbamazepina na neuralgia do trigêmeo, base de seu uso como primeira linha."
+  avaliacao_pdf:
+
+- titulo: "Safety and efficacy of a Nav1.7 selective sodium channel blocker in patients with trigeminal neuralgia"
+  autores: "Zakrzewska JM et al."
+  revista: Lancet Neurol
+  ano: 2017
+  doi: 10.1016/S1474-4422(17)30005-4
+  pubmed: 28216232
+  tema: Cefaleia
+  subtema: "Outras cefaleias e neuralgia do trigêmeo"
+  resumo: "Ensaio de retirada randomizada fase 2a: o bloqueador seletivo de Nav1.7 vixotrigina (BIIB074) não reduziu significativamente as falhas de tratamento na neuralgia do trigêmeo."
+  avaliacao_pdf:
+
+- titulo: "Safety and efficacy of erenumab in patients with trigeminal neuralgia in Denmark"
+  autores: "Schott Andersen AS et al."
+  revista: Lancet Neurol
+  ano: 2022
+  doi: 10.1016/S1474-4422(22)00294-0
+  pubmed: 36113495
+  tema: Cefaleia
+  subtema: "Outras cefaleias e neuralgia do trigêmeo"
+  resumo: "Erenumabe não reduziu a dor na neuralgia do trigêmeo em relação ao placebo, sugerindo que o CGRP não tem papel importante na dor paroxística."
+  avaliacao_pdf:
+
+- titulo: "IV Fosphenytoin for Acute Trigeminal Neuralgia"
+  autores: "Noro S et al."
+  revista: Neurology
+  ano: 2026
+  doi: 10.1212/WNL.0000000000218037
+  pubmed: 42096672
+  tema: Cefaleia
+  subtema: "Outras cefaleias e neuralgia do trigêmeo"
+  resumo: "Pequeno ensaio multicêntrico: fosfenitoína IV aliviou de forma rápida e bem tolerada as exacerbações agudas da neuralgia do trigêmeo; resultado preliminar."
+  avaliacao_pdf:
