@@ -5075,3 +5075,765 @@
   resumo: "Na síndrome das pernas inquietas grave, mal controlada pelo tratamento prévio, a oxicodona-naloxona de liberação prolongada foi eficaz a curto prazo, com perfil de segurança esperado para opioides."
   avaliacao_pdf:
 
+# ---------------------------------------------------------------------------
+# NEUROMUSCULAR (AMPLIAÇÃO) — ensaios clínicos por subtema
+# ---------------------------------------------------------------------------
+- titulo: "Comparison of IVIg and PLEX in patients with myasthenia gravis"
+  autores: "Barth D et al."
+  revista: Neurology
+  ano: 2011
+  doi: 10.1212/WNL.0b013e31821e5505
+  pubmed: 21562253
+  tema: Neuromuscular
+  subtema: "Miastenia gravis"
+  resumo: "Na miastenia moderada a grave com piora, IVIG e plasmaférese tiveram eficácia e duração de efeito comparáveis (melhora em 69% e 65%) e foram bem toleradas. A escolha pode seguir a disponibilidade; anticorpo antirreceptor de acetilcolina e maior gravidade predisseram melhor resposta."
+  avaliacao_pdf:
+
+- titulo: "An international, phase III, randomized trial of mycophenolate mofetil in myasthenia gravis"
+  autores: "Sanders DB et al."
+  revista: Neurology
+  ano: 2008
+  doi: 10.1212/01.wnl.0000312374.95186.cc
+  pubmed: 18434638
+  tema: Neuromuscular
+  subtema: "Miastenia gravis"
+  resumo: "Ensaio negativo: iniciar micofenolato não foi superior ao placebo para manter o controle da miastenia durante a redução programada da prednisona em 36 semanas. A duração curta do estudo pode ter impedido ver um efeito tardio."
+  avaliacao_pdf:
+
+- titulo: "A trial of mycophenolate mofetil with prednisone as initial immunotherapy in myasthenia gravis"
+  autores: "Muscle Study Group"
+  revista: Neurology
+  ano: 2008
+  doi: 10.1212/01.wnl.0000312373.67493.7f
+  pubmed: 18434639
+  tema: Neuromuscular
+  subtema: "Miastenia gravis"
+  resumo: "Ensaio negativo: micofenolato associado a prednisona 20 mg/dia não foi melhor que a prednisona isolada em 12 semanas como imunoterapia inicial, possivelmente pela boa resposta à prednisona e pelo seguimento curto."
+  avaliacao_pdf:
+
+- titulo: "A randomized controlled trial of methotrexate for patients with generalized myasthenia gravis"
+  autores: "Pasnoor M et al."
+  revista: Neurology
+  ano: 2016
+  doi: 10.1212/WNL.0000000000002795
+  pubmed: 27306628
+  tema: Neuromuscular
+  subtema: "Miastenia gravis"
+  resumo: "Ensaio negativo: o metotrexato não poupou corticoide na miastenia generalizada em 12 meses, embora tenha sido bem tolerado. Ilustra as dificuldades de recrutamento e desenho dos ensaios em miastenia."
+  avaliacao_pdf:
+
+- titulo: "Long-term effect of thymectomy plus prednisone versus prednisone alone in patients with non-thymomatous myasthenia gravis: 2-year extension of the MGTX randomised trial"
+  autores: "Wolfe GI et al."
+  revista: Lancet Neurol
+  ano: 2019
+  doi: 10.1016/S1474-4422(18)30392-2
+  pubmed: 30692052
+  tema: Neuromuscular
+  subtema: "Miastenia gravis"
+  resumo: "Extensão do MGTX: aos 5 anos, timectomia mais prednisona continuou superior à prednisona isolada na miastenia generalizada não timomatosa com anticorpo antirreceptor de acetilcolina, com melhor escore clínico e menor dose de corticoide."
+  avaliacao_pdf:
+
+- titulo: "Controlled trial prednisolone in acute polyneuropathy"
+  autores: "Hughes RA et al."
+  revista: Lancet
+  ano: 1978
+  doi: 10.1016/s0140-6736(78)92644-2
+  pubmed: 80682
+  tema: Neuromuscular
+  subtema: "Guillain-Barré e PIDC"
+  resumo: "Ensaio controlado clássico: a prednisolona oral não trouxe benefício na polineuropatia aguda (Guillain-Barré) e houve recaídas apenas no grupo tratado. Primeira evidência contra o uso de corticoide na SGB."
+  avaliacao_pdf:
+
+- titulo: "Double-blind trial of intravenous methylprednisolone in Guillain-Barré syndrome"
+  autores: "Guillain-Barré Syndrome Steroid Trial Group"
+  revista: Lancet
+  ano: 1993
+  doi: 
+  pubmed: 8094828
+  tema: Neuromuscular
+  subtema: "Guillain-Barré e PIDC"
+  resumo: "Ensaio negativo: um curso curto de metilprednisolona IV em altas doses, iniciado cedo, não melhorou a recuperação na SGB. Junto com os demais ensaios, sustenta que corticoides não devem ser usados isoladamente."
+  avaliacao_pdf:
+
+- titulo: "Effect of methylprednisolone when added to standard treatment with intravenous immunoglobulin for Guillain-Barré syndrome: randomised trial"
+  autores: "van Koningsveld R et al."
+  revista: Lancet
+  ano: 2004
+  doi: 10.1016/s0140-6736(03)15324-x
+  pubmed: 14738791
+  tema: Neuromuscular
+  subtema: "Guillain-Barré e PIDC"
+  resumo: "Ensaio negativo: acrescentar metilprednisolona IV à IVIG não melhorou significativamente a recuperação na SGB em relação à IVIG isolada. Uma análise ajustada por fatores prognósticos sugeriu benefício pequeno, de importância incerta."
+  avaliacao_pdf:
+
+- titulo: "Safety and efficacy of eculizumab in Guillain-Barré syndrome (JET-GBS)"
+  autores: "Misawa S et al."
+  revista: Lancet Neurol
+  ano: 2018
+  doi: 10.1016/S1474-4422(18)30114-5
+  pubmed: 29685815
+  tema: Neuromuscular
+  subtema: "Guillain-Barré e PIDC"
+  resumo: "Fase 2 pequeno: o eculizumabe, inibidor do complemento C5, associado à IVIG não atingiu a taxa de resposta predefinida (marcha independente em 4 semanas) na SGB grave. Houve anafilaxia e abscesso intracraniano no grupo tratado. Estimulou estudos maiores com inibidores do complemento."
+  avaliacao_pdf:
+
+- titulo: "A Phase 2 Study of Imlifidase in the Treatment of Guillain-Barré Syndrome"
+  autores: "Attarian S et al."
+  revista: NEJM Evid
+  ano: 2026
+  doi: 10.1056/EVIDoa2600154
+  pubmed: 43076475
+  tema: Neuromuscular
+  subtema: "Guillain-Barré e PIDC"
+  resumo: "Fase 2 de braço único: uma dose de imlifidase, enzima que cliva IgG, seguida de IVIG associou-se a melhora funcional rápida na SGB grave, com 37% andando sozinhos em 1 semana. Sem grupo controle, e com eventos adversos graves e um óbito; exige ensaio randomizado."
+  avaliacao_pdf:
+
+- titulo: "Prednisone improves chronic inflammatory demyelinating polyradiculoneuropathy more than no treatment"
+  autores: "Dyck PJ et al."
+  revista: Ann Neurol
+  ano: 1982
+  doi: 10.1002/ana.410110205
+  pubmed: 7041788
+  tema: Neuromuscular
+  subtema: "Guillain-Barré e PIDC"
+  resumo: "Primeiro ensaio controlado na PIDC: a prednisona produziu melhora pequena, mas significativa, da incapacidade, da força e da condução nervosa em 3 meses. Pacientes com curso progressivo responderam como os recorrentes, e o tratamento não deve ser negado a eles."
+  avaliacao_pdf:
+
+- titulo: "Intravenous immunoglobulin versus intravenous methylprednisolone for chronic inflammatory demyelinating polyradiculoneuropathy (IMC)"
+  autores: "Nobile-Orazio E et al."
+  revista: Lancet Neurol
+  ano: 2012
+  doi: 10.1016/S1474-4422(12)70093-5
+  pubmed: 22578914
+  tema: Neuromuscular
+  subtema: "Guillain-Barré e PIDC"
+  resumo: "Na PIDC, IVIG por 6 meses foi menos interrompida por ineficácia, efeito adverso ou intolerância que a metilprednisolona IV mensal (13% vs 52%). Os efeitos de longo prazo de cada tratamento sobre o curso da doença ainda precisam ser definidos."
+  avaliacao_pdf:
+
+- titulo: "Oral fingolimod for chronic inflammatory demyelinating polyradiculoneuropathy (FORCIDP Trial)"
+  autores: "Hughes R et al."
+  revista: Lancet Neurol
+  ano: 2018
+  doi: 10.1016/S1474-4422(18)30202-3
+  pubmed: 30001923
+  tema: Neuromuscular
+  subtema: "Guillain-Barré e PIDC"
+  resumo: "Ensaio negativo: o fingolimode 0,5 mg/dia não foi melhor que o placebo para prevenir piora na PIDC após a retirada de IVIG ou corticoide. Mostrou também que parte dos pacientes não piora ao suspender a IVIG."
+  avaliacao_pdf:
+
+- titulo: "A controlled trial of riluzole in amyotrophic lateral sclerosis"
+  autores: "Bensimon G et al."
+  revista: N Engl J Med
+  ano: 1994
+  doi: 10.1056/NEJM199403033300901
+  pubmed: 8302340
+  tema: Neuromuscular
+  subtema: "Esclerose lateral amiotrófica"
+  resumo: "Ensaio original do riluzol: o antiglutamatérgico pareceu retardar a progressão da ELA e melhorar a sobrevida, sobretudo na forma de início bulbar. Primeiro fármaco a mostrar benefício na doença."
+  avaliacao_pdf:
+
+- titulo: "Dose-ranging study of riluzole in amyotrophic lateral sclerosis"
+  autores: "Lacomblez L et al."
+  revista: Lancet
+  ano: 1996
+  doi: 10.1016/s0140-6736(96)91680-3
+  pubmed: 8676624
+  tema: Neuromuscular
+  subtema: "Esclerose lateral amiotrófica"
+  resumo: "Estudo de doses com quase mil pacientes: o riluzol aumentou a sobrevida na ELA, e a dose de 100 mg/dia teve a melhor relação entre benefício e risco. Confirmou o riluzol como tratamento padrão."
+  avaliacao_pdf:
+
+- titulo: "Effects of non-invasive ventilation on survival and quality of life in patients with amyotrophic lateral sclerosis"
+  autores: "Bourke SC et al."
+  revista: Lancet Neurol
+  ano: 2006
+  doi: 10.1016/S1474-4422(05)70326-4
+  pubmed: 16426990
+  tema: Neuromuscular
+  subtema: "Esclerose lateral amiotrófica"
+  resumo: "Na ELA sem disfunção bulbar grave, a ventilação não invasiva aumentou a sobrevida (mediana de 205 dias a mais) e manteve ou melhorou a qualidade de vida. O benefício foi maior que o dos fármacos neuroprotetores. Com disfunção bulbar grave, melhorou sintomas do sono, sem ganho claro de sobrevida."
+  avaliacao_pdf:
+
+- titulo: "Safety and efficacy of edaravone in well defined patients with amyotrophic lateral sclerosis (MCI186-19)"
+  autores: "Writing Group; Edaravone (MCI-186) ALS 19 Study Group"
+  revista: Lancet Neurol
+  ano: 2017
+  doi: 10.1016/S1474-4422(17)30115-1
+  pubmed: 28522181
+  tema: Neuromuscular
+  subtema: "Esclerose lateral amiotrófica"
+  resumo: "Em um subgrupo bem definido de ELA, com doença inicial e função respiratória preservada (critérios tirados de análise post hoc de estudo anterior negativo), a edaravona IV reduziu o declínio na ALSFRS-R em 24 semanas. Não se sabe se o resultado vale para a população geral com ELA."
+  avaliacao_pdf:
+
+- titulo: "Safety and efficacy of daily oral edaravone (FNP122) in patients with amyotrophic lateral sclerosis (ADORE)"
+  autores: "van Eijk RPA et al."
+  revista: Lancet Neurol
+  ano: 2026
+  doi: 10.1016/S1474-4422(26)00336-4
+  pubmed: 43051186
+  tema: Neuromuscular
+  subtema: "Esclerose lateral amiotrófica"
+  resumo: "Fase 3 negativo: a edaravona oral diária foi bem tolerada, mas não retardou o declínio funcional em relação ao placebo em 48 semanas na população geral com ELA. Reabre a discussão sobre o benefício real da edaravona."
+  avaliacao_pdf:
+
+- titulo: "Trial of Sodium Phenylbutyrate-Taurursodiol for Amyotrophic Lateral Sclerosis (CENTAUR)"
+  autores: "Paganoni S et al."
+  revista: N Engl J Med
+  ano: 2020
+  doi: 10.1056/NEJMoa1916945
+  pubmed: 32877582
+  tema: Neuromuscular
+  subtema: "Esclerose lateral amiotrófica"
+  resumo: "Fenilbutirato de sódio-taurursodiol reduziu o ritmo de declínio da ALSFRS-R em 24 semanas, com diferença pequena (0,42 ponto/mês), sem efeito nos desfechos secundários. O fase 3 PHOENIX, de confirmação, levou à retirada do produto do mercado."
+  avaliacao_pdf:
+
+- titulo: "Trial of Antisense Oligonucleotide Tofersen for SOD1 ALS (VALOR)"
+  autores: "Miller TM et al."
+  revista: N Engl J Med
+  ano: 2022
+  doi: 10.1056/NEJMoa2204705
+  pubmed: 36129998
+  tema: Neuromuscular
+  subtema: "Esclerose lateral amiotrófica"
+  resumo: "Na ELA associada a SOD1, a tofersena, um oligonucleotídeo antissenso, reduziu SOD1 no líquor e neurofilamento leve no plasma em 28 semanas, mas não melhorou o desfecho clínico primário e causou eventos adversos, como mielite. Dados de início precoce na extensão sugeriram benefício, e o fármaco foi aprovado com base no biomarcador."
+  avaliacao_pdf:
+
+- titulo: "Long-Term Tofersen in SOD1 Amyotrophic Lateral Sclerosis (VALOR)"
+  autores: "Miller TM et al."
+  revista: JAMA Neurol
+  ano: 2026
+  doi: 10.1001/jamaneurol.2025.4946
+  pubmed: 41661214
+  tema: Neuromuscular
+  subtema: "Esclerose lateral amiotrófica"
+  resumo: "Dados finais do VALOR e da extensão aberta, com até 3,5 anos ou mais: o início precoce da tofersena associou-se a menor declínio funcional, respiratório e de força que o início tardio. Os autores concluem que há benefício na ELA-SOD1, ainda que a comparação na extensão não seja randomizada."
+  avaliacao_pdf:
+
+- titulo: "Lithium in patients with amyotrophic lateral sclerosis (LiCALS)"
+  autores: "Morrison KE et al."
+  revista: Lancet Neurol
+  ano: 2013
+  doi: 10.1016/S1474-4422(13)70037-1
+  pubmed: 23453347
+  tema: Neuromuscular
+  subtema: "Esclerose lateral amiotrófica"
+  resumo: "Ensaio negativo: o lítio não aumentou a sobrevida na ELA e não mostrou problemas de segurança. Contrariou um estudo pequeno e pouco convencional que tinha sugerido benefício, mostrando a importância de ensaios bem desenhados."
+  avaliacao_pdf:
+
+- titulo: "Safety and efficacy of ceftriaxone for amyotrophic lateral sclerosis"
+  autores: "Cudkowicz ME et al."
+  revista: Lancet Neurol
+  ano: 2014
+  doi: 10.1016/S1474-4422(14)70222-4
+  pubmed: 25297012
+  tema: Neuromuscular
+  subtema: "Esclerose lateral amiotrófica"
+  resumo: "Ensaio negativo de desenho adaptativo: apesar de resultados promissores no estágio 2, a ceftriaxona IV não teve eficácia clínica no estágio 3 e teve complicações ligadas ao cateter venoso central."
+  avaliacao_pdf:
+
+- titulo: "Dexpramipexole versus placebo for patients with amyotrophic lateral sclerosis (EMPOWER)"
+  autores: "Cudkowicz ME et al."
+  revista: Lancet Neurol
+  ano: 2013
+  doi: 10.1016/S1474-4422(13)70221-7
+  pubmed: 24067398
+  tema: Neuromuscular
+  subtema: "Esclerose lateral amiotrófica"
+  resumo: "Fase 3 negativo: o dexpramipexol foi bem tolerado, mas não diferiu do placebo em nenhum desfecho de eficácia na ELA, apesar de dados favoráveis no fase 2."
+  avaliacao_pdf:
+
+- titulo: "Safety and efficacy of diaphragm pacing in patients with respiratory insufficiency due to amyotrophic lateral sclerosis (DiPALS)"
+  autores: "DiPALS Writing Committee"
+  revista: Lancet Neurol
+  ano: 2015
+  doi: 10.1016/S1474-4422(15)00152-0
+  pubmed: 26234554
+  tema: Neuromuscular
+  subtema: "Esclerose lateral amiotrófica"
+  resumo: "Ensaio com dano: acrescentar marca-passo diafragmático à ventilação não invasiva reduziu a sobrevida na ELA com insuficiência respiratória. O método não deve ser usado de rotina."
+  avaliacao_pdf:
+
+- titulo: "Efficacy and Safety of Ultrahigh-Dose Methylcobalamin in Early-Stage Amyotrophic Lateral Sclerosis (JETALS)"
+  autores: "Oki R et al."
+  revista: JAMA Neurol
+  ano: 2022
+  doi: 10.1001/jamaneurol.2022.0901
+  pubmed: 35532908
+  tema: Neuromuscular
+  subtema: "Esclerose lateral amiotrófica"
+  resumo: "Em ELA inicial com progressão moderada, a metilcobalamina em ultradose (50 mg IM duas vezes por semana) reduziu o declínio da ALSFRS-R em 16 semanas e foi segura. A população foi selecionada e o seguimento, curto."
+  avaliacao_pdf:
+
+- titulo: "Pridopidine in Amyotrophic Lateral Sclerosis (HEALEY)"
+  autores: "Shefner JM et al."
+  revista: JAMA
+  ano: 2025
+  doi: 10.1001/jama.2024.26429
+  pubmed: 40067755
+  tema: Neuromuscular
+  subtema: "Esclerose lateral amiotrófica"
+  resumo: "Braço da plataforma HEALEY: em 24 semanas, a pridopidina não alterou a progressão da ELA."
+  avaliacao_pdf:
+
+- titulo: "CNM-Au8 in Amyotrophic Lateral Sclerosis (HEALEY)"
+  autores: "Berry JD et al."
+  revista: JAMA
+  ano: 2025
+  doi: 10.1001/jama.2024.27643
+  pubmed: 40067821
+  tema: Neuromuscular
+  subtema: "Esclerose lateral amiotrófica"
+  resumo: "Braço da plataforma HEALEY: o CNM-Au8, nanocristais de ouro, não teve benefício na progressão da ELA em 24 semanas."
+  avaliacao_pdf:
+
+- titulo: "Verdiperstat in Amyotrophic Lateral Sclerosis (HEALEY)"
+  autores: "Andrews J et al."
+  revista: JAMA Neurol
+  ano: 2025
+  doi: 10.1001/jamaneurol.2024.5249
+  pubmed: 40067754
+  tema: Neuromuscular
+  subtema: "Esclerose lateral amiotrófica"
+  resumo: "Braço da plataforma HEALEY: o verdiperstat, inibidor da mieloperoxidase, provavelmente não altera a progressão da ELA."
+  avaliacao_pdf:
+
+- titulo: "Efficacy and Safety of Zilucoplan in Amyotrophic Lateral Sclerosis (HEALEY)"
+  autores: "Paganoni S et al."
+  revista: JAMA Netw Open
+  ano: 2025
+  doi: 10.1001/jamanetworkopen.2024.59058
+  pubmed: 39960672
+  tema: Neuromuscular
+  subtema: "Esclerose lateral amiotrófica"
+  resumo: "Braço da plataforma HEALEY: a zilucoplana, inibidora do C5, não alterou a progressão da ELA. Mostra a eficiência do desenho em plataforma, que testa vários fármacos com placebo compartilhado."
+  avaliacao_pdf:
+
+- titulo: "DNL343 and Disease Progression in Amyotrophic Lateral Sclerosis (HEALEY)"
+  autores: "Paganoni S et al."
+  revista: JAMA Netw Open
+  ano: 2026
+  doi: 10.1001/jamanetworkopen.2026.34809
+  pubmed: 42771346
+  tema: Neuromuscular
+  subtema: "Esclerose lateral amiotrófica"
+  resumo: "Braço da plataforma HEALEY: o DNL343, ativador do eIF2B, não retardou a progressão da ELA, apesar da prova de mecanismo e da escolha de dose no fase 1b."
+  avaliacao_pdf:
+
+- titulo: "Reldesemtiv in Amyotrophic Lateral Sclerosis (COURAGE-ALS)"
+  autores: "Shefner JM et al."
+  revista: JAMA Neurol
+  ano: 2025
+  doi: 10.1001/jamaneurol.2025.0241
+  pubmed: 40126464
+  tema: Neuromuscular
+  subtema: "Esclerose lateral amiotrófica"
+  resumo: "Fase 3 negativo: o reldesemtiv, ativador da troponina do músculo esquelético, não retardou o declínio funcional na ELA, e o estudo foi encerrado após análise interina de futilidade."
+  avaliacao_pdf:
+
+- titulo: "Nusinersen versus Sham Control in Infantile-Onset Spinal Muscular Atrophy (ENDEAR)"
+  autores: "Finkel RS et al."
+  revista: N Engl J Med
+  ano: 2017
+  doi: 10.1056/NEJMoa1702752
+  pubmed: 29091570
+  tema: Neuromuscular
+  subtema: "Atrofia muscular espinhal"
+  resumo: "Na AME tipo 1, a nusinersena intratecal, oligonucleotídeo antissenso que modifica o splicing do SMN2, aumentou a sobrevida sem ventilação permanente e melhorou os marcos motores em relação ao procedimento simulado. O benefício foi maior com tratamento precoce."
+  avaliacao_pdf:
+
+- titulo: "Nusinersen versus Sham Control in Later-Onset Spinal Muscular Atrophy (CHERISH)"
+  autores: "Mercuri E et al."
+  revista: N Engl J Med
+  ano: 2018
+  doi: 10.1056/NEJMoa1710504
+  pubmed: 29443664
+  tema: Neuromuscular
+  subtema: "Atrofia muscular espinhal"
+  resumo: "Na AME de início tardio (principalmente tipo 2), a nusinersena produziu melhora motora significativa e clinicamente relevante na escala HFMSE em relação ao procedimento simulado."
+  avaliacao_pdf:
+
+- titulo: "Nusinersen initiated in infants during the presymptomatic stage of spinal muscular atrophy: Interim efficacy and safety results from the Phase 2 NURTURE study"
+  autores: "De Vivo DC et al."
+  revista: Neuromuscul Disord
+  ano: 2019
+  doi: 10.1016/j.nmd.2019.09.007
+  pubmed: 31704158
+  tema: Neuromuscular
+  subtema: "Atrofia muscular espinhal"
+  resumo: "Estudo aberto de braço único: lactentes pré-sintomáticos com 2 ou 3 cópias de SMN2 tratados com nusinersena estavam vivos e sem ventilação permanente em cerca de 3 anos; todos sentaram e 88% andaram sozinhos. Fundamenta o tratamento imediato e a triagem neonatal."
+  avaliacao_pdf:
+
+- titulo: "Single-Dose Gene-Replacement Therapy for Spinal Muscular Atrophy (START)"
+  autores: "Mendell JR et al."
+  revista: N Engl J Med
+  ano: 2017
+  doi: 10.1056/NEJMoa1706198
+  pubmed: 29091557
+  tema: Neuromuscular
+  subtema: "Atrofia muscular espinhal"
+  resumo: "Fase 1: uma única infusão IV de vetor viral adenoassociado com o gene SMN1 (onasemnogeno) em AME tipo 1 aumentou a sobrevida e permitiu marcos motores muito além dos controles históricos. Houve elevação de transaminases, controlada com corticoide."
+  avaliacao_pdf:
+
+- titulo: "Onasemnogene abeparvovec gene therapy for symptomatic infantile-onset spinal muscular atrophy in patients with two copies of SMN2 (STR1VE)"
+  autores: "Day JW et al."
+  revista: Lancet Neurol
+  ano: 2021
+  doi: 10.1016/S1474-4422(21)00001-6
+  pubmed: 33743238
+  tema: Neuromuscular
+  subtema: "Atrofia muscular espinhal"
+  resumo: "Fase 3 aberto de braço único: o onasemnogeno abeparvoveque em formulação comercial, em AME tipo 1 com 2 cópias de SMN2, foi superior à história natural em sobrevida sem ventilação permanente e em sentar sem apoio. Hepatotoxicidade exige monitoramento."
+  avaliacao_pdf:
+
+- titulo: "Risdiplam in Type 1 Spinal Muscular Atrophy (FIREFISH part 1)"
+  autores: "Baranello G et al."
+  revista: N Engl J Med
+  ano: 2021
+  doi: 10.1056/NEJMoa2009965
+  pubmed: 33626251
+  tema: Neuromuscular
+  subtema: "Atrofia muscular espinhal"
+  resumo: "Parte 1 do FIREFISH, de escolha de dose: em lactentes com AME tipo 1, o risdiplam oral aumentou a proteína SMN no sangue cerca de 2 a 3 vezes e definiu a dose da parte 2. Houve óbitos por complicações respiratórias, esperados na doença."
+  avaliacao_pdf:
+
+- titulo: "Safety and efficacy of once-daily risdiplam in type 2 and non-ambulant type 3 spinal muscular atrophy (SUNFISH part 2)"
+  autores: "Mercuri E et al."
+  revista: Lancet Neurol
+  ano: 2022
+  doi: 10.1016/S1474-4422(21)00367-7
+  pubmed: 34942136
+  tema: Neuromuscular
+  subtema: "Atrofia muscular espinhal"
+  resumo: "Na AME tipo 2 ou tipo 3 não deambulante (2 a 25 anos), o risdiplam oral melhorou a função motora (MFM32) em relação ao placebo em 12 meses. A melhora foi maior nos mais jovens e houve estabilização nos mais velhos."
+  avaliacao_pdf:
+
+- titulo: "Efficacy and safety of deflazacort vs prednisone and placebo for Duchenne muscular dystrophy"
+  autores: "Griggs RC et al."
+  revista: Neurology
+  ano: 2016
+  doi: 10.1212/WNL.0000000000003217
+  pubmed: 27566742
+  tema: Neuromuscular
+  subtema: "Distrofias musculares"
+  resumo: "Na distrofia de Duchenne, deflazacorte e prednisona melhoraram a força muscular em relação ao placebo em 12 semanas. O deflazacorte causou menos ganho de peso que a prednisona."
+  avaliacao_pdf:
+
+- titulo: "Effect of Different Corticosteroid Dosing Regimens on Clinical Outcomes in Boys With Duchenne Muscular Dystrophy (FOR-DMD)"
+  autores: "Guglieri M et al."
+  revista: JAMA
+  ano: 2022
+  doi: 10.1001/jama.2022.4315
+  pubmed: 35381069
+  tema: Neuromuscular
+  subtema: "Distrofias musculares"
+  resumo: "Na Duchenne, prednisona diária ou deflazacorte diário foram superiores à prednisona intermitente (10 dias sim, 10 dias não) em 3 anos, sobretudo na velocidade para levantar do chão. Os dois esquemas diários não diferiram entre si."
+  avaliacao_pdf:
+
+- titulo: "Efficacy and Safety of Vamorolone vs Placebo and Prednisone Among Boys With Duchenne Muscular Dystrophy (VISION-DMD)"
+  autores: "Guglieri M et al."
+  revista: JAMA Neurol
+  ano: 2022
+  doi: 10.1001/jamaneurol.2022.2480
+  pubmed: 36036925
+  tema: Neuromuscular
+  subtema: "Distrofias musculares"
+  resumo: "Vamorolona, esteroide dissociativo, foi eficaz e segura em 24 semanas na Duchenne, com benefício motor semelhante ao da prednisona e sem a perda de crescimento vista com a prednisona. Pode ser alternativa mais segura."
+  avaliacao_pdf:
+
+- titulo: "Safety and efficacy of givinostat in boys with Duchenne muscular dystrophy (EPIDYS)"
+  autores: "Mercuri E et al."
+  revista: Lancet Neurol
+  ano: 2024
+  doi: 10.1016/S1474-4422(24)00036-X
+  pubmed: 38508835
+  tema: Neuromuscular
+  subtema: "Distrofias musculares"
+  resumo: "Em meninos deambulantes com Duchenne, o givinostat, inibidor de histona-desacetilase, reduziu a piora no teste de subir quatro degraus em 72 semanas em relação ao placebo. Diarreia e plaquetopenia exigiram ajuste de dose."
+  avaliacao_pdf:
+
+- titulo: "AAV gene therapy for Duchenne muscular dystrophy (EMBARK)"
+  autores: "Mendell JR et al."
+  revista: Nat Med
+  ano: 2025
+  doi: 10.1038/s41591-024-03304-z
+  pubmed: 39385046
+  tema: Neuromuscular
+  subtema: "Distrofias musculares"
+  resumo: "Fase 3 negativo no desfecho primário: a terapia gênica com microdistrofina (delandistrogeno moxeparvoveque) não melhorou a escala NSAA em 52 semanas em meninos de 4 a 7 anos. Alguns desfechos secundários favoreceram o tratamento, sem significância formal."
+  avaliacao_pdf:
+
+- titulo: "Ataluren in patients with nonsense mutation Duchenne muscular dystrophy (ACT DMD)"
+  autores: "McDonald CM et al."
+  revista: Lancet
+  ano: 2017
+  doi: 10.1016/S0140-6736(17)31611-2
+  pubmed: 28728956
+  tema: Neuromuscular
+  subtema: "Distrofias musculares"
+  resumo: "Fase 3 negativo: o atalureno, que favorece a leitura através de códons de parada prematuros, não melhorou a distância no teste de caminhada de 6 minutos na Duchenne por mutação sem sentido, nem nos subgrupos pré-especificados."
+  avaliacao_pdf:
+
+- titulo: "Efficacy of idebenone on respiratory function in patients with Duchenne muscular dystrophy not using glucocorticoids (DELOS)"
+  autores: "Buyse GM et al."
+  revista: Lancet
+  ano: 2015
+  doi: 10.1016/S0140-6736(15)60025-3
+  pubmed: 25907158
+  tema: Neuromuscular
+  subtema: "Distrofias musculares"
+  resumo: "Em pacientes com Duchenne sem corticoide, a idebenona reduziu a perda de função respiratória (pico de fluxo expiratório) em 52 semanas em relação ao placebo e foi bem tolerada."
+  avaliacao_pdf:
+
+- titulo: "Mexiletine is an effective antimyotonia treatment in myotonic dystrophy type 1"
+  autores: "Logigian EL et al."
+  revista: Neurology
+  ano: 2010
+  doi: 10.1212/WNL.0b013e3181dc1a3a
+  pubmed: 20439846
+  tema: Neuromuscular
+  subtema: "Distrofias musculares"
+  resumo: "Ensaio cruzado: a mexiletina reduziu a miotonia na distrofia miotônica tipo 1 em 7 semanas, com boa tolerabilidade e sem prolongamento de PR, QRS ou QTc no período estudado. Como é antiarrítmico, a avaliação cardíaca prévia é obrigatória nesta doença."
+  avaliacao_pdf:
+
+- titulo: "Safety and efficacy of losmapimod in facioscapulohumeral muscular dystrophy (ReDUX4)"
+  autores: "Tawil R et al."
+  revista: Lancet Neurol
+  ano: 2024
+  doi: 10.1016/S1474-4422(24)00073-5
+  pubmed: 38631764
+  tema: Neuromuscular
+  subtema: "Distrofias musculares"
+  resumo: "Fase 2b negativo: o losmapimode não reduziu a expressão gênica dirigida por DUX4 na FSHD. Houve sinais exploratórios favoráveis em infiltração gordurosa muscular e alcance dos membros superiores."
+  avaliacao_pdf:
+
+- titulo: "A controlled trial of high-dose intravenous immune globulin infusions as treatment for dermatomyositis"
+  autores: "Dalakas MC et al."
+  revista: N Engl J Med
+  ano: 1993
+  doi: 10.1056/NEJM199312303292704
+  pubmed: 8247075
+  tema: Neuromuscular
+  subtema: "Miopatias inflamatórias e metabólicas"
+  resumo: "Pequeno ensaio cruzado clássico: IVIG em altas doses foi segura e eficaz na dermatomiosite refratária, melhorando força e lesões cutâneas, com melhora também na biópsia."
+  avaliacao_pdf:
+
+- titulo: "Trial of Intravenous Immune Globulin in Dermatomyositis (ProDERM)"
+  autores: "Aggarwal R et al."
+  revista: N Engl J Med
+  ano: 2022
+  doi: 10.1056/NEJMoa2117912
+  pubmed: 36198179
+  tema: Neuromuscular
+  subtema: "Miopatias inflamatórias e metabólicas"
+  resumo: "Primeiro grande ensaio fase 3 na dermatomiosite: IVIG 2 g/kg a cada 4 semanas aumentou a proporção de respondedores em 16 semanas em relação ao placebo. Eventos tromboembólicos foram mais frequentes com IVIG."
+  avaliacao_pdf:
+
+- titulo: "Rituximab in the treatment of refractory adult and juvenile dermatomyositis and adult polymyositis (RIM)"
+  autores: "Oddis CV et al."
+  revista: Arthritis Rheum
+  ano: 2013
+  doi: 10.1002/art.37754
+  pubmed: 23124935
+  tema: Neuromuscular
+  subtema: "Miopatias inflamatórias e metabólicas"
+  resumo: "Desenho com fase de placebo (rituximabe precoce vs tardio) nas miosites refratárias: não houve diferença no tempo até a melhora, mas 83% atingiram a definição de melhora. O papel da depleção de células B ficou em aberto, e o desenho pode ter mascarado o efeito."
+  avaliacao_pdf:
+
+- titulo: "Safety and efficacy of intravenous bimagrumab in inclusion body myositis (RESILIENT)"
+  autores: "Hanna MG et al."
+  revista: Lancet Neurol
+  ano: 2019
+  doi: 10.1016/S1474-4422(19)30200-5
+  pubmed: 31397289
+  tema: Neuromuscular
+  subtema: "Miopatias inflamatórias e metabólicas"
+  resumo: "Fase 2b negativo: o bimagrumabe, anticorpo contra o receptor de activina tipo II, foi seguro, mas não melhorou a distância no teste de caminhada de 6 minutos na miosite por corpos de inclusão."
+  avaliacao_pdf:
+
+- titulo: "Safety and efficacy of arimoclomol for inclusion body myositis"
+  autores: "Machado PM et al."
+  revista: Lancet Neurol
+  ano: 2023
+  doi: 10.1016/S1474-4422(23)00275-2
+  pubmed: 37739573
+  tema: Neuromuscular
+  subtema: "Miopatias inflamatórias e metabólicas"
+  resumo: "Ensaio negativo: o arimoclomol, coindutor de proteínas de choque térmico, não melhorou os desfechos de eficácia na miosite por corpos de inclusão, com segurança aceitável. É um dos maiores ensaios já feitos nessa doença."
+  avaliacao_pdf:
+
+- titulo: "A randomized study of alglucosidase alfa in late-onset Pompe's disease (LOTS)"
+  autores: "van der Ploeg AT et al."
+  revista: N Engl J Med
+  ano: 2010
+  doi: 10.1056/NEJMoa0909859
+  pubmed: 20393176
+  tema: Neuromuscular
+  subtema: "Miopatias inflamatórias e metabólicas"
+  resumo: "Na doença de Pompe de início tardio, a terapia de reposição enzimática com alglicosidase alfa melhorou a distância caminhada e estabilizou a função pulmonar em 18 meses em relação ao placebo."
+  avaliacao_pdf:
+
+- titulo: "Safety and efficacy of avalglucosidase alfa versus alglucosidase alfa in patients with late-onset Pompe disease (COMET)"
+  autores: "Diaz-Manera J et al."
+  revista: Lancet Neurol
+  ano: 2021
+  doi: 10.1016/S1474-4422(21)00241-6
+  pubmed: 34800399
+  tema: Neuromuscular
+  subtema: "Miopatias inflamatórias e metabólicas"
+  resumo: "Na doença de Pompe de início tardio, a avalglicosidase alfa, de maior captação muscular, foi não inferior à alglicosidase alfa na capacidade vital forçada, com tendência favorável e melhora na marcha, sem novos sinais de segurança."
+  avaliacao_pdf:
+
+- titulo: "3,4-diaminopyridine base effectively treats the weakness of Lambert-Eaton myasthenia"
+  autores: "Sanders DB et al."
+  revista: Muscle Nerve
+  ano: 2018
+  doi: 10.1002/mus.26052
+  pubmed: 29280483
+  tema: Neuromuscular
+  subtema: "Lambert-Eaton e canalopatias musculares"
+  resumo: "Ensaio de retirada randomizada: a 3,4-diaminopiridina base manteve a força em pacientes com síndrome miastênica de Lambert-Eaton; a troca para placebo causou piora."
+  avaliacao_pdf:
+
+- titulo: "Amifampridine Phosphate (Firdapse) Is Effective in a Confirmatory Phase 3 Clinical Trial in LEMS"
+  autores: "Shieh P et al."
+  revista: J Clin Neuromuscul Dis
+  ano: 2019
+  doi: 10.1097/CND.0000000000000239
+  pubmed: 30801481
+  tema: Neuromuscular
+  subtema: "Lambert-Eaton e canalopatias musculares"
+  resumo: "Fase 3 de retirada randomizada: o fosfato de amifampridina, bloqueador de canais de potássio, mostrou eficácia de classe I como tratamento sintomático da síndrome miastênica de Lambert-Eaton."
+  avaliacao_pdf:
+
+- titulo: "Mexiletine for symptoms and signs of myotonia in nondystrophic myotonia"
+  autores: "Statland JM et al."
+  revista: JAMA
+  ano: 2012
+  doi: 10.1001/jama.2012.12607
+  pubmed: 23032552
+  tema: Neuromuscular
+  subtema: "Lambert-Eaton e canalopatias musculares"
+  resumo: "Ensaio cruzado preliminar: a mexiletina melhorou a rigidez relatada pelo paciente e os sinais de miotonia nas miotonias não distróficas (canalopatias de cloreto e sódio) em 4 semanas, com alguma preocupação sobre a manutenção do cegamento."
+  avaliacao_pdf:
+
+- titulo: "Randomized, placebo-controlled trials of dichlorphenamide in periodic paralysis"
+  autores: "Sansone VA et al."
+  revista: Neurology
+  ano: 2016
+  doi: 10.1212/WNL.0000000000002416
+  pubmed: 26865514
+  tema: Neuromuscular
+  subtema: "Lambert-Eaton e canalopatias musculares"
+  resumo: "Dois ensaios randomizados: a diclorfenamida, inibidor da anidrase carbônica, reduziu a frequência de crises e melhorou a qualidade de vida na paralisia periódica hipocalêmica. Na forma hipercalêmica a redução não foi significativa (amostra pequena). Parestesias e confusão foram os efeitos adversos mais comuns."
+  avaliacao_pdf:
+
+- titulo: "Tafamidis for transthyretin familial amyloid polyneuropathy"
+  autores: "Coelho T et al."
+  revista: Neurology
+  ano: 2012
+  doi: 10.1212/WNL.0b013e3182661eb1
+  pubmed: 22843282
+  tema: Neuromuscular
+  subtema: "Neuropatias hereditárias e amiloidose TTR"
+  resumo: "Na polineuropatia amiloidótica familiar (TTR V30M), o tafamidis, estabilizador do tetrâmero da TTR, não atingiu os desfechos coprimários na análise por intenção de tratar, em parte pelas saídas para transplante hepático. Na população avaliável houve menos progressão neurológica, e o fármaco foi aprovado na Europa."
+  avaliacao_pdf:
+
+- titulo: "Repurposing diflunisal for familial amyloid polyneuropathy"
+  autores: "Berk JL et al."
+  revista: JAMA
+  ano: 2013
+  doi: 10.1001/jama.2013.283815
+  pubmed: 24368466
+  tema: Neuromuscular
+  subtema: "Neuropatias hereditárias e amiloidose TTR"
+  resumo: "O diflunisal, anti-inflamatório que estabiliza a TTR, reduziu a progressão do comprometimento neurológico e preservou a qualidade de vida em 2 anos na polineuropatia amiloidótica familiar. É opção barata, com atenção à função renal e à insuficiência cardíaca."
+  avaliacao_pdf:
+
+- titulo: "Patisiran, an RNAi Therapeutic, for Hereditary Transthyretin Amyloidosis (APOLLO)"
+  autores: "Adams D et al."
+  revista: N Engl J Med
+  ano: 2018
+  doi: 10.1056/NEJMoa1716153
+  pubmed: 29972753
+  tema: Neuromuscular
+  subtema: "Neuropatias hereditárias e amiloidose TTR"
+  resumo: "Na amiloidose TTR hereditária com polineuropatia, a patisirana IV, um RNA de interferência, melhorou a neuropatia (mNIS+7) e a qualidade de vida em 18 meses em relação ao placebo, com sinais de benefício cardíaco."
+  avaliacao_pdf:
+
+- titulo: "Inotersen Treatment for Patients with Hereditary Transthyretin Amyloidosis (NEURO-TTR)"
+  autores: "Benson MD et al."
+  revista: N Engl J Med
+  ano: 2018
+  doi: 10.1056/NEJMoa1716793
+  pubmed: 29972757
+  tema: Neuromuscular
+  subtema: "Neuropatias hereditárias e amiloidose TTR"
+  resumo: "A inotersena subcutânea, oligonucleotídeo antissenso, melhorou o curso da neuropatia e a qualidade de vida na amiloidose TTR hereditária. Plaquetopenia e glomerulonefrite exigem monitoramento intensivo."
+  avaliacao_pdf:
+
+- titulo: "Efficacy and safety of vutrisiran for patients with hereditary transthyretin-mediated amyloidosis with polyneuropathy (HELIOS-A)"
+  autores: "Adams D et al."
+  revista: Amyloid
+  ano: 2023
+  doi: 10.1080/13506129.2022.2091985
+  pubmed: 35875890
+  tema: Neuromuscular
+  subtema: "Neuropatias hereditárias e amiloidose TTR"
+  resumo: "A vutrisirana subcutânea a cada 3 meses, um RNA de interferência, melhorou a neuropatia e a qualidade de vida na amiloidose TTR hereditária em comparação com o placebo externo do APOLLO."
+  avaliacao_pdf:
+
+- titulo: "Eplontersen for Hereditary Transthyretin Amyloidosis With Polyneuropathy (NEURO-TTRansform)"
+  autores: "Coelho T et al."
+  revista: JAMA
+  ano: 2023
+  doi: 10.1001/jama.2023.18688
+  pubmed: 37768671
+  tema: Neuromuscular
+  subtema: "Neuropatias hereditárias e amiloidose TTR"
+  resumo: "A eplontersena subcutânea mensal, antissenso conjugado a GalNAc, reduziu a TTR sérica, a progressão da neuropatia e a piora da qualidade de vida em comparação com o placebo histórico do NEURO-TTR."
+  avaliacao_pdf:
+
+- titulo: "Ascorbic acid in Charcot-Marie-Tooth disease type 1A (CMT-TRIAAL and CMT-TRAUK)"
+  autores: "Pareyson D et al."
+  revista: Lancet Neurol
+  ano: 2011
+  doi: 10.1016/S1474-4422(11)70025-4
+  pubmed: 21393063
+  tema: Neuromuscular
+  subtema: "Neuropatias hereditárias e amiloidose TTR"
+  resumo: "Ensaio negativo: a suplementação de ácido ascórbico não teve efeito sobre a neuropatia em 2 anos na CMT1A, apesar de resultados positivos em modelo animal."
+  avaliacao_pdf:
+
+- titulo: "A double-blind, placebo-controlled, randomized trial of PXT3003 for the treatment of Charcot-Marie-Tooth type 1A (PLEO-CMT)"
+  autores: "Attarian S et al."
+  revista: Orphanet J Rare Dis
+  ano: 2021
+  doi: 10.1186/s13023-021-02040-8
+  pubmed: 34656144
+  tema: Neuromuscular
+  subtema: "Neuropatias hereditárias e amiloidose TTR"
+  resumo: "Fase 3 na CMT1A: o PXT3003, combinação de baclofeno, naltrexona e sorbitol em dose alta, melhorou discretamente a escala ONLS em relação ao placebo e foi seguro. A dose alta foi interrompida no meio do estudo por problema de formulação, o que limita a interpretação."
+  avaliacao_pdf:
+
+- titulo: "Amitriptyline, pregabalin and duloxetine combinations for diabetic peripheral neuropathic pain (OPTION-DM)"
+  autores: "Tesfaye S et al."
+  revista: Lancet
+  ano: 2022
+  doi: 10.1016/S0140-6736(22)01472-6
+  pubmed: 36007534
+  tema: Neuromuscular
+  subtema: "Dor neuropática periférica"
+  resumo: "Ensaio cruzado na dor neuropática diabética: amitriptilina, duloxetina e pregabalina, em monoterapia ou em combinação, tiveram eficácia analgésica semelhante. A combinação beneficiou quem respondeu pouco à monoterapia, e os efeitos adversos seguiram o perfil de cada fármaco."
+  avaliacao_pdf:
+
+- titulo: "Patient Assisted Intervention for Neuropathy: Comparison of Treatment in Real Life Situations (PAIN-CONTRoLS)"
+  autores: "Barohn RJ et al."
+  revista: JAMA Neurol
+  ano: 2021
+  doi: 10.1001/jamaneurol.2020.2590
+  pubmed: 32809014
+  tema: Neuromuscular
+  subtema: "Dor neuropática periférica"
+  resumo: "Ensaio comparativo pragmático na polineuropatia sensitiva criptogênica dolorosa: nenhum fármaco foi claramente superior, mas nortriptilina e duloxetina superaram pregabalina e mexiletina quando se combinaram alívio da dor e abandono por efeitos adversos."
+  avaliacao_pdf:
+
