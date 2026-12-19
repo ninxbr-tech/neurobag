@@ -4279,3 +4279,799 @@
   subtema: "Comorbidades psiquiátricas e crises funcionais"
   resumo: "Em adultos com crises funcionais confirmadas por vídeo-EEG, uma intervenção autoguiada pela internet reduziu a frequência das crises e a ansiedade em relação ao cuidado padrão."
   avaliacao_pdf:
+
+# ---------------------------------------------------------------------------
+# DISTÚRBIOS DO MOVIMENTO — ensaios clínicos por subtema
+# ---------------------------------------------------------------------------
+- titulo: "Effect of deprenyl on the progression of disability in early Parkinson's disease (DATATOP)"
+  autores: "Parkinson Study Group"
+  revista: N Engl J Med
+  ano: 1989
+  doi: 10.1056/NEJM198911163212004
+  pubmed: 2509910
+  tema: Distúrbios do movimento
+  subtema: "Doença de Parkinson inicial"
+  resumo: "Relatório preliminar do DATATOP: a selegilina (deprenil) adiou a necessidade de levodopa na doença de Parkinson inicial não tratada. Depois se discutiu se o efeito era sintomático ou neuroprotetor."
+  avaliacao_pdf:
+
+- titulo: "Effects of tocopherol and deprenyl on the progression of disability in early Parkinson's disease (DATATOP)"
+  autores: "Parkinson Study Group"
+  revista: N Engl J Med
+  ano: 1993
+  doi: 10.1056/NEJM199301213280305
+  pubmed: 8417384
+  tema: Distúrbios do movimento
+  subtema: "Doença de Parkinson inicial"
+  resumo: "Resultado final do DATATOP: a selegilina adiou a incapacidade que leva à levodopa, e o tocoferol (vitamina E) não teve efeito. Não ficou claro se o benefício era sintomático."
+  avaliacao_pdf:
+
+- titulo: "Levodopa and the progression of Parkinson's disease (ELLDOPA)"
+  autores: "Fahn S et al."
+  revista: N Engl J Med
+  ano: 2004
+  doi: 10.1056/NEJMoa033447
+  pubmed: 15590952
+  tema: Distúrbios do movimento
+  subtema: "Doença de Parkinson inicial"
+  resumo: "Ensaio com levodopa em três doses contra placebo: após 2 semanas sem a droga, quem usou levodopa estava clinicamente melhor, contra a hipótese de toxicidade. A neuroimagem dopaminérgica (β-CIT SPECT), porém, sugeriu perda mais rápida, e doses altas causaram mais discinesia."
+  avaliacao_pdf:
+
+- titulo: "Pramipexole vs levodopa as initial treatment for Parkinson disease (CALM-PD)"
+  autores: "Parkinson Study Group"
+  revista: JAMA
+  ano: 2000
+  doi: 10.1001/jama.284.15.1931
+  pubmed: 11035889
+  tema: Distúrbios do movimento
+  subtema: "Doença de Parkinson inicial"
+  resumo: "Iniciar com pramipexol causou menos complicações motoras (discinesia e flutuações) que iniciar com levodopa. A levodopa deu melhor controle motor, e o pramipexol mais sonolência, edema e alucinações."
+  avaliacao_pdf:
+
+- titulo: "A five-year study of the incidence of dyskinesia in patients with early Parkinson's disease who were treated with ropinirole or levodopa (Estudo 056)"
+  autores: "Rascol O et al."
+  revista: N Engl J Med
+  ano: 2000
+  doi: 10.1056/NEJM200005183422004
+  pubmed: 10816186
+  tema: Distúrbios do movimento
+  subtema: "Doença de Parkinson inicial"
+  resumo: "Em 5 anos, iniciar com ropinirol, com levodopa de resgate se necessário, reduziu o risco de discinesia em comparação com levodopa desde o início, ao custo de um controle motor um pouco menor."
+  avaliacao_pdf:
+
+- titulo: "Long-term effectiveness of dopamine agonists and monoamine oxidase B inhibitors compared with levodopa as initial treatment for Parkinson's disease (PD MED)"
+  autores: "Gray R et al."
+  revista: Lancet
+  ano: 2014
+  doi: 10.1016/S0140-6736(14)60683-8
+  pubmed: 24928805
+  tema: Distúrbios do movimento
+  subtema: "Doença de Parkinson inicial"
+  resumo: "Ensaio pragmático e aberto, com 7 anos de seguimento: iniciar com levodopa deu benefício pequeno, mas persistente, na mobilidade relatada pelo paciente em relação aos poupadores de levodopa. Os IMAO-B foram pelo menos tão eficazes quanto os agonistas, e os agonistas foram mais abandonados por efeitos adversos."
+  avaliacao_pdf:
+
+- titulo: "Randomized Delayed-Start Trial of Levodopa in Parkinson's Disease (LEAP)"
+  autores: "Verschuur CVM et al."
+  revista: N Engl J Med
+  ano: 2019
+  doi: 10.1056/NEJMoa1809983
+  pubmed: 30673543
+  tema: Distúrbios do movimento
+  subtema: "Doença de Parkinson inicial"
+  resumo: "Ensaio de início tardio (delayed-start) com 80 semanas: a levodopa precoce não modificou a progressão da doença, mas também não piorou o curso nem antecipou complicações. Não há motivo para adiar a levodopa quando há incapacidade."
+  avaliacao_pdf:
+
+- titulo: "A double-blind, delayed-start trial of rasagiline in Parkinson's disease (ADAGIO)"
+  autores: "Olanow CW et al."
+  revista: N Engl J Med
+  ano: 2009
+  doi: 10.1056/NEJMoa0809335
+  pubmed: 19776408
+  tema: Distúrbios do movimento
+  subtema: "Doença de Parkinson inicial"
+  resumo: "Desenho de início tardio: a rasagilina 1 mg atendeu aos critérios de possível modificação da doença, mas a dose de 2 mg não. A discordância entre as doses impede concluir que haja efeito neuroprotetor."
+  avaliacao_pdf:
+
+- titulo: "Initiating levodopa/carbidopa therapy with and without entacapone in early Parkinson disease (STRIDE-PD)"
+  autores: "Stocchi F et al."
+  revista: Ann Neurol
+  ano: 2010
+  doi: 10.1002/ana.22060
+  pubmed: 20582993
+  tema: Distúrbios do movimento
+  subtema: "Flutuações motoras e terapias avançadas"
+  resumo: "Ensaio negativo: iniciar levodopa já associada à entacapona, buscando estimulação dopaminérgica mais contínua, não adiou a discinesia. Pelo contrário, ela surgiu mais cedo e com mais frequência que com levodopa/carbidopa."
+  avaliacao_pdf:
+
+- titulo: "Opicapone as an adjunct to levodopa in patients with Parkinson's disease and end-of-dose motor fluctuations (BIPARK-I)"
+  autores: "Ferreira JJ et al."
+  revista: Lancet Neurol
+  ano: 2016
+  doi: 10.1016/S1474-4422(15)00336-1
+  pubmed: 26725544
+  tema: Distúrbios do movimento
+  subtema: "Flutuações motoras e terapias avançadas"
+  resumo: "Opicapona 50 mg, um inibidor da COMT de dose única diária, reduziu o tempo off e foi não inferior à entacapona em pacientes com flutuações de fim de dose."
+  avaliacao_pdf:
+
+- titulo: "Assessment of Safety and Efficacy of Safinamide as a Levodopa Adjunct in Patients With Parkinson Disease and Motor Fluctuations (SETTLE)"
+  autores: "Schapira AH et al."
+  revista: JAMA Neurol
+  ano: 2017
+  doi: 10.1001/jamaneurol.2016.4467
+  pubmed: 27942720
+  tema: Distúrbios do movimento
+  subtema: "Flutuações motoras e terapias avançadas"
+  resumo: "Safinamida associada à levodopa aumentou o tempo on sem discinesia problemática e reduziu o wearing-off em pacientes com flutuações motoras."
+  avaliacao_pdf:
+
+- titulo: "ADS-5102 (Amantadine) Extended-Release Capsules for Levodopa-Induced Dyskinesia in Parkinson Disease (EASE LID Study)"
+  autores: "Pahwa R et al."
+  revista: JAMA Neurol
+  ano: 2017
+  doi: 10.1001/jamaneurol.2017.0943
+  pubmed: 28604926
+  tema: Distúrbios do movimento
+  subtema: "Flutuações motoras e terapias avançadas"
+  resumo: "Amantadina de liberação prolongada, tomada ao deitar, reduziu a discinesia induzida por levodopa e também o tempo off; foi o primeiro tratamento oral a reduzir ambos."
+  avaliacao_pdf:
+
+- titulo: "IPX203 vs Immediate-Release Carbidopa-Levodopa for the Treatment of Motor Fluctuations in Parkinson Disease (RISE-PD)"
+  autores: "Hauser RA et al."
+  revista: JAMA Neurol
+  ano: 2023
+  doi: 10.1001/jamaneurol.2023.2679
+  pubmed: 37578800
+  tema: Distúrbios do movimento
+  subtema: "Flutuações motoras e terapias avançadas"
+  resumo: "IPX203, uma levodopa/carbidopa oral de liberação prolongada, deu mais horas de bom tempo on por dia que a formulação imediata, com menos tomadas diárias."
+  avaliacao_pdf:
+
+- titulo: "Tavapadon as Adjunctive Treatment for Parkinson Disease (TEMPO-3)"
+  autores: "Fernandez HH et al."
+  revista: JAMA Neurol
+  ano: 2026
+  doi: 10.1001/jamaneurol.2026.0577
+  pubmed: 41860544
+  tema: Distúrbios do movimento
+  subtema: "Flutuações motoras e terapias avançadas"
+  resumo: "Tavapadona, agonista parcial seletivo D1/D5, associada à levodopa aumentou o tempo on sem discinesia problemática em pacientes com flutuações, com perfil de segurança aceitável."
+  avaliacao_pdf:
+
+- titulo: "Apomorphine sublingual film for off episodes in Parkinson's disease"
+  autores: "Olanow CW et al."
+  revista: Lancet Neurol
+  ano: 2020
+  doi: 10.1016/S1474-4422(19)30396-5
+  pubmed: 31818699
+  tema: Distúrbios do movimento
+  subtema: "Flutuações motoras e terapias avançadas"
+  resumo: "Filme sublingual de apomorfina reverteu episódios off sob demanda em 30 minutos melhor que o placebo. Cerca de um terço abandonou, sobretudo por efeitos orofaríngeos."
+  avaliacao_pdf:
+
+- titulo: "Apomorphine subcutaneous infusion in patients with Parkinson's disease with persistent motor fluctuations (TOLEDO)"
+  autores: "Katzenschlager R et al."
+  revista: Lancet Neurol
+  ano: 2018
+  doi: 10.1016/S1474-4422(18)30239-4
+  pubmed: 30055903
+  tema: Distúrbios do movimento
+  subtema: "Flutuações motoras e terapias avançadas"
+  resumo: "Infusão subcutânea contínua de apomorfina reduziu de forma clinicamente relevante o tempo off em pacientes com flutuações persistentes apesar de terapia oral otimizada."
+  avaliacao_pdf:
+
+- titulo: "Continuous intrajejunal infusion of levodopa-carbidopa intestinal gel for patients with advanced Parkinson's disease"
+  autores: "Olanow CW et al."
+  revista: Lancet Neurol
+  ano: 2014
+  doi: 10.1016/S1474-4422(13)70293-X
+  pubmed: 24361112
+  tema: Distúrbios do movimento
+  subtema: "Flutuações motoras e terapias avançadas"
+  resumo: "Ensaio duplo-cego e double-dummy: a infusão intrajejunal contínua de levodopa-carbidopa em gel reduziu o tempo off e aumentou o tempo on sem discinesia problemática em relação à levodopa oral. Eventos adversos ligados ao dispositivo foram comuns."
+  avaliacao_pdf:
+
+- titulo: "Safety and efficacy of continuous subcutaneous foslevodopa-foscarbidopa in patients with advanced Parkinson's disease"
+  autores: "Soileau MJ et al."
+  revista: Lancet Neurol
+  ano: 2022
+  doi: 10.1016/S1474-4422(22)00400-8
+  pubmed: 36402160
+  tema: Distúrbios do movimento
+  subtema: "Flutuações motoras e terapias avançadas"
+  resumo: "Foslevodopa-foscarbidopa em infusão subcutânea contínua de 24 horas melhorou o tempo on sem discinesia problemática e reduziu o tempo off em relação à levodopa oral. Reações no local da infusão foram frequentes. É alternativa não cirúrgica na doença avançada."
+  avaliacao_pdf:
+
+- titulo: "Safety and efficacy of continuous subcutaneous levodopa-carbidopa infusion (ND0612) for Parkinson's disease with motor fluctuations (BouNDless)"
+  autores: "Espay AJ et al."
+  revista: Lancet Neurol
+  ano: 2024
+  doi: 10.1016/S1474-4422(24)00052-8
+  pubmed: 38499015
+  tema: Distúrbios do movimento
+  subtema: "Flutuações motoras e terapias avançadas"
+  resumo: "Infusão subcutânea contínua de levodopa-carbidopa (ND0612), associada à levodopa oral, aumentou o tempo on sem discinesia problemática e reduziu o tempo off, com reações locais frequentes, mas em geral leves."
+  avaliacao_pdf:
+
+- titulo: "A randomized trial of deep-brain stimulation for Parkinson's disease"
+  autores: "Deuschl G et al."
+  revista: N Engl J Med
+  ano: 2006
+  doi: 10.1056/NEJMoa060281
+  pubmed: 16943402
+  tema: Distúrbios do movimento
+  subtema: "Cirurgia e ultrassom focado na doença de Parkinson"
+  resumo: "Em pacientes com menos de 75 anos e complicações motoras graves, a estimulação cerebral profunda do núcleo subtalâmico foi superior ao tratamento clínico em qualidade de vida e sintomas motores em 6 meses. Houve eventos adversos graves, incluindo uma hemorragia intracerebral fatal."
+  avaliacao_pdf:
+
+- titulo: "Bilateral deep brain stimulation vs best medical therapy for patients with advanced Parkinson disease"
+  autores: "Weaver FM et al."
+  revista: JAMA
+  ano: 2009
+  doi: 10.1001/jama.2008.929
+  pubmed: 19126811
+  tema: Distúrbios do movimento
+  subtema: "Cirurgia e ultrassom focado na doença de Parkinson"
+  resumo: "Na doença avançada, a estimulação cerebral profunda bilateral foi superior ao melhor tratamento clínico em tempo on sem discinesia, função motora e qualidade de vida em 6 meses, mas com mais eventos adversos graves e pequenas perdas em alguns testes neurocognitivos. Um quarto dos pacientes tinha 70 anos ou mais."
+  avaliacao_pdf:
+
+- titulo: "Pallidal versus subthalamic deep-brain stimulation for Parkinson's disease (VA CSP 468)"
+  autores: "Follett KA et al."
+  revista: N Engl J Med
+  ano: 2010
+  doi: 10.1056/NEJMoa0907083
+  pubmed: 20519680
+  tema: Distúrbios do movimento
+  subtema: "Cirurgia e ultrassom focado na doença de Parkinson"
+  resumo: "Estimulação do globo pálido interno e do núcleo subtalâmico deram melhora motora semelhante. O alvo subtalâmico permitiu reduzir mais a medicação dopaminérgica, e houve mais piora da depressão nesse grupo; fatores não motores podem orientar a escolha do alvo."
+  avaliacao_pdf:
+
+- titulo: "Deep brain stimulation plus best medical therapy versus best medical therapy alone for advanced Parkinson's disease (PD SURG trial)"
+  autores: "Williams A et al."
+  revista: Lancet Neurol
+  ano: 2010
+  doi: 10.1016/S1474-4422(10)70093-4
+  pubmed: 20434403
+  tema: Distúrbios do movimento
+  subtema: "Cirurgia e ultrassom focado na doença de Parkinson"
+  resumo: "Ensaio pragmático e aberto: em 1 ano, cirurgia somada ao melhor tratamento clínico melhorou a qualidade de vida relatada pelo paciente mais que o tratamento clínico isolado. O benefício foi clinicamente relevante, mas a cirurgia teve riscos."
+  avaliacao_pdf:
+
+- titulo: "Neurostimulation for Parkinson's disease with early motor complications (EARLYSTIM)"
+  autores: "Schuepbach WM et al."
+  revista: N Engl J Med
+  ano: 2013
+  doi: 10.1056/NEJMoa1205158
+  pubmed: 23406026
+  tema: Distúrbios do movimento
+  subtema: "Cirurgia e ultrassom focado na doença de Parkinson"
+  resumo: "Em pacientes mais jovens com complicações motoras precoces, até cerca de 3 anos de flutuações, a estimulação subtalâmica foi superior ao tratamento clínico em qualidade de vida em 2 anos. Ampliou a indicação para fases mais precoces."
+  avaliacao_pdf:
+
+- titulo: "Randomized Trial of Focused Ultrasound Subthalamotomy for Parkinson's Disease"
+  autores: "Martínez-Fernández R et al."
+  revista: N Engl J Med
+  ano: 2020
+  doi: 10.1056/NEJMoa2016311
+  pubmed: 33369354
+  tema: Distúrbios do movimento
+  subtema: "Cirurgia e ultrassom focado na doença de Parkinson"
+  resumo: "Ensaio controlado com sham: a subtalamotomia unilateral por ultrassom focado guiado por RM melhorou os sinais motores em pacientes selecionados com doença assimétrica. Houve discinesia, alterações de fala e de marcha e fraqueza, algumas persistentes."
+  avaliacao_pdf:
+
+- titulo: "Trial of Globus Pallidus Focused Ultrasound Ablation in Parkinson's Disease"
+  autores: "Krishna V et al."
+  revista: N Engl J Med
+  ano: 2023
+  doi: 10.1056/NEJMoa2202721
+  pubmed: 36812432
+  tema: Distúrbios do movimento
+  subtema: "Cirurgia e ultrassom focado na doença de Parkinson"
+  resumo: "Palidotomia unilateral por ultrassom focado melhorou a função motora ou a discinesia em mais pacientes que o procedimento sham em 3 meses, com eventos adversos. São necessários estudos maiores e mais longos."
+  avaliacao_pdf:
+
+- titulo: "Exenatide once weekly versus placebo in Parkinson's disease"
+  autores: "Athauda D et al."
+  revista: Lancet
+  ano: 2017
+  doi: 10.1016/S0140-6736(17)31585-4
+  pubmed: 28781108
+  tema: Distúrbios do movimento
+  subtema: "Tentativas de modificação da doença de Parkinson"
+  resumo: "Fase 2: exenatida semanal, agonista do GLP-1, melhorou o escore motor em off em 48 semanas, e o efeito persistiu após a suspensão. Não se sabia se era modificação da doença ou efeito sintomático prolongado. Leia junto com o Exenatide-PD3."
+  avaliacao_pdf:
+
+- titulo: "Exenatide once a week versus placebo as a potential disease-modifying treatment for people with Parkinson's disease in the UK (Exenatide-PD3)"
+  autores: "Vijiaratnam N et al."
+  revista: Lancet
+  ano: 2025
+  doi: 10.1016/S0140-6736(24)02808-3
+  pubmed: 39919773
+  tema: Distúrbios do movimento
+  subtema: "Tentativas de modificação da doença de Parkinson"
+  resumo: "Fase 3, com 96 semanas: a exenatida foi segura, mas não retardou a progressão da doença. Não sustenta o uso como terapia modificadora. Em 2026 a Lancet publicou uma Expression of Concern sobre este artigo (PMID 42330995); leia com essa ressalva."
+  avaliacao_pdf:
+
+- titulo: "Trial of Lixisenatide in Early Parkinson's Disease (LIXIPARK)"
+  autores: "Meissner WG et al."
+  revista: N Engl J Med
+  ano: 2024
+  doi: 10.1056/NEJMoa2312323
+  pubmed: 38598572
+  tema: Distúrbios do movimento
+  subtema: "Tentativas de modificação da doença de Parkinson"
+  resumo: "Fase 2: na doença inicial, a lixisenatida, agonista do GLP-1, resultou em menos progressão da incapacidade motora que o placebo em 12 meses, com efeitos gastrointestinais frequentes. O efeito foi pequeno, e os autores pedem ensaios maiores e mais longos."
+  avaliacao_pdf:
+
+- titulo: "Safety, tolerability, and efficacy of NLY01 in early untreated Parkinson's disease"
+  autores: "McGarry A et al."
+  revista: Lancet Neurol
+  ano: 2024
+  doi: 10.1016/S1474-4422(23)00378-2
+  pubmed: 38101901
+  tema: Distúrbios do movimento
+  subtema: "Tentativas de modificação da doença de Parkinson"
+  resumo: "Ensaio negativo: NLY01, agonista do GLP-1 peguilado, não melhorou sintomas motores nem não motores na doença inicial não tratada. Uma análise de subgrupo sugeriu benefício em pacientes mais jovens."
+  avaliacao_pdf:
+
+- titulo: "Trial of Prasinezumab in Early-Stage Parkinson's Disease (PASADENA)"
+  autores: "Pagano G et al."
+  revista: N Engl J Med
+  ano: 2022
+  doi: 10.1056/NEJMoa2202867
+  pubmed: 35921451
+  tema: Distúrbios do movimento
+  subtema: "Tentativas de modificação da doença de Parkinson"
+  resumo: "Ensaio negativo: o prasinezumabe, anticorpo contra alfa-sinucleína agregada, não alterou medidas clínicas globais nem de imagem da progressão em 52 semanas e causou reações infusionais. Desfechos secundários motores motivaram o PADOVA."
+  avaliacao_pdf:
+
+- titulo: "Efficacy and safety of intravenous prasinezumab in individuals with early-stage Parkinson's disease on stable symptomatic monotherapy (PADOVA)"
+  autores: "Nikolcheva T et al."
+  revista: Lancet
+  ano: 2026
+  doi: 10.1016/S0140-6736(26)00865-2
+  pubmed: 42208564
+  tema: Distúrbios do movimento
+  subtema: "Tentativas de modificação da doença de Parkinson"
+  resumo: "Fase 2b em doença inicial com monoterapia sintomática estável: o prasinezumabe não atingiu o desfecho primário, o tempo até progressão motora confirmada. Análises exploratórias pré-especificadas sugeriram atividade clínica, e o fase 3 PARAISO está em andamento."
+  avaliacao_pdf:
+
+- titulo: "Trial of Cinpanemab in Early Parkinson's Disease (SPARK)"
+  autores: "Lang AE et al."
+  revista: N Engl J Med
+  ano: 2022
+  doi: 10.1056/NEJMoa2203395
+  pubmed: 35921450
+  tema: Distúrbios do movimento
+  subtema: "Tentativas de modificação da doença de Parkinson"
+  resumo: "Ensaio negativo: o cinpanemabe, anticorpo contra alfa-sinucleína, não diferiu do placebo em medidas clínicas nem no DaT-SPECT em 52 semanas, e o estudo foi interrompido por falta de eficácia."
+  avaliacao_pdf:
+
+- titulo: "Isradipine Versus Placebo in Early Parkinson Disease (STEADY-PD III)"
+  autores: "Parkinson Study Group STEADY-PD III Investigators"
+  revista: Ann Intern Med
+  ano: 2020
+  doi: 10.7326/M19-2534
+  pubmed: 32227247
+  tema: Distúrbios do movimento
+  subtema: "Tentativas de modificação da doença de Parkinson"
+  resumo: "Ensaio negativo: a isradipina de liberação imediata, um bloqueador de canais de cálcio, não retardou a progressão clínica na doença inicial, apesar de dados epidemiológicos favoráveis."
+  avaliacao_pdf:
+
+- titulo: "Effect of Urate-Elevating Inosine on Early Parkinson Disease Progression (SURE-PD3)"
+  autores: "Schwarzschild MA et al."
+  revista: JAMA
+  ano: 2021
+  doi: 10.1001/jama.2021.10207
+  pubmed: 34519802
+  tema: Distúrbios do movimento
+  subtema: "Tentativas de modificação da doença de Parkinson"
+  resumo: "Ensaio negativo: a inosina elevou o urato sérico, em cerca de 2 mg/dL de forma sustentada, mas não retardou a progressão clínica na doença inicial ainda sem tratamento dopaminérgico. Encerrado cedo por futilidade."
+  avaliacao_pdf:
+
+- titulo: "A randomized clinical trial of high-dosage coenzyme Q10 in early Parkinson disease: no evidence of benefit (QE3)"
+  autores: "Beal MF et al."
+  revista: JAMA Neurol
+  ano: 2014
+  doi: 10.1001/jamaneurol.2014.131
+  pubmed: 24664227
+  tema: Distúrbios do movimento
+  subtema: "Tentativas de modificação da doença de Parkinson"
+  resumo: "Ensaio negativo: coenzima Q10 em altas doses foi segura e bem tolerada, mas não mostrou benefício clínico na doença inicial. Interrompido por futilidade."
+  avaliacao_pdf:
+
+- titulo: "Effect of creatine monohydrate on clinical progression in patients with Parkinson disease (NET-PD LS-1)"
+  autores: "Kieburtz K et al."
+  revista: JAMA
+  ano: 2015
+  doi: 10.1001/jama.2015.120
+  pubmed: 25668262
+  tema: Distúrbios do movimento
+  subtema: "Tentativas de modificação da doença de Parkinson"
+  resumo: "Ensaio negativo de longo prazo: creatina por pelo menos 5 anos não melhorou desfechos clínicos na doença inicial tratada. Interrompido por futilidade."
+  avaliacao_pdf:
+
+- titulo: "Trial of Deferiprone in Parkinson's Disease (FAIRPARK-II)"
+  autores: "Devos D et al."
+  revista: N Engl J Med
+  ano: 2022
+  doi: 10.1056/NEJMoa2209254
+  pubmed: 36449420
+  tema: Distúrbios do movimento
+  subtema: "Tentativas de modificação da doença de Parkinson"
+  resumo: "Ensaio negativo, com dano: em doença inicial sem levodopa, a deferiprona, um quelante de ferro, piorou o parkinsonismo em relação ao placebo, apesar de reduzir o ferro nigral na RM. Exemplo de hipótese biológica que não se confirma."
+  avaliacao_pdf:
+
+- titulo: "Safety and efficacy of venglustat in GBA1-associated Parkinson's disease (MOVES-PD)"
+  autores: "Giladi N et al."
+  revista: Lancet Neurol
+  ano: 2023
+  doi: 10.1016/S1474-4422(23)00205-3
+  pubmed: 37479372
+  tema: Distúrbios do movimento
+  subtema: "Tentativas de modificação da doença de Parkinson"
+  resumo: "Ensaio negativo: em doença associada a GBA1, o venglustate, inibidor da glicosilceramida sintase, teve segurança aceitável, mas não teve benefício: o escore motor foi numericamente pior que com placebo, sem significância estatística. A inibição dessa enzima não parece ser estratégia útil."
+  avaliacao_pdf:
+
+- titulo: "Nicotinamide Riboside for Patients With Early-Stage Parkinson Disease (NOPARK)"
+  autores: "Brakedal B et al."
+  revista: JAMA
+  ano: 2026
+  doi: 10.1001/jama.2026.18828
+  pubmed: 42848371
+  tema: Distúrbios do movimento
+  subtema: "Tentativas de modificação da doença de Parkinson"
+  resumo: "Ensaio negativo: na doença inicial, a nicotinamida ribosídeo (precursor do NAD) por 52 semanas não melhorou desfechos clínicos e se associou a desfechos piores que o placebo. Não sustenta seu uso, inclusive como suplemento."
+  avaliacao_pdf:
+
+- titulo: "Azathioprine for the treatment of early Parkinson's disease (AZA-PD)"
+  autores: "Greenland JC et al."
+  revista: Lancet Neurol
+  ano: 2026
+  doi: 10.1016/S1474-4422(25)00386-2
+  pubmed: 41389828
+  tema: Distúrbios do movimento
+  subtema: "Tentativas de modificação da doença de Parkinson"
+  resumo: "Prova de conceito fase 2: a azatioprina foi bem tolerada na doença inicial, mas não atingiu o desfecho primário. Análises exploratórias sugeriram efeito em biomarcadores imunes e nos sintomas motores, apoiando a hipótese imunológica."
+  avaliacao_pdf:
+
+- titulo: "Low-dose clozapine for the treatment of drug-induced psychosis in Parkinson's disease"
+  autores: "Parkinson Study Group"
+  revista: N Engl J Med
+  ano: 1999
+  doi: 10.1056/NEJM199903113401003
+  pubmed: 10072410
+  tema: Distúrbios do movimento
+  subtema: "Sintomas não motores e reabilitação na doença de Parkinson"
+  resumo: "Clozapina em dose baixa, até 50 mg/dia, melhorou a psicose induzida por medicação na doença de Parkinson sem piorar o parkinsonismo. Exige monitorização hematológica por risco de agranulocitose."
+  avaliacao_pdf:
+
+- titulo: "Pimavanserin for patients with Parkinson's disease psychosis"
+  autores: "Cummings J et al."
+  revista: Lancet
+  ano: 2014
+  doi: 10.1016/S0140-6736(13)62106-6
+  pubmed: 24183563
+  tema: Distúrbios do movimento
+  subtema: "Sintomas não motores e reabilitação na doença de Parkinson"
+  resumo: "Fase 3: a pimavanserina, agonista inverso 5-HT2A sem bloqueio dopaminérgico, reduziu os sintomas psicóticos sem piorar a função motora. É opção para a psicose da doença de Parkinson."
+  avaliacao_pdf:
+
+- titulo: "A randomized, double-blind, placebo-controlled trial of antidepressants in Parkinson disease (SAD-PD)"
+  autores: "Richard IH et al."
+  revista: Neurology
+  ano: 2012
+  doi: 10.1212/WNL.0b013e3182516244
+  pubmed: 22496199
+  tema: Distúrbios do movimento
+  subtema: "Sintomas não motores e reabilitação na doença de Parkinson"
+  resumo: "Paroxetina e venlafaxina de liberação prolongada melhoraram a depressão na doença de Parkinson em relação ao placebo, foram bem toleradas e não pioraram a função motora."
+  avaliacao_pdf:
+
+- titulo: "Ambroxol as a Treatment for Parkinson Disease Dementia"
+  autores: "Silveira CRA et al."
+  revista: JAMA Neurol
+  ano: 2025
+  doi: 10.1001/jamaneurol.2025.1687
+  pubmed: 40587145
+  tema: Distúrbios do movimento
+  subtema: "Sintomas não motores e reabilitação na doença de Parkinson"
+  resumo: "Ensaio negativo: na demência da doença de Parkinson, o ambroxol, modulador da glicocerebrosidase, foi seguro e mostrou engajamento do alvo, mas não melhorou a cognição em 52 semanas. Fase 2 pequeno e de centro único."
+  avaliacao_pdf:
+
+- titulo: "Behavioral Compared With Drug Therapy for Overactive Bladder Symptoms in Parkinson Disease"
+  autores: "Vaughan CP et al."
+  revista: JAMA Neurol
+  ano: 2025
+  doi: 10.1001/jamaneurol.2025.1904
+  pubmed: 40658410
+  tema: Distúrbios do movimento
+  subtema: "Sintomas não motores e reabilitação na doença de Parkinson"
+  resumo: "Ensaio de não inferioridade: terapia comportamental, com treino do assoalho pélvico e estratégias de urgência, foi não inferior ao tratamento farmacológico para bexiga hiperativa na doença de Parkinson. Evita anticolinérgicos, que podem prejudicar a cognição."
+  avaliacao_pdf:
+
+- titulo: "Effect of High-Intensity Treadmill Exercise on Motor Symptoms in Patients With De Novo Parkinson Disease (SPARX)"
+  autores: "Schenkman M et al."
+  revista: JAMA Neurol
+  ano: 2018
+  doi: 10.1001/jamaneurol.2017.3517
+  pubmed: 29228079
+  tema: Distúrbios do movimento
+  subtema: "Sintomas não motores e reabilitação na doença de Parkinson"
+  resumo: "Fase 2 na doença de novo: o exercício em esteira de alta intensidade (80 a 85% da frequência cardíaca máxima) foi viável e seguro, e se associou a menos piora motora em 6 meses do que o grupo controle. Motivou o fase 3 SPARX3."
+  avaliacao_pdf:
+
+- titulo: "Effectiveness of home-based and remotely supervised aerobic exercise in Parkinson's disease (Park-in-Shape)"
+  autores: "van der Kolk NM et al."
+  revista: Lancet Neurol
+  ano: 2019
+  doi: 10.1016/S1474-4422(19)30285-6
+  pubmed: 31521532
+  tema: Distúrbios do movimento
+  subtema: "Sintomas não motores e reabilitação na doença de Parkinson"
+  resumo: "Exercício aeróbico domiciliar em bicicleta ergométrica, supervisionado à distância e gamificado, atenuou a piora dos sinais motores em off em 6 meses na doença leve, em relação a exercícios de alongamento."
+  avaliacao_pdf:
+
+- titulo: "A Randomized Trial of Focused Ultrasound Thalamotomy for Essential Tremor"
+  autores: "Elias WJ et al."
+  revista: N Engl J Med
+  ano: 2016
+  doi: 10.1056/NEJMoa1600159
+  pubmed: 27557301
+  tema: Distúrbios do movimento
+  subtema: "Tremor"
+  resumo: "Ensaio controlado com sham: a talamotomia unilateral por ultrassom focado guiado por RM (alvo no VIM) reduziu o tremor da mão no tremor essencial refratário. Houve parestesias e alteração de marcha, algumas persistentes."
+  avaliacao_pdf:
+
+- titulo: "Trial of Botulinum Toxin for Isolated or Essential Head Tremor"
+  autores: "Marques A et al."
+  revista: N Engl J Med
+  ano: 2023
+  doi: 10.1056/NEJMoa2304192
+  pubmed: 37937777
+  tema: Distúrbios do movimento
+  subtema: "Tremor"
+  resumo: "Toxina botulínica nos músculos esplênios da cabeça reduziu o tremor cefálico isolado ou essencial em 18 semanas, mas não em 24, quando o efeito da segunda aplicação já diminuía. Cerca de metade teve efeitos adversos, como dor cervical, fraqueza da musculatura cervical posterior e disfagia."
+  avaliacao_pdf:
+
+- titulo: "Transcutaneous Peripheral Nerve Stimulation for Essential Tremor"
+  autores: "Ondo WG et al."
+  revista: JAMA Neurol
+  ano: 2025
+  doi: 10.1001/jamaneurol.2025.3905
+  pubmed: 41114984
+  tema: Distúrbios do movimento
+  subtema: "Tremor"
+  resumo: "Dispositivo de punho para estimulação nervosa periférica transcutânea melhorou as atividades ligadas ao tremor dos membros superiores em 90 dias. É opção não invasiva para o tremor essencial."
+  avaliacao_pdf:
+
+- titulo: "Tetrabenazine as antichorea therapy in Huntington disease (TETRA-HD)"
+  autores: "Huntington Study Group"
+  revista: Neurology
+  ano: 2006
+  doi: 10.1212/01.wnl.0000198586.85250.13
+  pubmed: 16476934
+  tema: Distúrbios do movimento
+  subtema: "Doença de Huntington"
+  resumo: "A tetrabenazina, inibidora do VMAT2, reduziu a coreia em pacientes deambulantes com doença de Huntington. A dose deve ser individualizada, monitorando depressão, sedação e parkinsonismo."
+  avaliacao_pdf:
+
+- titulo: "Effect of Deutetrabenazine on Chorea Among Patients With Huntington Disease (First-HD)"
+  autores: "Frank S et al."
+  revista: JAMA
+  ano: 2016
+  doi: 10.1001/jama.2016.8655
+  pubmed: 27380342
+  tema: Distúrbios do movimento
+  subtema: "Doença de Huntington"
+  resumo: "A deutetrabenazina, inibidora do VMAT2 de meia-vida mais longa, reduziu a coreia em 12 semanas na doença de Huntington, com tolerabilidade semelhante ao placebo."
+  avaliacao_pdf:
+
+- titulo: "Safety and efficacy of valbenazine for the treatment of chorea associated with Huntington's disease (KINECT-HD)"
+  autores: "Furr Stimming E et al."
+  revista: Lancet Neurol
+  ano: 2023
+  doi: 10.1016/S1474-4422(23)00127-8
+  pubmed: 37210099
+  tema: Distúrbios do movimento
+  subtema: "Doença de Huntington"
+  resumo: "A valbenazina, inibidora do VMAT2, reduziu a coreia da doença de Huntington em relação ao placebo e foi bem tolerada."
+  avaliacao_pdf:
+
+- titulo: "Targeting Huntingtin Expression in Patients with Huntington's Disease (tominersen)"
+  autores: "Tabrizi SJ et al."
+  revista: N Engl J Med
+  ano: 2019
+  doi: 10.1056/NEJMoa1900907
+  pubmed: 31059641
+  tema: Distúrbios do movimento
+  subtema: "Doença de Huntington"
+  resumo: "Fase 1/2a: o oligonucleotídeo antissenso intratecal tominersen reduziu, de forma dependente da dose, a huntingtina mutante no líquor, sem eventos adversos graves. O fase 3 GENERATION HD1 foi depois interrompido sem benefício."
+  avaliacao_pdf:
+
+- titulo: "The CREST-E study of creatine for Huntington disease"
+  autores: "Hersch SM et al."
+  revista: Neurology
+  ano: 2017
+  doi: 10.1212/WNL.0000000000004209
+  pubmed: 28701493
+  tema: Distúrbios do movimento
+  subtema: "Doença de Huntington"
+  resumo: "Ensaio negativo: creatina em altas doses (até 40 g/dia) não retardou o declínio funcional na doença de Huntington inicial e causou mais efeitos gastrointestinais. Interrompido por futilidade."
+  avaliacao_pdf:
+
+- titulo: "A randomized, double-blind, placebo-controlled trial of coenzyme Q10 in Huntington disease (2CARE)"
+  autores: "McGarry A et al."
+  revista: Neurology
+  ano: 2017
+  doi: 10.1212/WNL.0000000000003478
+  pubmed: 27913695
+  tema: Distúrbios do movimento
+  subtema: "Doença de Huntington"
+  resumo: "Ensaio negativo: coenzima Q10 em altas doses não retardou o declínio funcional na doença de Huntington. Interrompido por futilidade."
+  avaliacao_pdf:
+
+- titulo: "Safety and efficacy of laquinimod for Huntington's disease (LEGATO-HD)"
+  autores: "Reilmann R et al."
+  revista: Lancet Neurol
+  ano: 2024
+  doi: 10.1016/S1474-4422(23)00454-4
+  pubmed: 38280392
+  tema: Distúrbios do movimento
+  subtema: "Doença de Huntington"
+  resumo: "Ensaio negativo: o laquinimode, um imunomodulador, não melhorou os sintomas motores (UHDRS-TMS), mas reduziu a perda de volume do caudado em 52 semanas. O desfecho de imagem não se traduziu em benefício clínico."
+  avaliacao_pdf:
+
+- titulo: "Pallidal deep-brain stimulation in primary generalized or segmental dystonia"
+  autores: "Kupsch A et al."
+  revista: N Engl J Med
+  ano: 2006
+  doi: 10.1056/NEJMoa063618
+  pubmed: 17093249
+  tema: Distúrbios do movimento
+  subtema: "Distonia, tiques e discinesia tardia"
+  resumo: "Ensaio controlado com sham: a estimulação palidal bilateral por 3 meses reduziu a distonia primária generalizada ou segmentar mais que a estimulação simulada, e o benefício persistiu na fase aberta."
+  avaliacao_pdf:
+
+- titulo: "Pallidal neurostimulation in patients with medication-refractory cervical dystonia"
+  autores: "Volkmann J et al."
+  revista: Lancet Neurol
+  ano: 2014
+  doi: 10.1016/S1474-4422(14)70143-7
+  pubmed: 25127231
+  tema: Distúrbios do movimento
+  subtema: "Distonia, tiques e discinesia tardia"
+  resumo: "Na distonia cervical refratária à medicação e à toxina botulínica, a estimulação palidal por 3 meses foi mais eficaz que a estimulação simulada na escala TWSTRS. A melhora foi moderada, e os autores pedem seguimento mais longo antes de ampliar a indicação."
+  avaliacao_pdf:
+
+- titulo: "KINECT 3: A Phase 3 Randomized, Double-Blind, Placebo-Controlled Trial of Valbenazine for Tardive Dyskinesia"
+  autores: "Hauser RA et al."
+  revista: Am J Psychiatry
+  ano: 2017
+  doi: 10.1176/appi.ajp.2017.16091037
+  pubmed: 28320223
+  tema: Distúrbios do movimento
+  subtema: "Distonia, tiques e discinesia tardia"
+  resumo: "A valbenazina, inibidora do VMAT2 de dose única diária, reduziu a discinesia tardia em pacientes com esquizofrenia, transtorno esquizoafetivo ou transtorno do humor, mantendo a estabilidade psiquiátrica."
+  avaliacao_pdf:
+
+- titulo: "Deutetrabenazine for treatment of involuntary movements in patients with tardive dyskinesia (AIM-TD)"
+  autores: "Anderson KE et al."
+  revista: Lancet Psychiatry
+  ano: 2017
+  doi: 10.1016/S2215-0366(17)30236-5
+  pubmed: 28668671
+  tema: Distúrbios do movimento
+  subtema: "Distonia, tiques e discinesia tardia"
+  resumo: "Deutetrabenazina em 24 e 36 mg/dia reduziu os movimentos involuntários da discinesia tardia, com boa tolerabilidade e sem piora psiquiátrica."
+  avaliacao_pdf:
+
+- titulo: "Randomized controlled trial of deutetrabenazine for tardive dyskinesia (ARM-TD)"
+  autores: "Fernandez HH et al."
+  revista: Neurology
+  ano: 2017
+  doi: 10.1212/WNL.0000000000003960
+  pubmed: 28446646
+  tema: Distúrbios do movimento
+  subtema: "Distonia, tiques e discinesia tardia"
+  resumo: "Deutetrabenazina com dose titulada reduziu os movimentos anormais da discinesia tardia e foi bem tolerada."
+  avaliacao_pdf:
+
+- titulo: "Behavior therapy for children with Tourette disorder (CBIT)"
+  autores: "Piacentini J et al."
+  revista: JAMA
+  ano: 2010
+  doi: 10.1001/jama.2010.607
+  pubmed: 20483969
+  tema: Distúrbios do movimento
+  subtema: "Distonia, tiques e discinesia tardia"
+  resumo: "Em crianças com síndrome de Tourette ou tique crônico, a intervenção comportamental abrangente (CBIT), com reversão de hábito, reduziu a gravidade dos tiques mais que a terapia de suporte e a psicoeducação. É primeira linha não farmacológica."
+  avaliacao_pdf:
+
+- titulo: "Safety and efficacy of optimised, anteromedial pallidal deep brain stimulation for severe Tourette's syndrome in the UK (Op-TICS)"
+  autores: "Limousin P et al."
+  revista: Lancet Neurol
+  ano: 2027
+  doi: 10.1016/S1474-4422(26)00391-1
+  pubmed: 43103436
+  tema: Distúrbios do movimento
+  subtema: "Distonia, tiques e discinesia tardia"
+  resumo: "Ensaio cruzado e duplo-cego: a estimulação do globo pálido interno anteromedial, com parâmetros otimizados, teve papel no tratamento de casos selecionados de síndrome de Tourette grave e refratária. O benefício de longo prazo pode não aparecer nas fases cruzadas curtas."
+  avaliacao_pdf:
+
+- titulo: "Davunetide in patients with progressive supranuclear palsy"
+  autores: "Boxer AL et al."
+  revista: Lancet Neurol
+  ano: 2014
+  doi: 10.1016/S1474-4422(14)70088-2
+  pubmed: 24873720
+  tema: Distúrbios do movimento
+  subtema: "Parkinsonismos atípicos"
+  resumo: "Ensaio negativo: a davunetida, estabilizador de microtúbulos dirigido à tau, não foi eficaz na paralisia supranuclear progressiva. Mostrou que ensaios modificadores nessa doença são viáveis."
+  avaliacao_pdf:
+
+- titulo: "Safety and efficacy of tilavonemab in progressive supranuclear palsy (ARISE)"
+  autores: "Höglinger GU et al."
+  revista: Lancet Neurol
+  ano: 2021
+  doi: 10.1016/S1474-4422(20)30489-0
+  pubmed: 33609476
+  tema: Distúrbios do movimento
+  subtema: "Parkinsonismos atípicos"
+  resumo: "Ensaio negativo: o tilavonemabe, anticorpo anti-tau, não teve efeito benéfico na paralisia supranuclear progressiva e foi interrompido por futilidade."
+  avaliacao_pdf:
+
+- titulo: "Safety and efficacy of anti-tau monoclonal antibody gosuranemab in progressive supranuclear palsy (PASSPORT)"
+  autores: "Dam T et al."
+  revista: Nat Med
+  ano: 2021
+  doi: 10.1038/s41591-021-01455-x
+  pubmed: 34385707
+  tema: Distúrbios do movimento
+  subtema: "Parkinsonismos atípicos"
+  resumo: "Ensaio negativo: o gosuranemabe, anticorpo contra a tau N-terminal, reduziu muito a tau livre no líquor, mas não teve eficácia clínica na paralisia supranuclear progressiva. Mostra que a meta bioquímica não garante efeito clínico."
+  avaliacao_pdf:
+
+- titulo: "Efficacy and safety of rifampicin for multiple system atrophy"
+  autores: "Low PA et al."
+  revista: Lancet Neurol
+  ano: 2014
+  doi: 10.1016/S1474-4422(13)70301-6
+  pubmed: 24507091
+  tema: Distúrbios do movimento
+  subtema: "Parkinsonismos atípicos"
+  resumo: "Ensaio negativo: a rifampicina, que inibe a agregação de alfa-sinucleína em modelos, não retardou nem interrompeu a progressão da atrofia de múltiplos sistemas."
+  avaliacao_pdf:
+
+- titulo: "Efficacy of rasagiline in patients with the parkinsonian variant of multiple system atrophy"
+  autores: "Poewe W et al."
+  revista: Lancet Neurol
+  ano: 2015
+  doi: 10.1016/S1474-4422(14)70288-1
+  pubmed: 25498732
+  tema: Distúrbios do movimento
+  subtema: "Parkinsonismos atípicos"
+  resumo: "Ensaio negativo: rasagilina 1 mg/dia não teve benefício significativo na UMSARS na forma parkinsoniana da atrofia de múltiplos sistemas."
+  avaliacao_pdf:
+
+- titulo: "Comparison of pregabalin with pramipexole for restless legs syndrome"
+  autores: "Allen RP et al."
+  revista: N Engl J Med
+  ano: 2014
+  doi: 10.1056/NEJMoa1303646
+  pubmed: 24521108
+  tema: Distúrbios do movimento
+  subtema: "Síndrome das pernas inquietas"
+  resumo: "Na síndrome das pernas inquietas, a pregabalina melhorou os sintomas em relação ao placebo e causou menos aumentação (augmentation) que o pramipexol 0,5 mg em 52 semanas. Apoia os ligantes α2δ como primeira linha."
+  avaliacao_pdf:
+
+- titulo: "Prolonged release oxycodone-naloxone for treatment of severe restless legs syndrome after failure of previous treatment (RELOXYN)"
+  autores: "Trenkwalder C et al."
+  revista: Lancet Neurol
+  ano: 2013
+  doi: 10.1016/S1474-4422(13)70239-4
+  pubmed: 24140442
+  tema: Distúrbios do movimento
+  subtema: "Síndrome das pernas inquietas"
+  resumo: "Na síndrome das pernas inquietas grave, mal controlada pelo tratamento prévio, a oxicodona-naloxona de liberação prolongada foi eficaz a curto prazo, com perfil de segurança esperado para opioides."
+  avaliacao_pdf:
+
