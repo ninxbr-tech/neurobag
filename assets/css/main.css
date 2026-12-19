@@ -221,6 +221,12 @@ table.data td .btn { white-space: nowrap; }
 .result .interp span { font-size: 15px; opacity: .9; }
 .result .progress { font-size: 13px; opacity: .8; }
 .result .btn-outline { background: transparent; color: #fff; border-color: rgba(255,255,255,.6); }
+.calc-comentario {
+  background: var(--band-blue); border-left: 4px solid var(--primary); border-radius: var(--r-md);
+  padding: 14px 18px; color: var(--ink-body); font-size: 15px; line-height: 22px;
+}
+.calc-comentario strong { display: block; color: var(--navy); font-size: 14px; margin-bottom: 4px; }
+.calc-comentario p { margin: 0; }
 .calc-ref { font-size: 13px; color: var(--ink-meta); line-height: 20px; }
 
 /* ---------- Tabs (cultural) ---------- */

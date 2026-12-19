@@ -10,6 +10,10 @@
      interpretar(total) -> {titulo, detalhe} (modo SOMA, padrão)
      calcular(v)        -> {valor, max, titulo, detalhe, html} ou {incompleto:'texto'}
                            (modo LIVRE; v = valores dos itens pelo id)
+     Comentário clínico (mostrado só com o formulário completo), uma das formas:
+       - campo  comentario  no objeto devolvido por interpretar/calcular;
+       - NB.comentar('<id>', function (r, v, n) { return 'texto'; })  em assets/js/calcs/comentarios.js
+         (r = resultado, v = valores, n = valor numérico do resultado).
      unidade: 'pontos'                       (opcional, exibido após o valor)
 
    Tipos de item:
@@ -29,6 +33,9 @@
 (function () {
   var NB = window.NB = window.NB || { calcs: [] };
   NB.add = function (c) { NB.calcs.push(c); };
+  NB.comentarios = NB.comentarios || {};
+  NB.comentar = function (id, fn) { NB.comentarios[id] = fn; };
+  function num(x) { return typeof x === 'number' ? x : parseFloat(String(x).replace(/\./g, '').replace(',', '.')); }
   NB.fmt = function (n, d) {
     if (n == null || isNaN(n)) return '—';
     var f = Math.pow(10, d == null ? 1 : d);
@@ -150,6 +157,9 @@
         '<button type="button" class="btn btn-sm btn-outline" data-reset>Limpar</button></div>' +
         '<div class="result-extra" data-html hidden></div>';
       wrap.appendChild(res);
+      var com = el('div', { 'class': 'calc-comentario', 'aria-live': 'polite' }, '<strong>Interpretação clínica</strong><p data-comentario></p>');
+      com.hidden = true;
+      wrap.appendChild(com);
       wrap.appendChild(el('p', { 'class': 'calc-ref' }, '<strong>Referência:</strong> ' + c.ref + '<br>Ferramenta de apoio; não substitui o julgamento clínico.'));
       host.appendChild(wrap);
 
@@ -198,6 +208,12 @@
           res.querySelector('[data-detalhe]').textContent = out.detalhe || '';
           prog.textContent = '';
         }
+        if (!out.incompleto && !out.comentario && NB.comentarios[c.id]) {
+          try { out.comentario = NB.comentarios[c.id](out, v, num(out.valor)); } catch (err) { out.comentario = ''; }
+        }
+        var temCom = !out.incompleto && !!out.comentario;
+        com.hidden = !temCom;
+        com.querySelector('[data-comentario]').textContent = temCom ? out.comentario : '';
         var h = res.querySelector('[data-html]');
         h.hidden = !out.html || !!out.incompleto;
         h.innerHTML = out.html && !out.incompleto ? out.html : '';
@@ -212,6 +228,7 @@
         var linha = c.nome + ': ' + s.valor + (s.out.max != null ? '/' + s.out.max : '');
         if (!s.out.incompleto && s.out.titulo) linha += ' — ' + s.out.titulo + (s.out.detalhe ? ' (' + s.out.detalhe + ')' : '');
         var linhas = [linha];
+        if (!s.out.incompleto && s.out.comentario) linhas.push('Interpretação: ' + s.out.comentario);
         c.itens.forEach(function (it, i) {
           var k = key(it, i);
           if (it.tipo === 'titulo' || !visivel(it, s.v)) return;
