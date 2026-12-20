@@ -1,0 +1,208 @@
+# ---------------------------------------------------------------
+# NeuroBag — fontes da página de Notícias
+# ---------------------------------------------------------------
+# O coletor (scripts/noticias/atualizar.py) lê este arquivo, busca cada fonte
+# e grava _data/noticias_feed.json, que alimenta a página /noticias/ e a home.
+# O workflow .github/workflows/pages.yml roda o coletor a cada 6 horas.
+#
+# Campos de cada fonte:
+#   id            identificador único (sem espaços)
+#   nome          nome exibido na linha "Fonte: …"
+#   grupo         Periódicos | Sociedades | Portais | Brasil | Agências
+#                 (cada grupo vira um filtro na página)
+#   site          página inicial da fonte (aparece na lista de fontes)
+#   tipo          rss  — feed RSS/Atom
+#                 html — extração de uma página com seletores CSS
+#                 json — API que devolve JSON
+#   url           endereço (ou lista de endereços) a buscar. Aceita os
+#                 marcadores {ano}, {mes} (01–12), {mes_num} (1–12) e {mes_pt}
+#                 (janeiro…dezembro), preenchidos para cada mês do intervalo
+#                 "meses".
+#   meses         [de, até] em meses a partir do atual; ex.: [-2, 0] busca os
+#                 dois meses anteriores e o atual. Padrão: só o mês atual.
+#   filtro_neuro  true = só entram itens com termos de neurologia no título
+#                 ou no resumo (para fontes de saúde em geral)
+#   evento        true = os itens vão para "Próximos eventos"
+#   limite        máximo de itens desta fonte (padrão 10)
+#   dias          só entram notícias dos últimos N dias (padrão 90)
+#   excluir_titulo  expressão regular; títulos que casarem são descartados
+#   ignorar_resumo  expressão regular; resumos que casarem ficam em branco
+#   seletores     (html) item, link, data, resumo, detalhes
+#   local_regex   (html, eventos) expressão com um grupo que extrai o local
+#                 do texto de "detalhes"
+#   json          (json) lista: chave da lista; titulo, url, data: chaves de
+#                 cada item; url_base: prefixo para links relativos
+#
+# Para acrescentar uma fonte: copie um bloco parecido, ajuste os campos e rode
+#   python scripts/noticias/atualizar.py
+# O relatório no fim mostra quantos itens vieram de cada fonte.
+# Só entram título, data, resumo curto (até 220 caracteres) e o link para o
+# original; o texto completo continua no site de origem.
+# ---------------------------------------------------------------
+
+fontes:
+
+  # ---------- Periódicos (artigos novos) ----------
+  - id: lancet-neurology
+    nome: The Lancet Neurology
+    grupo: Periódicos
+    site: https://www.thelancet.com/journals/laneur/home
+    tipo: rss
+    url:
+      - https://www.thelancet.com/rssfeed/laneur_online.xml
+      - https://www.thelancet.com/rssfeed/laneur_current.xml
+    # O feed do número traz a data de capa (futura); esses itens recebem a data
+    # em que apareceram no feed. Seções de cartas, perfis e erratas ficam de fora.
+    excluir_titulo: '^\[(In Context|Correspondence|Corrections?|Department of Error|Obituary|[^\]]*Round-up)\]'
+    limite: 12
+
+  - id: jama-neurology
+    nome: JAMA Neurology
+    grupo: Periódicos
+    site: https://jamanetwork.com/journals/jamaneurology
+    tipo: rss
+    url:
+      - https://jamanetwork.com/rss/site_16/onlineFirst_72.xml
+      - https://jamanetwork.com/rss/site_16/72.xml
+    # Descarta o expediente da revista e as erratas
+    excluir_titulo: '^(JAMA Neurology\b|Errors? in\b|Incorrect\b|Omitted\b|Missing\b|Notice of Retraction)'
+
+  - id: neurology
+    nome: Neurology (AAN)
+    grupo: Periódicos
+    site: https://www.neurology.org/journal/wnl
+    tipo: rss
+    # O feed antigo em n.neurology.org foi desativado (HTTP 410)
+    url: https://www.neurology.org/action/showFeed?type=etoc&feed=rss&jc=wnl
+    excluir_titulo: '^(Errors? in\b|Correction\b|Erratum\b)'
+    ignorar_resumo: '^Neurology, Volume'
+
+  - id: nature-reviews-neurology
+    nome: Nature Reviews Neurology
+    grupo: Periódicos
+    site: https://www.nature.com/nrneurol/
+    tipo: rss
+    url: https://www.nature.com/nrneurol.rss
+
+  - id: annals-of-neurology
+    nome: Annals of Neurology
+    grupo: Periódicos
+    site: https://onlinelibrary.wiley.com/journal/15318249
+    tipo: rss
+    url: https://onlinelibrary.wiley.com/feed/15318249/most-recent
+    excluir_titulo: '^(Issue Information|Correction|Erratum)\b'
+    ignorar_resumo: '^Annals of Neurology, (EarlyView|Volume)'
+
+  # ---------- Sociedades ----------
+  - id: abn-calendario
+    nome: ABN — Calendário
+    grupo: Sociedades
+    site: https://abneuro.org.br/eventos/calendario/
+    tipo: html
+    evento: true
+    limite: 30
+    url: https://abneuro.org.br/eventos/calendario/
+    seletores:
+      item: .mec-timeline-event
+      link: .mec-event-title a
+      data: .mec-timeline-event-date
+      detalhes: span.abn-ev
+    local_regex: 'Cidade:\s*(.+?)(?:\s+Site:|$)'
+
+  - id: wfn-noticias
+    nome: World Federation of Neurology
+    grupo: Sociedades
+    site: https://wfneurology.org/activities/news-events
+    tipo: html
+    url: https://wfneurology.org/activities/news-events
+    dias: 180
+    seletores:
+      item: .content_list_data_row
+      link: .content_list_title a
+      data: .content_list_date
+      resumo: .content_list_excerpt
+
+  - id: wfn-calendario
+    nome: WFN — Calendário
+    grupo: Sociedades
+    site: https://wfneurology.org/activities/calendar
+    tipo: html
+    evento: true
+    limite: 30
+    # Visão mensal do calendário (a página principal carrega os meses por AJAX)
+    url: https://wfneurology.org/zenario/ajax.php?moduleClassName=zenario_event_calendar&method_call=showFloatingBox&cID=54&cType=html&instanceId=352&slotName=Side_2&mode=year_view&month={mes_num}&year={ano}
+    meses: [0, 12]
+    seletores:
+      item: .day_view_event
+      link: h3 a
+      data: .day_view_event_time
+      resumo: .day_view_event_summary
+
+  # ---------- Portais ----------
+  - id: neurologylive
+    nome: NeurologyLive
+    grupo: Portais
+    site: https://www.neurologylive.com/news
+    tipo: rss
+    url: https://www.neurologylive.com/rss.xml
+    excluir_titulo: 'Brain Games'
+
+  # ---------- Brasil ----------
+  - id: agencia-brasil
+    nome: Agência Brasil
+    grupo: Brasil
+    site: https://agenciabrasil.ebc.com.br/saude
+    tipo: rss
+    url: https://agenciabrasil.ebc.com.br/rss/saude/feed.xml
+    filtro_neuro: true
+
+  - id: ministerio-saude
+    nome: Ministério da Saúde
+    grupo: Brasil
+    site: https://www.gov.br/saude/pt-br/assuntos/noticias
+    tipo: rss
+    # O RSS da pasta geral lista só subpastas; o de cada mês lista as notícias
+    url: https://www.gov.br/saude/pt-br/assuntos/noticias/{ano}/{mes_pt}/RSS
+    meses: [-2, 0]
+    filtro_neuro: true
+
+  # ---------- Agências internacionais ----------
+  - id: fda
+    nome: FDA
+    grupo: Agências
+    site: https://www.fda.gov/news-events/fda-newsroom/press-announcements
+    tipo: rss
+    url: https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml
+    filtro_neuro: true
+
+  - id: ema
+    nome: EMA
+    grupo: Agências
+    site: https://www.ema.europa.eu/en/news
+    tipo: rss
+    url: https://www.ema.europa.eu/en/news.xml
+    filtro_neuro: true
+
+  - id: nih
+    nome: NIH
+    grupo: Agências
+    site: https://www.nih.gov/news-events/news-releases
+    tipo: rss
+    # O NINDS não publica RSS próprio; os comunicados dele saem neste feed
+    url: https://www.nih.gov/news-releases/feed.xml
+    filtro_neuro: true
+
+  - id: oms
+    nome: OMS
+    grupo: Agências
+    site: https://www.who.int/news
+    tipo: json
+    # O RSS da OMS parou de ser atualizado; esta é a API do próprio site
+    url: https://www.who.int/api/news/newsitems?sf_culture=en&$orderby=PublicationDateAndTime%20desc&$top=60
+    filtro_neuro: true
+    json:
+      lista: value
+      titulo: Title
+      url: ItemDefaultUrl
+      data: PublicationDateAndTime
+      url_base: https://www.who.int/news/item

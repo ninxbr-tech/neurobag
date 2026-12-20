@@ -189,6 +189,23 @@ table.data td .btn { white-space: nowrap; }
 .post-header { margin-bottom: 24px; display: flex; flex-direction: column; gap: 8px; }
 .notice { background: var(--band-blue); border-radius: var(--r-md); padding: 16px 20px; font-size: 16px; line-height: 24px; color: var(--ink-body); }
 .notice strong { color: var(--ink); }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+/* ---------- Notícias ---------- */
+.list li p.meta { margin: 0 0 4px; font-size: 14px; line-height: 21px; color: var(--ink-meta); font-weight: 400; }
+.list li p.source { margin-top: 6px; font-size: 14px; line-height: 21px; color: var(--ink-meta); font-weight: 400; }
+.list li a.title { overflow-wrap: anywhere; }
+.list li a.title .ext { font-size: 16px; color: var(--ink-meta); font-weight: 400; }
+.list[data-limit="5"] > li:nth-child(n+6) { display: none; }
+.news-events { margin-bottom: 40px; }
+.news-events .section-head { margin-bottom: 8px; }
+.event-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr)); column-gap: 32px; }
+.event-list li { padding: 14px 0; border-bottom: 1px solid var(--hairline-soft); display: flex; flex-direction: column; align-items: flex-start; gap: 4px; }
+.event-list .event-title { font-size: 17px; line-height: 24px; font-weight: 500; color: var(--ink); overflow-wrap: anywhere; }
+.event-list .event-title:hover { color: var(--primary); }
+.more-events summary { display: inline-flex; align-items: center; min-height: 44px; margin-top: 8px; cursor: pointer; color: var(--primary); font-weight: 500; }
+.news-foot { margin-top: 32px; display: grid; gap: 8px; }
+.news-foot a { overflow-wrap: anywhere; }
 
 /* ---------- Calculators ---------- */
 .calc-layout { display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 32px; align-items: start; }

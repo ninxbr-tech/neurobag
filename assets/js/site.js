@@ -14,6 +14,16 @@
     return (s || '').toString().toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
   }
 
+  // Ordenação: [data-sort="date"] reordena os [data-item] por data-date
+  // (AAAAMMDDHHMM), do mais novo para o mais antigo. O limite de itens
+  // visíveis ([data-limit]) fica no CSS, que conta a partir do primeiro.
+  document.querySelectorAll('[data-sort="date"]').forEach(function (list) {
+    var items = Array.prototype.slice.call(list.querySelectorAll(':scope > [data-item]'));
+    items.map(function (el, i) { return { el: el, d: el.getAttribute('data-date') || '', i: i }; })
+      .sort(function (a, b) { return a.d < b.d ? 1 : a.d > b.d ? -1 : a.i - b.i; })
+      .forEach(function (x) { list.appendChild(x.el); });
+  });
+
   // Filtros: [data-filter-scope] > input[data-search], button[data-chip], [data-item]
   document.querySelectorAll('[data-filter-scope]').forEach(function (scope) {
     var search = scope.querySelector('[data-search]');

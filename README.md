@@ -7,9 +7,14 @@ O visual segue o [`DESIGN.md`](DESIGN.md) (gerado com `npx getdesign@latest add 
 
 ## Publicar no GitHub Pages
 
-1. No GitHub: **Settings → Pages → Build and deployment → Source: Deploy from a branch**.
-2. Escolha a branch (ex.: `main`) e a pasta `/ (root)`. Salve.
-3. O site ficará em `https://ninxbr-tech.github.io/neurobag/`.
+O site é gerado pelo workflow `.github/workflows/pages.yml`, que também busca as notícias
+das fontes externas antes de cada publicação.
+
+1. No GitHub: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+2. Pronto: cada push no branch padrão publica o site. O workflow também roda sozinho a cada
+   6 horas para atualizar as notícias, e pode ser disparado à mão em
+   **Actions → Publicar site → Run workflow**.
+3. O site fica em `https://ninxbr-tech.github.io/neurobag/`.
 
 ### Domínio próprio (depois)
 
@@ -29,7 +34,8 @@ Tudo é editável direto pelo GitHub (botão ✏️ no arquivo), sem programar:
 | Provas | `_data/provas.yml` | `assets/pdf/provas/` |
 | Livros | `_data/livros.yml` | — |
 | Cultural | `_data/cultural.yml` | — |
-| Notícias | um arquivo por notícia em `_posts/AAAA-MM-DD-titulo.md` | — |
+| Notícias próprias | um arquivo por notícia em `_posts/AAAA-MM-DD-titulo.md` | — |
+| Notícias de fontes externas | `scripts/noticias/fontes.yml` (veja abaixo) | — |
 | Calculadoras | `assets/js/calcs/<área>.js` (um arquivo por área) | — |
 
 Cada arquivo `.yml` tem no topo um comentário explicando os campos. Para um PDF de escala,
@@ -50,6 +56,28 @@ fonte: Nome da fonte
 fonte_url: https://...
 ---
 Texto da notícia em Markdown.
+```
+
+### Notícias de fontes externas (RSS)
+
+A página **Notícias** junta os posts do NeuroBag com itens de periódicos, sociedades,
+portais e agências. O coletor `scripts/noticias/atualizar.py` lê
+`scripts/noticias/fontes.yml`, busca cada fonte (RSS, página HTML ou API) e grava
+`_data/noticias_feed.json`. Esse arquivo é gerado no build e não vai para o repositório.
+
+- Guarda só título, data, fonte, um resumo curto (até 220 caracteres) e o link para o original.
+- Nas fontes de saúde em geral (Agência Brasil, Ministério da Saúde, FDA, EMA, NIH, OMS),
+  entram só os itens com termos de neurologia.
+- Se uma fonte falhar, os itens dela da execução anterior são mantidos. O resumo de cada
+  execução em **Actions** mostra quantos itens vieram de cada fonte.
+- Para acrescentar ou retirar uma fonte, edite `fontes.yml`. Os campos estão explicados
+  no topo do arquivo.
+
+Para testar localmente:
+
+```bash
+pip install -r scripts/noticias/requirements.txt
+python scripts/noticias/atualizar.py
 ```
 
 ### Nova calculadora

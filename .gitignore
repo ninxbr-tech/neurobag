@@ -5,3 +5,8 @@ vendor/
 .bundle/
 node_modules/
 Gemfile.lock
+
+# Gerado pelo coletor de notícias (scripts/noticias/atualizar.py) no build
+_data/noticias_feed.json
+_data/noticias_feed.json.tmp
+__pycache__/

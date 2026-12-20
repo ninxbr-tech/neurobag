@@ -1,0 +1,23 @@
+{%- comment -%}
+  Item da lista de notícias (página /noticias/ e home).
+  Uso: {% include noticia-item.html post=post %}  — post do próprio NeuroBag
+       {% include noticia-item.html item=n %}     — item de _data/noticias_feed.json
+  data-date (AAAAMMDDHHMM) permite que assets/js/site.js ordene a lista.
+{%- endcomment -%}
+{%- if include.post -%}
+{%- assign p = include.post -%}
+{%- capture resumo -%}{{ p.resumo | default: p.excerpt | strip_html | strip_newlines | strip }}{%- endcapture -%}
+<li data-item data-date="{{ p.date | date: '%Y%m%d%H%M' }}" data-cat="Do NeuroBag" data-text="{{ p.title | escape }} {{ resumo | escape }} NeuroBag {{ p.category | escape }}">
+  <p class="meta">{{ p.date | date: "%d/%m/%Y" }} · Do NeuroBag{% if p.category %} · {{ p.category }}{% endif %}</p>
+  <a class="title" href="{{ p.url | relative_url }}">{{ p.title }}</a>
+  {% if resumo != "" %}<p>{{ resumo | truncate: 220 }}</p>{% endif %}
+</li>
+{%- else -%}
+{%- assign n = include.item -%}
+<li data-item data-date="{{ n.data_ordem }}" data-cat="{{ n.grupo }}" data-text="{{ n.titulo | escape }} {{ n.resumo | escape }} {{ n.fonte | escape }} {{ n.grupo }}">
+  <p class="meta">{{ n.data_br }} · {{ n.grupo }}</p>
+  <a class="title" href="{{ n.url | escape }}" target="_blank" rel="noopener">{{ n.titulo | escape }}<span class="ext" aria-hidden="true"> ↗</span><span class="sr-only"> (abre o site da fonte em nova aba)</span></a>
+  {% if n.resumo and n.resumo != "" %}<p>{{ n.resumo | escape }}</p>{% endif %}
+  <p class="source">Fonte: {{ n.fonte | escape }}{% if n.credito %} · {{ n.credito | escape }}{% endif %}</p>
+</li>
+{%- endif -%}

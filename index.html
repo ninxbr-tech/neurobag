@@ -72,13 +72,13 @@ title: NeuroBag — a maleta digital do neurologista
       <h2 class="section-title">Últimas notícias</h2>
       <a class="text-link" href="{{ '/noticias/' | relative_url }}">Todas as notícias</a>
     </div>
-    <ul class="list">
+    {%- comment -%} 5 posts + 5 itens das fontes; site.js ordena por data e o CSS mostra os 5 primeiros {%- endcomment -%}
+    <ul class="list" data-sort="date" data-limit="5">
     {% for post in site.posts limit: 5 %}
-      <li>
-        <p class="meta">{{ post.date | date: "%d/%m/%Y" }}{% if post.category %} · {{ post.category }}{% endif %}</p>
-        <a class="title" href="{{ post.url | relative_url }}">{{ post.title }}</a>
-        <p>{{ post.resumo | default: post.excerpt | strip_html | truncate: 200 }}</p>
-      </li>
+      {% include noticia-item.html post=post %}
+    {% endfor %}
+    {% for n in site.data.noticias_feed.noticias limit: 5 %}
+      {% include noticia-item.html item=n %}
     {% endfor %}
     </ul>
   </div>

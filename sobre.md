@@ -15,6 +15,7 @@ O NeuroBag é um projeto independente que reúne, em um só lugar, recursos úte
 - Escalas e calculadoras são ferramentas de apoio e **não substituem o julgamento clínico**, o exame neurológico completo ou as diretrizes vigentes.
 - Alguns instrumentos são protegidos por direitos autorais; verifique as condições de uso junto aos detentores antes de aplicá-los ou distribuí-los.
 - Os links para livros direcionam para lojas externas, que são responsáveis pelas condições de venda.
+- A página de **Notícias** reúne automaticamente título, data e um resumo curto publicados por periódicos, sociedades, portais e agências de saúde, sempre com link para o original. O conteúdo completo e a responsabilidade por ele são da fonte; o NeuroBag não edita nem endossa esses textos.
 
 ## Contato e sugestões
 

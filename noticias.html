@@ -2,26 +2,78 @@
 layout: page
 title: Notícias
 kicker: Atualização
-lead: Novidades em neurologia — diretrizes, aprovações, estudos e eventos.
+lead: Novidades em neurologia — artigos novos dos principais periódicos, sociedades, agências reguladoras e próximos eventos.
 permalink: /noticias/
 ---
-{% assign cats = site.posts | map: "category" | compact | uniq %}
-<div data-filter-scope>
-  <div class="toolbar">
-    <input class="input input-search" type="search" placeholder="Buscar notícia…" data-search aria-label="Buscar notícia">
-    {% if cats.size > 0 %}<div class="chips" role="group" aria-label="Filtrar por categoria">
-      <button class="chip" data-chip="" aria-pressed="true">Todas</button>
-      {% for c in cats %}<button class="chip" data-chip="{{ c }}" aria-pressed="false">{{ c }}</button>{% endfor %}
-    </div>{% endif %}
+{%- assign feed = site.data.noticias_feed -%}
+{%- assign grupos = "Periódicos|Sociedades|Portais|Brasil|Agências" | split: "|" -%}
+{%- assign eventos = feed.eventos -%}
+{%- assign noticias = feed.noticias -%}
+
+{% if eventos and eventos.size > 0 %}
+<section class="news-events" aria-labelledby="eventos-titulo">
+  <div class="section-head">
+    <h2 class="subhead" id="eventos-titulo">Próximos eventos</h2>
+    <p class="meta">Calendários da ABN e da WFN</p>
   </div>
-  <ul class="list">
-  {% for post in site.posts %}
-    <li data-item data-cat="{{ post.category }}" data-text="{{ post.title }} {{ post.excerpt | strip_html }} {{ post.category }}">
-      <p class="meta">{{ post.date | date: "%d/%m/%Y" }}{% if post.category %} · {{ post.category }}{% endif %}</p>
-      <a class="title" href="{{ post.url | relative_url }}">{{ post.title }}</a>
-      <p>{{ post.resumo | default: post.excerpt | strip_html | truncate: 220 }}</p>
+  <ul class="event-list">
+  {% for ev in eventos limit: 8 %}
+    <li>
+      <span class="tag">{{ ev.quando }}</span>
+      <a class="event-title" href="{{ ev.url | escape }}" target="_blank" rel="noopener">{{ ev.titulo | escape }}<span class="sr-only"> (abre em nova aba)</span></a>
+      <p class="meta">{% if ev.local != "" %}{{ ev.local | escape }} · {% endif %}{{ ev.fonte | escape }}</p>
     </li>
   {% endfor %}
   </ul>
+  {% if eventos.size > 8 %}
+  <details class="more-events">
+    <summary>Ver todos os {{ eventos.size }} eventos</summary>
+    <ul class="event-list">
+    {% for ev in eventos offset: 8 %}
+      <li>
+        <span class="tag">{{ ev.quando }}</span>
+        <a class="event-title" href="{{ ev.url | escape }}" target="_blank" rel="noopener">{{ ev.titulo | escape }}<span class="sr-only"> (abre em nova aba)</span></a>
+        <p class="meta">{% if ev.local != "" %}{{ ev.local | escape }} · {% endif %}{{ ev.fonte | escape }}</p>
+      </li>
+    {% endfor %}
+    </ul>
+  </details>
+  {% endif %}
+</section>
+{% endif %}
+
+<div data-filter-scope>
+  <div class="toolbar">
+    <input class="input input-search" type="search" placeholder="Buscar por título, assunto ou fonte…" data-search aria-label="Buscar notícia">
+    <div class="chips" role="group" aria-label="Filtrar por origem">
+      <button class="chip" data-chip="" aria-pressed="true">Todas</button>
+      {% if site.posts.size > 0 %}<button class="chip" data-chip="Do NeuroBag" aria-pressed="false">Do NeuroBag</button>{% endif %}
+      {% if noticias %}{% for g in grupos %}{% assign qtd = noticias | where: "grupo", g | size %}{% if qtd > 0 %}
+      <button class="chip" data-chip="{{ g }}" aria-pressed="false">{{ g }}</button>{% endif %}{% endfor %}{% endif %}
+    </div>
+  </div>
+
+  <ul class="list" data-sort="date">
+  {% for post in site.posts %}
+    {% include noticia-item.html post=post %}
+  {% endfor %}
+  {% for n in noticias %}
+    {% include noticia-item.html item=n %}
+  {% endfor %}
+  </ul>
   <p class="empty" data-empty hidden>Nenhuma notícia encontrada.</p>
+</div>
+
+<div class="news-foot">
+  {% if feed.gerado_em_br %}
+  <p class="meta">Fontes externas atualizadas em {{ feed.gerado_em_br }} (horário de Brasília). A lista é renovada automaticamente a cada 6 horas.</p>
+  {% else %}
+  <p class="meta">As notícias das fontes externas são renovadas automaticamente a cada 6 horas.</p>
+  {% endif %}
+  {% if feed.fontes %}
+  <p class="meta">Fontes consultadas:
+    {% for f in feed.fontes %}<a href="{{ f.site | escape }}" target="_blank" rel="noopener">{{ f.nome | escape }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}.
+  </p>
+  {% endif %}
+  <p class="meta">Itens externos mostram só título, data e um resumo curto publicados pela fonte; o conteúdo completo e a responsabilidade por ele são da fonte original. Notícias de saúde em geral passam por um filtro de termos de neurologia.</p>
 </div>
