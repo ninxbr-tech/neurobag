@@ -7741,3 +7741,502 @@
   resumo: "Estudo piloto randomizado na Itália com 77 pessoas com AIDS e neurotoxoplasmose: sulfametoxazol-trimetoprima teve eficácia clínica semelhante à de pirimetamina-sulfadiazina, mais resposta radiológica completa e menos reações adversas."
   avaliacao_pdf:
 
+
+# ----------------------------------------------------------------------
+# TRANSTORNO FUNCIONAL — ensaios clínicos e estudos de referência por subtema
+# ----------------------------------------------------------------------
+- titulo: "Who is referred to neurology clinics?--the diagnoses made in 3781 new patients"
+  autores: "Stone J et al."
+  revista: Clin Neurol Neurosurg
+  ano: 2010
+  doi: 10.1016/j.clineuro.2010.05.011
+  pubmed: 20646830
+  tema: Transtorno funcional
+  subtema: "Epidemiologia, erro diagnóstico e prognóstico"
+  resumo: "Coorte prospectiva com 3.781 novos pacientes (91% dos elegíveis) em todos os centros neurológicos do NHS na Escócia. Os diagnósticos mais comuns foram cefaleia (19%), sintomas funcionais e psicológicos (16%) e epilepsia (14%). Mostra que o transtorno funcional está entre os motivos mais frequentes de encaminhamento à neurologia e deve orientar serviços, ensino e pesquisa."
+  avaliacao_pdf:
+
+- titulo: "Symptoms 'unexplained by organic disease' in 1144 new neurology out-patients: how often does the diagnosis change at follow-up?"
+  autores: "Stone J et al."
+  revista: Brain
+  ano: 2009
+  doi: 10.1093/brain/awp220
+  pubmed: 19737842
+  tema: Transtorno funcional
+  subtema: "Epidemiologia, erro diagnóstico e prognóstico"
+  resumo: "Coorte prospectiva do Scottish Neurological Symptoms Study: cerca de um terço dos novos pacientes ambulatoriais tinha sintomas avaliados pelo neurologista como pouco ou nada explicados por doença orgânica. Em 18 meses, apenas 4 de 1.030 (0,4%) receberam um diagnóstico orgânico inesperado que explicasse os sintomas iniciais. Os autores propõem uma classificação dos tipos de revisão diagnóstica."
+  avaliacao_pdf:
+
+- titulo: "Systematic review of misdiagnosis of conversion symptoms and \"hysteria\""
+  autores: "Stone J et al."
+  revista: BMJ
+  ano: 2005
+  doi: 10.1136/bmj.38628.466898.55
+  pubmed: 16223792
+  tema: Transtorno funcional
+  subtema: "Epidemiologia, erro diagnóstico e prognóstico"
+  resumo: "Revisão sistemática e metanálise de 27 estudos (1.466 pacientes, seguimento mediano de 5 anos) sobre o erro diagnóstico em sintomas motores e sensitivos sem explicação por doença. A taxa caiu de 29% nos estudos da década de 1950 para cerca de 4% desde 1970, provavelmente por melhora na qualidade dos estudos. Desfaz o mito de que o diagnóstico de transtorno funcional costuma estar errado."
+  avaliacao_pdf:
+
+- titulo: "The 12 year prognosis of unilateral functional weakness and sensory disturbance"
+  autores: "Stone J et al."
+  revista: J Neurol Neurosurg Psychiatry
+  ano: 2003
+  doi: 10.1136/jnnp.74.5.591
+  pubmed: 12700300
+  tema: Transtorno funcional
+  subtema: "Epidemiologia, erro diagnóstico e prognóstico"
+  resumo: "Coorte de 60 pacientes internados em Edimburgo com fraqueza ou alteração sensitiva funcional unilateral, seguidos em mediana por 12,5 anos: 83% dos que responderam ainda tinham sintomas, a maioria com limitação física e sofrimento, e 29% se aposentaram por motivo médico. Só um paciente desenvolveu doença neurológica que explicasse o quadro inicial; sintomas sensitivos tiveram melhor evolução que fraqueza."
+  avaliacao_pdf:
+
+- titulo: "The prognosis of functional (psychogenic) motor symptoms"
+  autores: "Gelauff J et al."
+  revista: J Neurol Neurosurg Psychiatry
+  ano: 2014
+  doi: 10.1136/jnnp-2013-305321
+  pubmed: 24029543
+  tema: Transtorno funcional
+  subtema: "Epidemiologia, erro diagnóstico e prognóstico"
+  resumo: "Revisão sistemática de 24 estudos sobre o prognóstico dos sintomas motores funcionais (fraqueza e distúrbios do movimento), com seguimento médio ponderado de 7,4 anos: em média 39% estavam iguais ou piores. Sintomas de curta duração, diagnóstico precoce e satisfação com o cuidado associaram-se a melhor desfecho; diagnóstico tardio e transtorno de personalidade, a pior. Os autores consideram o prognóstico em geral desfavorável."
+  avaliacao_pdf:
+
+- titulo: "Neurology out-patients with symptoms unexplained by disease: illness beliefs and financial benefits predict 1-year outcome"
+  autores: "Sharpe M et al."
+  revista: Psychol Med
+  ano: 2010
+  doi: 10.1017/S0033291709990717
+  pubmed: 19627646
+  tema: Transtorno funcional
+  subtema: "Epidemiologia, erro diagnóstico e prognóstico"
+  resumo: "Na coorte escocesa de pacientes com sintomas pouco ou nada explicados por doença, dois terços tiveram desfecho ruim em 1 ano. Os preditores independentes mais fortes foram crenças do paciente (expectativa de não melhorar, não atribuir os sintomas a fatores psicológicos) e o recebimento de benefícios financeiros ligados à doença, mais úteis que o número de sintomas, a incapacidade e o sofrimento."
+  avaliacao_pdf:
+
+- titulo: "Outcome in psychogenic nonepileptic seizures: 1 to 10-year follow-up in 164 patients"
+  autores: "Reuber M et al."
+  revista: Ann Neurol
+  ano: 2003
+  doi: 10.1002/ana.3000
+  pubmed: 12601698
+  tema: Transtorno funcional
+  subtema: "Epidemiologia, erro diagnóstico e prognóstico"
+  resumo: "Coorte de 164 adultos com crises não epilépticas psicogênicas avaliados em média 4,1 anos após o diagnóstico: 71% continuavam com crises e 56% dependiam de auxílio previdenciário. Melhor desfecho associou-se a maior escolaridade, início e diagnóstico mais precoces, crises menos dramáticas, menos queixas somatoformes e menos dissociação. Os traços de personalidade podem orientar os objetivos da psicoterapia."
+  avaliacao_pdf:
+
+- titulo: "Mortality in patients with psychogenic nonepileptic seizures"
+  autores: "Nightscales R et al."
+  revista: Neurology
+  ano: 2020
+  doi: 10.1212/WNL.0000000000009855
+  pubmed: 32690794
+  tema: Transtorno funcional
+  subtema: "Epidemiologia, erro diagnóstico e prognóstico"
+  resumo: "Coorte retrospectiva de 5.508 pacientes submetidos a vídeo-EEG em três hospitais de Melbourne: os 674 com crises não epilépticas psicogênicas tiveram razão de mortalidade padronizada de 2,5, e de 8 abaixo dos 30 anos, sem diferença significativa em relação à epilepsia. Causas externas responderam por 18% das mortes (suicídio em 20% dos óbitos abaixo de 50 anos), e 'epilepsia' constava como causa em 24%."
+  avaliacao_pdf:
+
+- titulo: "Assessment of Emergency Department and Inpatient Use and Costs in Adult and Pediatric Functional Neurological Disorders"
+  autores: "Stephen CD et al."
+  revista: JAMA Neurol
+  ano: 2021
+  doi: 10.1001/jamaneurol.2020.3753
+  pubmed: 33104173
+  tema: Transtorno funcional
+  subtema: "Epidemiologia, erro diagnóstico e prognóstico"
+  resumo: "Avaliação econômica com bases de dados americanas (HCUP): em 2017, as avaliações de emergência por transtorno funcional resultaram em internação com mais frequência que outras doenças neurológicas, com mais exames e pouco acesso a fisioterapia, terapia ocupacional, fonoaudiologia e psiquiatria. Os custos anuais de internação de adultos (cerca de US$ 1,07 bilhão) se aproximaram dos da doença do corno anterior."
+  avaliacao_pdf:
+
+- titulo: "The value of 'positive' clinical signs for weakness, sensory and gait disorders in conversion disorder"
+  autores: "Daum C et al."
+  revista: J Neurol Neurosurg Psychiatry
+  ano: 2014
+  doi: 10.1136/jnnp-2012-304607
+  pubmed: 23467417
+  tema: Transtorno funcional
+  subtema: "Diagnóstico: sinais positivos e critérios"
+  resumo: "Revisão sistemática de 11 estudos controlados sobre 14 sinais positivos de transtorno funcional (7 motores, 5 sensitivos, 2 de marcha): sensibilidade baixa e variável (8–100%), mas especificidade alta (92–100%). Os estudos eram de classe III, poucos cegos e sem dados de confiabilidade entre examinadores. Embasa o diagnóstico positivo, e não apenas por exclusão."
+  avaliacao_pdf:
+
+- titulo: "Interobserver agreement and validity of bedside 'positive signs' for functional weakness, sensory and gait disorders in conversion disorder"
+  autores: "Daum C et al."
+  revista: J Neurol Neurosurg Psychiatry
+  ano: 2015
+  doi: 10.1136/jnnp-2013-307381
+  pubmed: 24994927
+  tema: Transtorno funcional
+  subtema: "Diagnóstico: sinais positivos e critérios"
+  resumo: "Exames neurológicos filmados de 20 pacientes com transtorno conversivo e 20 controles com doença orgânica, avaliados por neurologistas cegos: um escore de 4 ou mais em 14 na escala sensitivo-motora teve especificidade de 100% e sensibilidade de 95%. Seis sinais foram altamente específicos e com concordância boa a excelente entre examinadores ('sinais altamente confiáveis'); outros devem ser usados com cautela."
+  avaliacao_pdf:
+
+- titulo: "Does the primary literature provide support for clinical signs used to distinguish psychogenic nonepileptic seizures from epileptic seizures?"
+  autores: "Avbersek A et al."
+  revista: J Neurol Neurosurg Psychiatry
+  ano: 2010
+  doi: 10.1136/jnnp.2009.197996
+  pubmed: 20581136
+  tema: Transtorno funcional
+  subtema: "Diagnóstico: sinais positivos e critérios"
+  resumo: "Revisão sistemática de 34 estudos com vídeo-EEG: há boa evidência de que duração longa, início em sono aparente com EEG de vigília, curso flutuante, movimentos assíncronos, movimento pélvico, movimento lateral de cabeça ou corpo, olhos fechados, choro ictal, memória do evento e ausência de confusão pós-ictal distinguem crises não epilépticas de epilépticas. A respiração estertorosa pós-ictal indica crise tônico-clônica. Nenhum sinal isolado deve definir o diagnóstico."
+  avaliacao_pdf:
+
+- titulo: "Can semiology predict psychogenic nonepileptic seizures? A prospective study"
+  autores: "Syed TU et al."
+  revista: Ann Neurol
+  ano: 2011
+  doi: 10.1002/ana.22345
+  pubmed: 21437930
+  tema: Transtorno funcional
+  subtema: "Diagnóstico: sinais positivos e critérios"
+  resumo: "Estudo prospectivo com 120 crises (36 não epilépticas, 84 epilépticas) em 35 pacientes: dos 45 sinais avaliados em vídeo, só 3 indicaram crise não epiléptica (consciência preservada, tremular das pálpebras, intensificação ou alívio por terceiros) e 3 indicaram crise epiléptica (início abrupto, abertura dos olhos, confusão ou sono pós-ictal). O relato das testemunhas sobre esses sinais não foi melhor que o acaso, o que reforça o valor do vídeo-EEG."
+  avaliacao_pdf:
+
+- titulo: "Minimum requirements for the diagnosis of psychogenic nonepileptic seizures"
+  autores: "LaFrance WC et al."
+  revista: Epilepsia
+  ano: 2013
+  doi: 10.1111/epi.12356
+  pubmed: 24111933
+  tema: Transtorno funcional
+  subtema: "Diagnóstico: sinais positivos e critérios"
+  resumo: "Consenso internacional da ILAE: como o vídeo-EEG não está disponível em toda parte nem para todos os pacientes, propõe uma abordagem em etapas com níveis de certeza diagnóstica (possível, provável, clinicamente estabelecida e documentada) conforme a história, a testemunha ou o vídeo do evento e os exames disponíveis, com o vídeo-EEG como padrão-ouro."
+  avaliacao_pdf:
+
+- titulo: "Validation of \"laboratory-supported\" criteria for functional (psychogenic) tremor"
+  autores: "Schwingenschuh P et al."
+  revista: Mov Disord
+  ano: 2016
+  doi: 10.1002/mds.26525
+  pubmed: 26879346
+  tema: Transtorno funcional
+  subtema: "Diagnóstico: sinais positivos e critérios"
+  resumo: "Estudo prospectivo com 38 pacientes com tremor funcional e 73 com tremor orgânico: uma bateria de testes eletrofisiológicos (registro em repouso, postura com e sem carga, tarefas de batida em 1, 3 e 5 Hz e movimentos balísticos), com ponto de corte de 3 em 10 pontos, teve sensibilidade de 89,5% e especificidade de 95,9%, com boa confiabilidade. Base dos critérios de tremor funcional 'apoiado por laboratório'."
+  avaliacao_pdf:
+
+- titulo: "The syndrome of fixed dystonia"
+  autores: "Schrag A et al."
+  revista: Brain
+  ano: 2004
+  doi: 10.1093/brain/awh262
+  pubmed: 15342362
+  tema: Transtorno funcional
+  subtema: "Diagnóstico: sinais positivos e critérios"
+  resumo: "Série de 103 pacientes com distonia fixa (41 avaliados prospectivamente): predomínio feminino, início jovem, lesão periférica prévia em 63% e remissão em minoria após 3,3 anos. Dor era comum e 20% preenchiam critérios de síndrome complexa de dor regional; nenhum dos testados tinha mutação DYT1. 37% preenchiam critérios de distonia psicogênica documentada ou clinicamente estabelecida e 29% de transtorno de somatização, enquanto parte dos pacientes não tinha evidência de causa psicogênica nem explicação alternativa."
+  avaliacao_pdf:
+
+- titulo: "Diagnostic criteria for persistent postural-perceptual dizziness (PPPD): Consensus document of the committee for the Classification of Vestibular Disorders of the Bárány Society"
+  autores: "Staab JP et al."
+  revista: J Vestib Res
+  ano: 2017
+  doi: 10.3233/VES-170622
+  pubmed: 29036855
+  tema: Transtorno funcional
+  subtema: "Diagnóstico: sinais positivos e critérios"
+  resumo: "Documento de consenso da Sociedade Bárány que define a tontura postural-perceptual persistente (PPPD): tontura, instabilidade ou vertigem não rotatória na maioria dos dias por 3 meses ou mais, piorada pela postura ereta, pelo movimento e por estímulos visuais complexos. Pode ser desencadeada por doenças vestibulares, outras doenças ou sofrimento psicológico e coexistir com elas."
+  avaliacao_pdf:
+
+- titulo: "Functional cognitive disorders"
+  autores: "McWhirter L et al."
+  revista: Lancet Psychiatry
+  ano: 2020
+  doi: 10.1016/S2215-0366(19)30405-5
+  pubmed: 31732482
+  tema: Transtorno funcional
+  subtema: "Diagnóstico: sinais positivos e critérios"
+  resumo: "Revisão sistemática sobre transtornos cognitivos funcionais: cerca de um quarto dos pacientes atendidos em clínicas de memória recebe diagnósticos compatíveis. Associam-se a sintomas afetivos, autoavaliação negativa, percepções negativas da doença, trajetória não progressiva e diferenças de linguagem e comportamento na consulta. Há risco de dano iatrogênico por erro diagnóstico ou previsão errada de declínio."
+  avaliacao_pdf:
+
+- titulo: "Clinical signs in functional cognitive disorders"
+  autores: "Cabreira V et al."
+  revista: J Psychosom Res
+  ano: 2023
+  doi: 10.1016/j.jpsychores.2023.111447
+  pubmed: 37567095
+  tema: Transtorno funcional
+  subtema: "Diagnóstico: sinais positivos e critérios"
+  resumo: "Revisão sistemática e metanálise de 30 estudos (8.602 pacientes) sobre sinais clínicos no transtorno cognitivo funcional: os pacientes eram mais jovens, mais escolarizados, com início abrupto e mais ansiedade, depressão e distúrbio do sono. Comparecer sozinho à consulta e trazer lista escrita de queixas aumentaram as chances do diagnóstico; respostas longas e exemplos detalhados de falhas de memória também ajudaram a distinguir da neurodegeneração."
+  avaliacao_pdf:
+
+- titulo: "The involuntary nature of conversion disorder"
+  autores: "Voon V et al."
+  revista: Neurology
+  ano: 2010
+  doi: 10.1212/WNL.0b013e3181ca00e9
+  pubmed: 20083798
+  tema: Transtorno funcional
+  subtema: "Mecanismos e modelos conceituais"
+  resumo: "Estudo de RM funcional em 8 pacientes que comparou o tremor conversivo com o tremor imitado voluntariamente: o tremor conversivo mostrou hipoatividade da junção temporoparietal direita e menor conectividade dela com áreas sensório-motoras e límbicas. Os autores propõem que falta um sinal de predição sensorial adequado, levando à percepção de que o movimento não é autogerado."
+  avaliacao_pdf:
+
+- titulo: "A Bayesian account of 'hysteria'"
+  autores: "Edwards MJ et al."
+  revista: Brain
+  ano: 2012
+  doi: 10.1093/brain/aws129
+  pubmed: 22641838
+  tema: Transtorno funcional
+  subtema: "Mecanismos e modelos conceituais"
+  resumo: "Artigo conceitual que explica os sintomas motores e sensitivos funcionais por inferência bayesiana hierárquica: crenças prévias mantidas com certeza excessiva, moduladas por atenção focada no corpo, expectativas, experiências físicas e emocionais e crenças sobre a doença, geram percepções ou movimentos experimentados como involuntários."
+  avaliacao_pdf:
+
+- titulo: "Neural correlates of recall of life events in conversion disorder"
+  autores: "Aybek S et al."
+  revista: JAMA Psychiatry
+  ano: 2014
+  doi: 10.1001/jamapsychiatry.2013.2842
+  pubmed: 24258270
+  tema: Transtorno funcional
+  subtema: "Mecanismos e modelos conceituais"
+  resumo: "Estudo de RM funcional em pacientes com transtorno conversivo motor e controles: ao lembrar eventos de vida considerados ligados ao início dos sintomas, os pacientes ativaram mais o córtex pré-frontal dorsolateral esquerdo e menos o hipocampo, além de mais área motora suplementar e junção temporoparietal, com maior conectividade entre amígdala e áreas motoras. Apoia a ideia de que o processamento de eventos adversos se associa aos sintomas físicos."
+  avaliacao_pdf:
+
+- titulo: "Stressful life events and maltreatment in conversion (functional neurological) disorder: systematic review and meta-analysis of case-control studies"
+  autores: "Ludwig L et al."
+  revista: Lancet Psychiatry
+  ano: 2018
+  doi: 10.1016/S2215-0366(18)30051-8
+  pubmed: 29526521
+  tema: Transtorno funcional
+  subtema: "Mecanismos e modelos conceituais"
+  resumo: "Revisão sistemática e metanálise de 34 estudos caso-controle (1.405 pacientes): eventos estressores e maus-tratos foram mais frequentes no transtorno funcional que em controles, sobretudo negligência emocional na infância (OR 5,6), mais que abuso sexual (OR 3,3) ou físico (OR 3,9). Muitos pacientes não relatam nenhum estressor, o que apoia a retirada desse requisito no DSM-5."
+  avaliacao_pdf:
+
+- titulo: "Current Concepts in Diagnosis and Treatment of Functional Neurological Disorders"
+  autores: "Espay AJ et al."
+  revista: JAMA Neurol
+  ano: 2018
+  doi: 10.1001/jamaneurol.2018.1264
+  pubmed: 29868890
+  tema: Transtorno funcional
+  subtema: "Mecanismos e modelos conceituais"
+  resumo: "Revisão de especialistas: o DSM-5 trocou o termo 'psicogênico' por 'funcional' e retirou a exigência de estressor psicológico, permitindo o diagnóstico positivo por sinais clínicos específicos. Discute eventos sensibilizadores (trauma físico, doença), expectativas e atenção focada no corpo, hipoativação da área motora suplementar e evidências promissoras, ainda limitadas, de reabilitação física e intervenções psicológicas."
+  avaliacao_pdf:
+
+- titulo: "Functional neurological disorder: new subtypes and shared mechanisms"
+  autores: "Hallett M et al."
+  revista: Lancet Neurol
+  ano: 2022
+  doi: 10.1016/S1474-4422(21)00422-1
+  pubmed: 35430029
+  tema: Transtorno funcional
+  subtema: "Mecanismos e modelos conceituais"
+  resumo: "Revisão que agrupa crises funcionais, distúrbios do movimento funcionais, PPPD e transtorno cognitivo funcional como variantes de um mesmo transtorno na interface entre neurologia e psiquiatria. O diagnóstico positivo baseia-se na variabilidade dos sinais; os mecanismos incluem hiperatividade límbica, modelo interno de sintomas por codificação preditiva e disfunção das redes ligadas à sensação de voluntariedade. Defende tratamento multidisciplinar individualizado."
+  avaliacao_pdf:
+
+- titulo: "Acceptability and effectiveness of a strategy for the communication of the diagnosis of psychogenic nonepileptic seizures"
+  autores: "Hall-Patch L et al."
+  revista: Epilepsia
+  ano: 2010
+  doi: 10.1111/j.1528-1167.2009.02099.x
+  pubmed: 19453708
+  tema: Transtorno funcional
+  subtema: "Comunicação do diagnóstico e autoajuda"
+  resumo: "Estudo de braço único em que 10 neurologistas comunicaram o diagnóstico a 50 pacientes com crises não epilépticas recém-diagnosticadas usando um procedimento padronizado com folheto: 94% acharam o folheto fácil de entender, só 4% sentiram raiva e 86% reconheceram a contribuição de fatores psicológicos. Em 3 meses, 14% estavam sem crises e 63% relataram redução de mais de 50%."
+  avaliacao_pdf:
+
+- titulo: "Guided self-help for functional (psychogenic) symptoms"
+  autores: "Sharpe M et al."
+  revista: Neurology
+  ano: 2011
+  doi: 10.1212/WNL.0b013e318228c0c7
+  pubmed: 21795652
+  tema: Transtorno funcional
+  subtema: "Comunicação do diagnóstico e autoajuda"
+  resumo: "Ensaio com 127 pacientes ambulatoriais de neurologia com sintomas pouco ou nada explicados por doença: autoajuda guiada baseada em TCC (manual e 4 sessões de meia hora) somada ao cuidado usual melhorou a saúde autorreferida em 3 meses (OR 2,36; NNT 8). Em 6 meses, o efeito na escala global não foi mais significativo, mas persistiu na melhora dos sintomas e da função física."
+  avaliacao_pdf:
+
+- titulo: "Physiotherapy for functional motor disorders: a consensus recommendation"
+  autores: "Nielsen G et al."
+  revista: J Neurol Neurosurg Psychiatry
+  ano: 2015
+  doi: 10.1136/jnnp-2014-309255
+  pubmed: 25433033
+  tema: Transtorno funcional
+  subtema: "Fisioterapia e reabilitação"
+  resumo: "Recomendações de consenso de fisioterapeutas, neurologistas e neuropsiquiatras: a fisioterapia no transtorno motor funcional deve partir de um modelo biopsicossocial e abordar crenças sobre a doença, atenção autodirigida e padrões de movimento habituais anormais, com educação, retreinamento motor e estratégias de autogestão num contexto positivo e sem julgamento. Traz exemplos de técnicas por sintoma."
+  avaliacao_pdf:
+
+- titulo: "Randomised feasibility study of physiotherapy for patients with functional motor symptoms"
+  autores: "Nielsen G et al."
+  revista: J Neurol Neurosurg Psychiatry
+  ano: 2017
+  doi: 10.1136/jnnp-2016-314408
+  pubmed: 27694498
+  tema: Transtorno funcional
+  subtema: "Fisioterapia e reabilitação"
+  resumo: "Estudo randomizado de viabilidade em Londres com 60 pacientes com sintomas motores funcionais: a fisioterapia específica foi bem aceita e sem eventos adversos. Em 6 meses, 72% do grupo intervenção vs 18% do controle relataram melhora, com efeito moderado a grande em vários desfechos (diferença ajustada de 19,8 pontos na função física do SF-36). Definiu a função física do SF-36 como desfecho primário para um ensaio maior."
+  avaliacao_pdf:
+
+- titulo: "Specialist physiotherapy for functional motor disorder in England and Scotland (Physio4FMD)"
+  autores: "Nielsen G et al."
+  revista: Lancet Neurol
+  ano: 2024
+  doi: 10.1016/S1474-4422(24)00135-2
+  pubmed: 38768621
+  tema: Transtorno funcional
+  subtema: "Fisioterapia e reabilitação"
+  resumo: "Ensaio pragmático de fase 3 em 11 hospitais da Inglaterra e da Escócia com 355 adultos com transtorno motor funcional: a fisioterapia especializada (9 sessões) não melhorou a função física do SF-36 em 12 meses em relação à fisioterapia neurológica comunitária usual (diferença 3,5; p = 0,23). Mais pacientes do grupo especializado relataram melhora dos sintomas motores e da saúde mental; a pandemia de COVID-19 excluiu 89 participantes da análise primária."
+  avaliacao_pdf:
+
+- titulo: "Psychogenic gait disorder: a randomized controlled trial of physical rehabilitation with one-year follow-up"
+  autores: "Jordbru AA et al."
+  revista: J Rehabil Med
+  ano: 2014
+  doi: 10.2340/16501977-1246
+  pubmed: 24248149
+  tema: Transtorno funcional
+  subtema: "Fisioterapia e reabilitação"
+  resumo: "Ensaio com 60 pacientes com distúrbio de marcha psicogênico randomizados para reabilitação física em internação imediata ou após 4 semanas: o tratamento melhorou a independência funcional (8,4 pontos na MIF) e a mobilidade, com ganhos mantidos em 1 mês e 1 ano. A reabilitação seguiu um modelo cognitivo-comportamental, reforçando a marcha normal e oferecendo explicação alternativa dos sintomas."
+  avaliacao_pdf:
+
+- titulo: "Functional movement disorders: successful treatment with a physical therapy rehabilitation protocol"
+  autores: "Czarnecki K et al."
+  revista: Parkinsonism Relat Disord
+  ano: 2012
+  doi: 10.1016/j.parkreldis.2011.10.011
+  pubmed: 22113131
+  tema: Transtorno funcional
+  subtema: "Fisioterapia e reabilitação"
+  resumo: "Coorte histórica da Mayo Clinic com 60 pacientes com distúrbio do movimento funcional crônico tratados por um protocolo de 1 semana de fisioterapia e terapia ocupacional intensivas, comparados a 60 controles com tratamento usual: cerca de 70% melhoraram muito ou entraram em remissão no curto prazo, e em 25 meses 60% vs 22% dos controles relataram melhora acentuada. Os autores pedem ensaio controlado prospectivo."
+  avaliacao_pdf:
+
+- titulo: "Motor Retraining (MoRe) for Functional Movement Disorders: Outcomes From a 1-Week Multidisciplinary Rehabilitation Program"
+  autores: "Jacob AE et al."
+  revista: PM R
+  ano: 2018
+  doi: 10.1016/j.pmrj.2018.05.011
+  pubmed: 29783067
+  tema: Transtorno funcional
+  subtema: "Fisioterapia e reabilitação"
+  resumo: "Estudo de braço único com 32 pacientes com distúrbio do movimento funcional submetidos a programa multidisciplinar de reabilitação em internação de 1 semana: 86,7% relataram melhora na alta e 69,2% mantinham a melhora em 6 meses; a escala PMDRS melhorou 59%. Duração longa dos sintomas, abuso prévio e comorbidade psiquiátrica não predisseram pior resposta."
+  avaliacao_pdf:
+
+- titulo: "Combined Physiotherapy and Cognitive Behavioral Therapy for Functional Movement Disorders"
+  autores: "Macías-García D et al."
+  revista: JAMA Neurol
+  ano: 2024
+  doi: 10.1001/jamaneurol.2024.2393
+  pubmed: 39102249
+  tema: Transtorno funcional
+  subtema: "Fisioterapia e reabilitação"
+  resumo: "Ensaio randomizado em centro de referência de Sevilha, na Espanha, com 40 pacientes com transtorno motor funcional: fisioterapia combinada com TCC melhorou o componente físico do SF-36 em 5 meses (diferença de 5,6 pontos), mas não em 3 meses nem no componente mental. Em 5 meses, 47% vs 16% relataram melhora da saúde. Amostra pequena; os autores pedem estudos de custo-efetividade."
+  avaliacao_pdf:
+
+- titulo: "Cognitive-behavioral therapy for psychogenic nonepileptic seizures"
+  autores: "Goldstein LH et al."
+  revista: Neurology
+  ano: 2010
+  doi: 10.1212/WNL.0b013e3181e39658
+  pubmed: 20548043
+  tema: Transtorno funcional
+  subtema: "Psicoterapia"
+  resumo: "Piloto randomizado com 66 pacientes com crises não epilépticas psicogênicas: TCC somada ao cuidado médico padrão reduziu a frequência das crises ao fim do tratamento mais que o cuidado padrão isolado, com tendência a mais pacientes livres de crises por 3 meses no seguimento de 6 meses. Humor e emprego não mudaram."
+  avaliacao_pdf:
+
+- titulo: "Cognitive behavioural therapy for adults with dissociative seizures (CODES)"
+  autores: "Goldstein LH et al."
+  revista: Lancet Psychiatry
+  ano: 2020
+  doi: 10.1016/S2215-0366(20)30128-0
+  pubmed: 32445688
+  tema: Transtorno funcional
+  subtema: "Psicoterapia"
+  resumo: "Ensaio pragmático multicêntrico no Reino Unido com 368 adultos com crises dissociativas: TCC somada ao cuidado médico padronizado não reduziu a frequência mensal das crises em 12 meses (mediana 4 vs 7; IRR 0,78; p = 0,14). Vários desfechos secundários favoreceram a TCC (crises menos incômodas, período mais longo sem crises, melhor qualidade de vida e funcionamento psicossocial), mas sem correção para comparações múltiplas."
+  avaliacao_pdf:
+
+- titulo: "Multicenter pilot treatment trial for psychogenic nonepileptic seizures"
+  autores: "LaFrance WC et al."
+  revista: JAMA Psychiatry
+  ano: 2014
+  doi: 10.1001/jamapsychiatry.2014.817
+  pubmed: 24989152
+  tema: Transtorno funcional
+  subtema: "Psicoterapia"
+  resumo: "Piloto randomizado multicêntrico com crises não epilépticas psicogênicas confirmadas por vídeo-EEG e quatro braços por 16 semanas: TCC informada (CBT-ip) reduziu as crises em 51% e melhorou depressão, ansiedade, qualidade de vida e funcionamento; a combinação com sertralina reduziu em 59%. Sertralina isolada e tratamento usual não reduziram significativamente as crises. As análises foram dentro de cada grupo."
+  avaliacao_pdf:
+
+- titulo: "Single-blind clinical trial of psychotherapy for treatment of psychogenic movement disorders"
+  autores: "Hinson VK et al."
+  revista: Parkinsonism Relat Disord
+  ano: 2006
+  doi: 10.1016/j.parkreldis.2005.10.006
+  pubmed: 16364676
+  tema: Transtorno funcional
+  subtema: "Psicoterapia"
+  resumo: "Estudo de braço único com 10 pacientes com distúrbio do movimento psicogênico tratados com psicoterapia psicodinâmica e medicação psiquiátrica adjuvante: houve melhora da escala PMDRS avaliada às cegas, da função, da depressão, da ansiedade e do funcionamento global. Estudo pequeno e sem grupo controle."
+  avaliacao_pdf:
+
+- titulo: "Immediate vs. delayed treatment of psychogenic movement disorders with short term psychodynamic psychotherapy: randomized clinical trial"
+  autores: "Kompoliti K et al."
+  revista: Parkinsonism Relat Disord
+  ano: 2014
+  doi: 10.1016/j.parkreldis.2013.09.018
+  pubmed: 24120952
+  tema: Transtorno funcional
+  subtema: "Psicoterapia"
+  resumo: "Ensaio com 15 pacientes com distúrbio do movimento psicogênico randomizados para psicoterapia psicodinâmica breve imediata ou após 3 meses de acompanhamento neurológico: em 6 meses, o distúrbio do movimento, a depressão e a ansiedade melhoraram, mas o tempo foi o fator determinante, sem efeito específico da psicoterapia em relação ao acompanhamento neurológico."
+  avaliacao_pdf:
+
+- titulo: "Efficacy of brief interdisciplinary psychotherapeutic intervention for motor conversion disorder and nonepileptic attacks"
+  autores: "Hubschmid M et al."
+  revista: Gen Hosp Psychiatry
+  ano: 2015
+  doi: 10.1016/j.genhosppsych.2015.05.007
+  pubmed: 26099544
+  tema: Transtorno funcional
+  subtema: "Psicoterapia"
+  resumo: "Ensaio randomizado com 23 pacientes com transtorno conversivo motor grave ou crises não epilépticas recém-diagnosticadas: 4 a 6 sessões com psiquiatra de interconsulta, incluindo consultas conjuntas com o neurologista, melhoraram os sintomas físicos e psicológicos e reduziram novas internações em 12 meses, em comparação ao cuidado padrão."
+  avaliacao_pdf:
+
+- titulo: "Systematic review of psychotherapy for adults with functional neurological disorder"
+  autores: "Gutkin M et al."
+  revista: J Neurol Neurosurg Psychiatry
+  ano: 2020
+  doi: 10.1136/jnnp-2019-321926
+  pubmed: 33154184
+  tema: Transtorno funcional
+  subtema: "Psicoterapia"
+  resumo: "Revisão sistemática de 19 estudos de psicoterapia individual ambulatorial em adultos com transtorno funcional (12 de TCC, 7 de terapia psicodinâmica; 8 randomizados): efeitos em geral moderados em sintomas físicos, saúde mental, função e uso de serviços, semelhantes entre as duas abordagens. Faltam ensaios controlados de terapia psicodinâmica e seguimento longo nos de TCC."
+  avaliacao_pdf:
+
+- titulo: "Pilot pharmacologic randomized controlled trial for psychogenic nonepileptic seizures"
+  autores: "LaFrance WC et al."
+  revista: Neurology
+  ano: 2010
+  doi: 10.1212/WNL.0b013e3181f4d5a9
+  pubmed: 20739647
+  tema: Transtorno funcional
+  subtema: "Fármacos, neuromodulação e hipnose"
+  resumo: "Piloto randomizado com 38 pacientes com crises não epilépticas confirmadas por vídeo-EEG tratados com sertralina ou placebo por 12 semanas: as crises caíram 45% em relação ao início com sertralina e aumentaram 8% com placebo, sem diferença entre os grupos nas escalas secundárias. Estudo de viabilidade para ensaios maiores."
+  avaliacao_pdf:
+
+- titulo: "Repetitive transcranial magnetic stimulation for functional tremor"
+  autores: "Taib S et al."
+  revista: Mov Disord
+  ano: 2019
+  doi: 10.1002/mds.27727
+  pubmed: 31180620
+  tema: Transtorno funcional
+  subtema: "Fármacos, neuromodulação e hipnose"
+  resumo: "Ensaio randomizado duplo-cego com 18 pacientes com tremor funcional: a estimulação magnética transcraniana repetitiva ativa reduziu a escala PMDRS em 1 e 2 meses, com efeito mantido em 6 e 12 meses, enquanto no grupo simulado a pontuação voltou quase ao basal em 2 meses. Os autores sugerem a técnica como opção terapêutica, mas a amostra é pequena."
+  avaliacao_pdf:
+
+- titulo: "A randomised controlled clinical trial on the additional effect of hypnosis in a comprehensive treatment programme for in-patients with conversion disorder of the motor type"
+  autores: "Moene FC et al."
+  revista: Psychother Psychosom
+  ano: 2002
+  doi: 10.1159/000049348
+  pubmed: 11844942
+  tema: Transtorno funcional
+  subtema: "Fármacos, neuromodulação e hipnose"
+  resumo: "Ensaio com 45 internados com transtorno conversivo motor de longa duração, todos em programa terapêutico abrangente, randomizados para receber ou não hipnose: houve melhora clinicamente significativa em todos os desfechos na amostra total, mas a hipnose não acrescentou efeito, e a hipnotizabilidade não predisse a resposta."
+  avaliacao_pdf:
+
+- titulo: "A randomized controlled clinical trial of a hypnosis-based treatment for patients with conversion disorder, motor type"
+  autores: "Moene FC et al."
+  revista: Int J Clin Exp Hypn
+  ano: 2003
+  doi: 10.1076/iceh.51.1.29.14067
+  pubmed: 12825917
+  tema: Transtorno funcional
+  subtema: "Fármacos, neuromodulação e hipnose"
+  resumo: "Ensaio com 44 pacientes ambulatoriais com transtorno conversivo motor (ou somatização com sintomas motores conversivos) randomizados para tratamento baseado em hipnose ou lista de espera: a hipnose melhorou os sintomas comportamentais observados e a incapacidade motora, com efeito mantido em 6 meses, sem efeito na psicopatologia geral."
+  avaliacao_pdf:
+
