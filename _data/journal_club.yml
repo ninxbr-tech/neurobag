@@ -5837,3 +5837,524 @@
   resumo: "Ensaio comparativo pragmático na polineuropatia sensitiva criptogênica dolorosa: nenhum fármaco foi claramente superior, mas nortriptilina e duloxetina superaram pregabalina e mexiletina quando se combinaram alívio da dor e abandono por efeitos adversos."
   avaliacao_pdf:
 
+
+# ----------------------------------------------------------------------
+# SONO — ensaios clínicos por subtema
+# ----------------------------------------------------------------------
+- titulo: "The occurrence of sleep-disordered breathing among middle-aged adults"
+  autores: "Young T et al."
+  revista: N Engl J Med
+  ano: 1993
+  doi: 10.1056/NEJM199304293281704
+  pubmed: 8464434
+  tema: Sono
+  subtema: "Epidemiologia da apneia obstrutiva do sono"
+  resumo: "Coorte de Wisconsin, estudo clássico de prevalência: entre adultos de meia-idade que trabalhavam, 24% dos homens e 9% das mulheres tinham índice de apneia-hipopneia ≥ 5, e cerca de 4% e 2% preenchiam critérios de síndrome da apneia (com sonolência diurna). Sexo masculino e obesidade foram os principais fatores associados, e a apneia não diagnosticada mostrou-se frequente também em mulheres."
+  avaliacao_pdf:
+
+- titulo: "Prospective study of the association between sleep-disordered breathing and hypertension"
+  autores: "Peppard PE et al."
+  revista: N Engl J Med
+  ano: 2000
+  doi: 10.1056/NEJM200005113421901
+  pubmed: 10805822
+  tema: Sono
+  subtema: "Epidemiologia da apneia obstrutiva do sono"
+  resumo: "Coorte de Wisconsin: os distúrbios respiratórios do sono no início associaram-se, de forma dose-dependente e independente de fatores de confusão, a hipertensão quatro anos depois (razão de chances de cerca de 2,9 com IAH ≥ 15). Base para considerar a apneia um fator de risco para hipertensão."
+  avaliacao_pdf:
+
+- titulo: "Long-term cardiovascular outcomes in men with obstructive sleep apnoea-hypopnoea with or without treatment with continuous positive airway pressure"
+  autores: "Marin JM et al."
+  revista: Lancet
+  ano: 2005
+  doi: 10.1016/S0140-6736(05)71141-7
+  pubmed: 15781100
+  tema: Sono
+  subtema: "Epidemiologia da apneia obstrutiva do sono"
+  resumo: "Coorte observacional em homens: a apneia obstrutiva grave sem tratamento aumentou o risco de eventos cardiovasculares fatais e não fatais em relação a voluntários saudáveis, e os pacientes tratados com CPAP tiveram taxas semelhantes às dos controles. Por ser observacional, não prova o efeito protetor do CPAP, o que os ensaios randomizados posteriores não confirmaram."
+  avaliacao_pdf:
+
+- titulo: "CPAP for Prevention of Cardiovascular Events in Obstructive Sleep Apnea (SAVE)"
+  autores: "McEvoy RD et al."
+  revista: N Engl J Med
+  ano: 2016
+  doi: 10.1056/NEJMoa1606599
+  pubmed: 27571048
+  tema: Sono
+  subtema: "CPAP: desfechos cardiovasculares e cognitivos"
+  resumo: "Ensaio negativo: em pacientes com apneia obstrutiva moderada a grave e doença cardiovascular estabelecida, CPAP mais cuidado usual não reduziu eventos cardiovasculares em 3,7 anos. O CPAP reduziu ronco e sonolência e melhorou qualidade de vida e humor; a adesão média foi baixa, cerca de 3 horas por noite."
+  avaliacao_pdf:
+
+- titulo: "Effect of obstructive sleep apnoea and its treatment with continuous positive airway pressure on the prevalence of cardiovascular events in patients with acute coronary syndrome (ISAACC study)"
+  autores: "Sánchez-de-la-Torre M et al."
+  revista: Lancet Respir Med
+  ano: 2020
+  doi: 10.1016/S2213-2600(19)30271-1
+  pubmed: 31839558
+  tema: Sono
+  subtema: "CPAP: desfechos cardiovasculares e cognitivos"
+  resumo: "Ensaio negativo: em pacientes sem sonolência com síndrome coronariana aguda, a apneia obstrutiva não se associou a mais eventos cardiovasculares, e o CPAP não reduziu esses eventos. A taxa de eventos não pareceu depender da adesão ao CPAP nem da gravidade da apneia."
+  avaliacao_pdf:
+
+- titulo: "Effect of Positive Airway Pressure on Cardiovascular Outcomes in Coronary Artery Disease Patients with Nonsleepy Obstructive Sleep Apnea (RICCADSA)"
+  autores: "Peker Y et al."
+  revista: Am J Respir Crit Care Med
+  ano: 2016
+  doi: 10.1164/rccm.201601-0088OC
+  pubmed: 26914592
+  tema: Sono
+  subtema: "CPAP: desfechos cardiovasculares e cognitivos"
+  resumo: "Ensaio negativo na análise por intenção de tratar: em coronariopatas com apneia obstrutiva sem sonolência, prescrever CPAP de rotina não reduziu eventos cardiovasculares em longo prazo. Na análise por tratamento, o uso de 4 horas ou mais por noite associou-se a menor risco, um achado gerador de hipótese."
+  avaliacao_pdf:
+
+- titulo: "Effect of CPAP on blood pressure in patients with obstructive sleep apnea and resistant hypertension (HIPARCO)"
+  autores: "Martínez-García MA et al."
+  revista: JAMA
+  ano: 2013
+  doi: 10.1001/jama.2013.281250
+  pubmed: 24327037
+  tema: Sono
+  subtema: "CPAP: desfechos cardiovasculares e cognitivos"
+  resumo: "Na hipertensão resistente com apneia obstrutiva, 12 semanas de CPAP reduziram a pressão arterial média e diastólica de 24 horas e melhoraram o padrão noturno (mais pacientes com descenso noturno). A queda da pressão correlacionou-se com as horas de uso; o efeito sobre desfechos de longo prazo não foi avaliado."
+  avaliacao_pdf:
+
+- titulo: "Effects of continuous positive airway pressure on neurocognitive function in obstructive sleep apnea patients (APPLES)"
+  autores: "Kushida CA et al."
+  revista: Sleep
+  ano: 2012
+  doi: 10.5665/sleep.2226
+  pubmed: 23204602
+  tema: Sono
+  subtema: "CPAP: desfechos cardiovasculares e cognitivos"
+  resumo: "Grande ensaio com CPAP simulado como controle: o CPAP melhorou a sonolência subjetiva e objetiva, sobretudo na apneia grave (IAH > 30), mas o ganho nas funções executivas e frontais foi leve e transitório, restrito aos casos graves. Sugere uma relação complexa entre apneia e cognição."
+  avaliacao_pdf:
+
+- titulo: "Health outcomes of continuous positive airway pressure versus oral appliance treatment for obstructive sleep apnea"
+  autores: "Phillips CL et al."
+  revista: Am J Respir Crit Care Med
+  ano: 2013
+  doi: 10.1164/rccm.201212-2223OC
+  pubmed: 23413266
+  tema: Sono
+  subtema: "CPAP: desfechos cardiovasculares e cognitivos"
+  resumo: "Ensaio cruzado na apneia obstrutiva moderada a grave: após um mês, o aparelho de avanço mandibular e o CPAP tiveram efeitos semelhantes sobre sonolência, desempenho em simulador de direção e qualidade de vida, e nenhum reduziu a pressão arterial. A maior eficácia do CPAP foi compensada pela maior adesão ao aparelho intraoral."
+  avaliacao_pdf:
+
+- titulo: "Upper-airway stimulation for obstructive sleep apnea (STAR)"
+  autores: "Strollo PJ et al."
+  revista: N Engl J Med
+  ano: 2014
+  doi: 10.1056/NEJMoa1308659
+  pubmed: 24401051
+  tema: Sono
+  subtema: "Outras terapias na apneia obstrutiva"
+  resumo: "Coorte sem grupo controle: a estimulação do nervo hipoglosso reduziu de forma importante o índice de apneia-hipopneia e a dessaturação e melhorou a qualidade de vida em pacientes que tinham dificuldade em aceitar ou aderir ao CPAP. Numa fase de retirada randomizada, desligar o estimulador fez a apneia voltar, reforçando o efeito do dispositivo."
+  avaliacao_pdf:
+
+- titulo: "Tirzepatide for the Treatment of Obstructive Sleep Apnea and Obesity (SURMOUNT-OSA)"
+  autores: "Malhotra A et al."
+  revista: N Engl J Med
+  ano: 2024
+  doi: 10.1056/NEJMoa2404881
+  pubmed: 38912654
+  tema: Sono
+  subtema: "Outras terapias na apneia obstrutiva"
+  resumo: "Dois ensaios fase 3 em obesos com apneia obstrutiva moderada a grave, com e sem CPAP: em 52 semanas a tirzepatida reduziu o índice de apneia-hipopneia (diferença de cerca de 20 a 24 eventos por hora em relação ao placebo), o peso, a carga hipóxica, a PCR e a pressão sistólica, e melhorou os desfechos relatados pelos pacientes. Os efeitos adversos foram sobretudo gastrointestinais."
+  avaliacao_pdf:
+
+- titulo: "Aroxybutynin and atomoxetine (AD109) for obstructive sleep apnea (SynAIRgy)"
+  autores: "Strollo PJ et al."
+  revista: Am J Respir Crit Care Med
+  ano: 2026
+  doi: 10.1093/ajrccm/aamag215
+  pubmed: 42148495
+  tema: Sono
+  subtema: "Outras terapias na apneia obstrutiva"
+  resumo: "Ensaio fase 3 em pacientes que não usavam CPAP: a combinação aroxibutinina-atomoxetina (AD109) reduziu o índice de apneia-hipopneia e melhorou a oxigenação em 26 semanas, mas não melhorou a fadiga relatada. Cerca de 21% abandonaram por efeitos adversos (boca seca, náusea, insônia, hesitação urinária). Aponta para o tratamento farmacológico da via aérea."
+  avaliacao_pdf:
+
+- titulo: "A Randomized Controlled Clinical Trial Exploring Safety and Tolerability of Sulthiame in Sleep Apnea"
+  autores: "Hedner J et al."
+  revista: Am J Respir Crit Care Med
+  ano: 2022
+  doi: 10.1164/rccm.202109-2043OC
+  pubmed: 35202553
+  tema: Sono
+  subtema: "Outras terapias na apneia obstrutiva"
+  resumo: "Ensaio fase 2: o sultiame, inibidor da anidrase carbônica, reduziu o índice de apneia-hipopneia em cerca de 20 eventos por hora na apneia moderada a grave, com segurança aceitável, mas sem melhora dos desfechos relatados pelos pacientes. Os autores defendem ensaios maiores."
+  avaliacao_pdf:
+
+- titulo: "Solriamfetol for Excessive Sleepiness in Obstructive Sleep Apnea (TONES 3)"
+  autores: "Schweitzer PK et al."
+  revista: Am J Respir Crit Care Med
+  ano: 2019
+  doi: 10.1164/rccm.201806-1100OC
+  pubmed: 30521757
+  tema: Sono
+  subtema: "Outras terapias na apneia obstrutiva"
+  resumo: "Na sonolência excessiva residual da apneia obstrutiva (com ou sem adesão ao CPAP), o solriamfetol aumentou a vigília no teste de manutenção da vigília e reduziu a escala de Epworth. Os efeitos adversos mais comuns foram cefaleia, náusea, perda de apetite e ansiedade. Não trata a obstrução da via aérea."
+  avaliacao_pdf:
+
+- titulo: "Pitolisant for Daytime Sleepiness in Patients with Obstructive Sleep Apnea Who Refuse Continuous Positive Airway Pressure Treatment (HAROSA II)"
+  autores: "Dauvilliers Y et al."
+  revista: Am J Respir Crit Care Med
+  ano: 2020
+  doi: 10.1164/rccm.201907-1284OC
+  pubmed: 31917607
+  tema: Sono
+  subtema: "Outras terapias na apneia obstrutiva"
+  resumo: "Em pacientes sonolentos com apneia obstrutiva que recusavam ou não aderiam ao CPAP, o pitolisanto reduziu a sonolência autorrelatada (Epworth) e a fadiga e melhorou a avaliação global, sem melhorar o teste de manutenção da vigília e sem sinal de risco cardiovascular em 12 semanas."
+  avaliacao_pdf:
+
+- titulo: "Continuous positive airway pressure for central sleep apnea and heart failure (CANPAP)"
+  autores: "Bradley TD et al."
+  revista: N Engl J Med
+  ano: 2005
+  doi: 10.1056/NEJMoa051001
+  pubmed: 16282177
+  tema: Sono
+  subtema: "Apneia central e insuficiência cardíaca"
+  resumo: "Ensaio negativo: na insuficiência cardíaca com apneia central, o CPAP atenuou as apneias, melhorou a oxigenação noturna, a fração de ejeção e a distância caminhada, mas não alterou a sobrevida livre de transplante. Não apoia o uso de CPAP para prolongar a vida nesses pacientes."
+  avaliacao_pdf:
+
+- titulo: "Adaptive Servo-Ventilation for Central Sleep Apnea in Systolic Heart Failure (SERVE-HF)"
+  autores: "Cowie MR et al."
+  revista: N Engl J Med
+  ano: 2015
+  doi: 10.1056/NEJMoa1506459
+  pubmed: 26323938
+  tema: Sono
+  subtema: "Apneia central e insuficiência cardíaca"
+  resumo: "Ensaio que mudou a prática: na insuficiência cardíaca com fração de ejeção reduzida e apneia predominantemente central, a servoventilação adaptativa não alterou o desfecho primário e aumentou a mortalidade geral e cardiovascular. Desde então ela é contraindicada nesse grupo."
+  avaliacao_pdf:
+
+- titulo: "Cognitive behavior therapy and pharmacotherapy for insomnia"
+  autores: "Jacobs GD et al."
+  revista: Arch Intern Med
+  ano: 2004
+  doi: 10.1001/archinte.164.17.1888
+  pubmed: 15451764
+  tema: Sono
+  subtema: "Insônia: terapia cognitivo-comportamental"
+  resumo: "Na insônia inicial crônica de adultos jovens e de meia-idade, a terapia cognitivo-comportamental (TCC) foi mais eficaz que o zolpidem, manteve o ganho no seguimento, e a combinação não acrescentou benefício. O efeito do zolpidem foi moderado e se perdeu após a suspensão. Apoia a TCC como primeira linha."
+  avaliacao_pdf:
+
+- titulo: "Cognitive behavioral therapy vs zopiclone for treatment of chronic primary insomnia in older adults"
+  autores: "Sivertsen B et al."
+  revista: JAMA
+  ano: 2006
+  doi: 10.1001/jama.295.24.2851
+  pubmed: 16804151
+  tema: Sono
+  subtema: "Insônia: terapia cognitivo-comportamental"
+  resumo: "Em idosos com insônia primária crônica, a terapia cognitivo-comportamental foi superior à zopiclona no curto prazo e em 6 meses (melhor eficiência do sono na polissonografia), e a zopiclona quase não diferiu do placebo."
+  avaliacao_pdf:
+
+- titulo: "Cognitive behavioral therapy, singly and combined with medication, for persistent insomnia"
+  autores: "Morin CM et al."
+  revista: JAMA
+  ano: 2009
+  doi: 10.1001/jama.2009.682
+  pubmed: 19454639
+  tema: Sono
+  subtema: "Insônia: terapia cognitivo-comportamental"
+  resumo: "Na insônia persistente, acrescentar zolpidem à TCC na fase aguda trouxe benefício adicional, mas o melhor resultado em longo prazo ocorreu quando o fármaco foi suspenso e a TCC mantida na fase de manutenção. Sugere usar o hipnótico apenas no início."
+  avaliacao_pdf:
+
+- titulo: "Efficacy of brief behavioral treatment for chronic insomnia in older adults"
+  autores: "Buysse DJ et al."
+  revista: Arch Intern Med
+  ano: 2011
+  doi: 10.1001/archinternmed.2010.535
+  pubmed: 21263078
+  tema: Sono
+  subtema: "Insônia: terapia cognitivo-comportamental"
+  resumo: "Em idosos com insônia crônica, o tratamento comportamental breve (instruções comportamentais individualizadas em duas sessões e dois telefonemas, dadas por enfermeiro) foi superior a material informativo, com número necessário a tratar de 2,4 e efeito mantido em 6 meses. Pode ser aplicado em vários contextos clínicos."
+  avaliacao_pdf:
+
+- titulo: "Effect of Digital Cognitive Behavioral Therapy for Insomnia on Health, Psychological Well-being, and Sleep-Related Quality of Life"
+  autores: "Espie CA et al."
+  revista: JAMA Psychiatry
+  ano: 2019
+  doi: 10.1001/jamapsychiatry.2018.2745
+  pubmed: 30264137
+  tema: Sono
+  subtema: "Insônia: terapia cognitivo-comportamental"
+  resumo: "Grande ensaio online: a TCC-I digital melhorou a saúde funcional, o bem-estar psicológico e a qualidade de vida relacionada ao sono em pessoas com sintomas de insônia, com efeitos mantidos em 24 semanas e mediados pela melhora da insônia. Reforça a TCC como tratamento de escolha e a viabilidade do formato digital."
+  avaliacao_pdf:
+
+- titulo: "The effects of improving sleep on mental health (OASIS)"
+  autores: "Freeman D et al."
+  revista: Lancet Psychiatry
+  ano: 2017
+  doi: 10.1016/S2215-0366(17)30328-0
+  pubmed: 28888927
+  tema: Sono
+  subtema: "Insônia: terapia cognitivo-comportamental"
+  resumo: "Ensaio com mais de 3.700 universitários: a TCC-I digital reduziu insônia, paranoia e alucinações, e a melhora da insônia mediou a melhora desses sintomas. É forte evidência de que a insônia contribui causalmente para experiências psicóticas e outros problemas de saúde mental; a generalização além de estudantes ainda precisa ser testada."
+  avaliacao_pdf:
+
+- titulo: "Clinical and cost-effectiveness of nurse-delivered sleep restriction therapy for insomnia in primary care (HABIT)"
+  autores: "Kyle SD et al."
+  revista: Lancet
+  ano: 2023
+  doi: 10.1016/S0140-6736(23)00683-9
+  pubmed: 37573859
+  tema: Sono
+  subtema: "Insônia: terapia cognitivo-comportamental"
+  resumo: "Ensaio pragmático na atenção primária: a terapia de restrição de sono breve, aplicada por enfermeiros, reduziu a gravidade da insônia em relação à higiene do sono e provavelmente é custo-efetiva. Mostra que um componente da TCC-I pode ser oferecido em larga escala como primeira linha."
+  avaliacao_pdf:
+
+- titulo: "Prevention of Incident and Recurrent Major Depression in Older Adults With Insomnia"
+  autores: "Irwin MR et al."
+  revista: JAMA Psychiatry
+  ano: 2022
+  doi: 10.1001/jamapsychiatry.2021.3422
+  pubmed: 34817561
+  tema: Sono
+  subtema: "Insônia: terapia cognitivo-comportamental"
+  resumo: "Em idosos com insônia sem depressão atual, a TCC-I reduziu a incidência e a recorrência de depressão maior em comparação com educação em sono, e a remissão sustentada da insônia associou-se a risco muito menor de depressão. Apoia o rastreio e o tratamento da insônia como prevenção de depressão."
+  avaliacao_pdf:
+
+- titulo: "Sustained efficacy of eszopiclone over 6 months of nightly treatment"
+  autores: "Krystal AD et al."
+  revista: Sleep
+  ano: 2003
+  doi: 10.1093/sleep/26.7.793
+  pubmed: 14655910
+  tema: Sono
+  subtema: "Insônia: tratamento farmacológico"
+  resumo: "Ensaio controlado por placebo de 6 meses: a eszopiclona usada todas as noites melhorou latência, manutenção, tempo total e qualidade do sono, além da função diurna, sem sinal de tolerância. Foi uma das primeiras evidências de eficácia sustentada do tratamento farmacológico prolongado da insônia."
+  avaliacao_pdf:
+
+- titulo: "Efficacy of prolonged release melatonin in insomnia patients aged 55-80 years: quality of sleep and next-day alertness outcomes"
+  autores: "Wade AG et al."
+  revista: Curr Med Res Opin
+  ano: 2007
+  doi: 10.1185/030079907X233098
+  pubmed: 17875243
+  tema: Sono
+  subtema: "Insônia: tratamento farmacológico"
+  resumo: "Em pacientes de 55 a 80 anos com insônia primária, a melatonina de liberação prolongada melhorou a qualidade do sono e o alerta matinal, encurtou a latência do sono e melhorou a qualidade de vida em relação ao placebo. O efeito absoluto foi modesto (resposta em 26% vs 15%)."
+  avaliacao_pdf:
+
+- titulo: "Suvorexant in Patients With Insomnia"
+  autores: "Herring WJ et al."
+  revista: Biol Psychiatry
+  ano: 2016
+  doi: 10.1016/j.biopsych.2014.10.003
+  pubmed: 25526970
+  tema: Sono
+  subtema: "Insônia: tratamento farmacológico"
+  resumo: "Dois ensaios de 3 meses com o antagonista de orexina suvorexanto: as duas faixas de dose melhoraram o início e a manutenção do sono em relação ao placebo, com boa tolerabilidade, menos de 5% de abandono por efeitos adversos e sem rebote ou abstinência marcantes na suspensão."
+  avaliacao_pdf:
+
+- titulo: "Comparison of Lemborexant With Placebo and Zolpidem Tartrate Extended Release for the Treatment of Older Adults With Insomnia Disorder (SUNRISE-1)"
+  autores: "Rosenberg R et al."
+  revista: JAMA Netw Open
+  ano: 2019
+  doi: 10.1001/jamanetworkopen.2019.18254
+  pubmed: 31880796
+  tema: Sono
+  subtema: "Insônia: tratamento farmacológico"
+  resumo: "Em idosos com insônia, o lemborexanto melhorou o início e a manutenção do sono, inclusive na segunda metade da noite, em comparação com placebo e com zolpidem de liberação prolongada na polissonografia, e foi bem tolerado."
+  avaliacao_pdf:
+
+- titulo: "Safety and efficacy of daridorexant in patients with insomnia disorder"
+  autores: "Mignot E et al."
+  revista: Lancet Neurol
+  ano: 2022
+  doi: 10.1016/S1474-4422(21)00436-1
+  pubmed: 35065036
+  tema: Sono
+  subtema: "Insônia: tratamento farmacológico"
+  resumo: "Dois ensaios fase 3 com o antagonista de orexina daridorexanto: as doses de 25 e 50 mg melhoraram o sono, e a de 50 mg também melhorou o funcionamento diurno autorrelatado, com perfil de segurança favorável."
+  avaliacao_pdf:
+
+- titulo: "Polysomnographic assessment of suvorexant in patients with probable Alzheimer's disease dementia and insomnia"
+  autores: "Herring WJ et al."
+  revista: Alzheimers Dement
+  ano: 2020
+  doi: 10.1002/alz.12035
+  pubmed: 31944580
+  tema: Sono
+  subtema: "Insônia: tratamento farmacológico"
+  resumo: "Em pacientes com demência provável da doença de Alzheimer e insônia, o suvorexanto aumentou o tempo total de sono na polissonografia em cerca de 28 minutos a mais que o placebo em 4 semanas; sonolência foi relatada por 4,2% com suvorexanto e 1,4% com placebo. Um dos raros ensaios de hipnótico nessa população."
+  avaliacao_pdf:
+
+- titulo: "Randomized trial of modafinil for the treatment of pathological somnolence in narcolepsy"
+  autores: "US Modafinil in Narcolepsy Multicenter Study Group"
+  revista: Ann Neurol
+  ano: 1998
+  doi: 10.1002/ana.410430115
+  pubmed: 9450772
+  tema: Sono
+  subtema: "Narcolepsia e hipersonia idiopática"
+  resumo: "Ensaio clássico multicêntrico: a modafinila em dose única diária reduziu todas as medidas de sonolência (Epworth, teste de latências múltiplas e de manutenção da vigília) na narcolepsia, com poucos efeitos adversos. Na extensão aberta de 40 semanas a eficácia se manteve, sem sinal de tolerância."
+  avaliacao_pdf:
+
+- titulo: "A randomized, double blind, placebo-controlled multicenter trial comparing the effects of three doses of orally administered sodium oxybate with placebo for the treatment of narcolepsy"
+  autores: "US Xyrem Multicenter Study Group"
+  revista: Sleep
+  ano: 2002
+  doi: 
+  pubmed: 11833860
+  tema: Sono
+  subtema: "Narcolepsia e hipersonia idiopática"
+  resumo: "Ensaio dose-resposta: o oxibato de sódio reduziu a cataplexia (significativa com 9 g por noite), a sonolência e os despertares noturnos na narcolepsia, com efeito dependente da dose e boa tolerabilidade. Náusea, cefaleia, tontura e enurese foram os efeitos adversos mais comuns."
+  avaliacao_pdf:
+
+- titulo: "Pitolisant versus placebo or modafinil in patients with narcolepsy (HARMONY 1)"
+  autores: "Dauvilliers Y et al."
+  revista: Lancet Neurol
+  ano: 2013
+  doi: 10.1016/S1474-4422(13)70225-4
+  pubmed: 24107292
+  tema: Sono
+  subtema: "Narcolepsia e hipersonia idiopática"
+  resumo: "Na narcolepsia, o pitolisanto (agonista inverso do receptor H3) reduziu a sonolência diurna em relação ao placebo, mas não demonstrou não inferioridade à modafinila. Foi bem tolerado e serviu de base para sua aprovação."
+  avaliacao_pdf:
+
+- titulo: "Safety and efficacy of pitolisant on cataplexy in patients with narcolepsy (HARMONY CTP)"
+  autores: "Szakacs Z et al."
+  revista: Lancet Neurol
+  ano: 2017
+  doi: 10.1016/S1474-4422(16)30333-7
+  pubmed: 28129985
+  tema: Sono
+  subtema: "Narcolepsia e hipersonia idiopática"
+  resumo: "Na narcolepsia com cataplexia frequente, o pitolisanto reduziu a frequência semanal de cataplexia em cerca de metade em relação ao placebo, com boa tolerabilidade e sem síndrome de abstinência. Pode ser opção de primeira linha para a cataplexia."
+  avaliacao_pdf:
+
+- titulo: "Safety and efficacy of pitolisant in children aged 6 years or older with narcolepsy with or without cataplexy"
+  autores: "Dauvilliers Y et al."
+  revista: Lancet Neurol
+  ano: 2023
+  doi: 10.1016/S1474-4422(23)00036-4
+  pubmed: 36931805
+  tema: Sono
+  subtema: "Narcolepsia e hipersonia idiopática"
+  resumo: "Em crianças de 6 anos ou mais com narcolepsia, o pitolisanto melhorou os sintomas em relação ao placebo, com perfil de segurança semelhante ao dos adultos (cefaleia e insônia foram os efeitos mais comuns). A escala usada não estava validada em crianças, e a segurança em longo prazo ainda precisa de confirmação."
+  avaliacao_pdf:
+
+- titulo: "A randomized study of solriamfetol for excessive sleepiness in narcolepsy (TONES 2)"
+  autores: "Thorpy MJ et al."
+  revista: Ann Neurol
+  ano: 2019
+  doi: 10.1002/ana.25423
+  pubmed: 30694576
+  tema: Sono
+  subtema: "Narcolepsia e hipersonia idiopática"
+  resumo: "Na narcolepsia, o solriamfetol (inibidor da recaptação de dopamina e noradrenalina) aumentou a vigília no teste de manutenção da vigília e reduziu a escala de Epworth de forma dose-dependente em 12 semanas. Os efeitos adversos mais comuns foram cefaleia, náusea e perda de apetite."
+  avaliacao_pdf:
+
+- titulo: "Efficacy and safety of calcium, magnesium, potassium, and sodium oxybates (lower-sodium oxybate [LXB]; JZP-258) in a placebo-controlled, double-blind, randomized withdrawal study in adults with narcolepsy with cataplexy"
+  autores: "Bogan RK et al."
+  revista: Sleep
+  ano: 2021
+  doi: 10.1093/sleep/zsaa206
+  pubmed: 33184650
+  tema: Sono
+  subtema: "Narcolepsia e hipersonia idiopática"
+  resumo: "Ensaio de retirada randomizada: o oxibato com baixo teor de sódio (mistura de sais de cálcio, magnésio, potássio e sódio) manteve o controle da cataplexia e da sonolência na narcolepsia, que pioraram quando os pacientes passaram ao placebo. Segurança semelhante à do oxibato de sódio, com carga de sódio muito menor."
+  avaliacao_pdf:
+
+- titulo: "Once-nightly sodium oxybate (FT218) demonstrated improvement of symptoms in a phase 3 randomized clinical trial in patients with narcolepsy (REST-ON)"
+  autores: "Kushida CA et al."
+  revista: Sleep
+  ano: 2022
+  doi: 10.1093/sleep/zsab200
+  pubmed: 34358324
+  tema: Sono
+  subtema: "Narcolepsia e hipersonia idiopática"
+  resumo: "Ensaio fase 3: a formulação de oxibato de sódio em dose única noturna melhorou a latência do sono, a impressão clínica global, a cataplexia e a sonolência na narcolepsia, com segurança semelhante à do oxibato em duas doses e a vantagem de dispensar o despertar para a segunda dose."
+  avaliacao_pdf:
+
+- titulo: "Safety and efficacy of lower-sodium oxybate in adults with idiopathic hypersomnia"
+  autores: "Dauvilliers Y et al."
+  revista: Lancet Neurol
+  ano: 2022
+  doi: 10.1016/S1474-4422(21)00368-9
+  pubmed: 34942138
+  tema: Sono
+  subtema: "Narcolepsia e hipersonia idiopática"
+  resumo: "Primeiro ensaio fase 3 na hipersonia idiopática: na fase de retirada randomizada, a sonolência piorou com placebo e se manteve estável com oxibato de baixo teor de sódio, com segurança semelhante à observada na narcolepsia. Levou à aprovação do fármaco para essa doença nos EUA em 2021."
+  avaliacao_pdf:
+
+- titulo: "Oral Orexin Receptor 2 Agonist (TAK-994) in Narcolepsy Type 1"
+  autores: "Dauvilliers Y et al."
+  revista: N Engl J Med
+  ano: 2023
+  doi: 10.1056/NEJMoa2301940
+  pubmed: 37494485
+  tema: Sono
+  subtema: "Narcolepsia e hipersonia idiopática"
+  resumo: "Ensaio fase 2 que validou o alvo: o TAK-994, agonista oral do receptor 2 de orexina, melhorou de forma acentuada a sonolência e a cataplexia na narcolepsia tipo 1 em 8 semanas, mas causou hepatotoxicidade (lesão hepática por fármaco que preenchia a lei de Hy em 3 pacientes), o que levou ao término precoce do ensaio e da extensão."
+  avaliacao_pdf:
+
+- titulo: "Oveporexton, an Oral Orexin Receptor 2-Selective Agonist, in Narcolepsy Type 1"
+  autores: "Dauvilliers Y et al."
+  revista: N Engl J Med
+  ano: 2025
+  doi: 10.1056/NEJMoa2405847
+  pubmed: 40367374
+  tema: Sono
+  subtema: "Narcolepsia e hipersonia idiopática"
+  resumo: "Ensaio fase 2: o oveporexton, agonista oral seletivo do receptor 2 de orexina, melhorou significativamente a vigília, a sonolência e a cataplexia na narcolepsia tipo 1 em 8 semanas, sem hepatotoxicidade. Insônia (quase sempre resolvida em uma semana) e urgência e frequência urinárias foram os efeitos mais comuns."
+  avaliacao_pdf:
+
+- titulo: "Oveporexton for Narcolepsy Type 1: Results from Two Phase 3 Trials (First Light and Radiant Light)"
+  autores: "Dauvilliers Y et al."
+  revista: N Engl J Med
+  ano: 2026
+  doi: 10.1056/NEJMoa2601598
+  pubmed: 42714024
+  tema: Sono
+  subtema: "Narcolepsia e hipersonia idiopática"
+  resumo: "Dois ensaios fase 3 (First Light e Radiant Light): em 12 semanas, o oveporexton melhorou significativamente a vigília, a sonolência e a cataplexia na narcolepsia tipo 1, com redução mediana da cataplexia de cerca de 80% a 89%. Aumento da frequência urinária e insônia transitória foram comuns."
+  avaliacao_pdf:
+
+- titulo: "Risk and predictors of dementia and parkinsonism in idiopathic REM sleep behaviour disorder"
+  autores: "Postuma RB et al."
+  revista: Brain
+  ano: 2019
+  doi: 10.1093/brain/awz030
+  pubmed: 30789229
+  tema: Sono
+  subtema: "Parassonias e distúrbios do ritmo circadiano"
+  resumo: "Coorte multicêntrica com 1.280 pacientes com transtorno comportamental do sono REM idiopático: a conversão para doença neurodegenerativa manifesta (doença de Parkinson, demência com corpos de Lewy, atrofia de múltiplos sistemas) foi de 6,3% ao ano, chegando a 73,5% em 12 anos. Alterações motoras, olfatórias, cognitivas e disfunção erétil foram os principais preditores, úteis para selecionar pacientes para ensaios de neuroproteção."
+  avaliacao_pdf:
+
+- titulo: "Melatonin for rapid eye movement sleep behavior disorder in Parkinson's disease"
+  autores: "Gilat M et al."
+  revista: Mov Disord
+  ano: 2020
+  doi: 10.1002/mds.27886
+  pubmed: 31674060
+  tema: Sono
+  subtema: "Parassonias e distúrbios do ritmo circadiano"
+  resumo: "Ensaio negativo pequeno: a melatonina de liberação prolongada 4 mg não reduziu os episódios do transtorno comportamental do sono REM na doença de Parkinson em relação ao placebo. Questiona o uso rotineiro da melatonina nesse contexto, embora o tamanho amostral seja limitado."
+  avaliacao_pdf:
+
+- titulo: "Tasimelteon for non-24-hour sleep-wake disorder in totally blind people (SET and RESET)"
+  autores: "Lockley SW et al."
+  revista: Lancet
+  ano: 2015
+  doi: 10.1016/S0140-6736(15)60031-9
+  pubmed: 26466871
+  tema: Sono
+  subtema: "Parassonias e distúrbios do ritmo circadiano"
+  resumo: "Em pessoas totalmente cegas com transtorno do ritmo não 24 horas, a tasimelteona (agonista de receptores de melatonina) sincronizou o ritmo circadiano mais que o placebo, mas o efeito se perdeu na retirada, mostrando a necessidade de tratamento contínuo."
+  avaliacao_pdf:
+
+- titulo: "Efficacy of melatonin with behavioural sleep-wake scheduling for delayed sleep-wake phase disorder"
+  autores: "Sletten TL et al."
+  revista: PLoS Med
+  ano: 2018
+  doi: 10.1371/journal.pmed.1002587
+  pubmed: 29912983
+  tema: Sono
+  subtema: "Parassonias e distúrbios do ritmo circadiano"
+  resumo: "No transtorno do atraso de fase do sono com ritmo de melatonina atrasado, melatonina 1 hora antes do horário desejado de deitar, combinada com horários comportamentais de sono e vigília, melhorou medidas objetivas e subjetivas do sono e o prejuízo diurno. Benefício e segurança em longo prazo não foram avaliados."
+  avaliacao_pdf:
+
