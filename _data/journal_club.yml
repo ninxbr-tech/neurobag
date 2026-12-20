@@ -6358,3 +6358,722 @@
   resumo: "No transtorno do atraso de fase do sono com ritmo de melatonina atrasado, melatonina 1 hora antes do horário desejado de deitar, combinada com horários comportamentais de sono e vigília, melhorou medidas objetivas e subjetivas do sono e o prejuízo diurno. Benefício e segurança em longo prazo não foram avaliados."
   avaliacao_pdf:
 
+
+# ----------------------------------------------------------------------
+# NEURO-ONCOLOGIA — ensaios clínicos por subtema
+# ----------------------------------------------------------------------
+- titulo: "Randomized comparisons of radiotherapy and nitrosoureas for the treatment of malignant glioma after surgery (BTSG)"
+  autores: "Walker MD et al."
+  revista: N Engl J Med
+  ano: 1980
+  doi: 10.1056/NEJM198012043032303
+  pubmed: 7001230
+  tema: Neuro-oncologia
+  subtema: "Glioblastoma: tratamento inicial"
+  resumo: "Ensaio clássico do Brain Tumor Study Group com 467 pacientes: após a cirurgia do glioma maligno, a radioterapia, isolada ou com nitrosureia, aumentou a sobrevida em relação à semustina isolada. A carmustina com radioterapia trouxe ganho modesto, não significativo, na sobrevida de 18 meses. Firmou a radioterapia pós-operatória como base do tratamento."
+  avaliacao_pdf:
+
+- titulo: "Radiotherapy plus concomitant and adjuvant temozolomide for glioblastoma (EORTC/NCIC)"
+  autores: "Stupp R et al."
+  revista: N Engl J Med
+  ano: 2005
+  doi: 10.1056/NEJMoa043330
+  pubmed: 15758009
+  tema: Neuro-oncologia
+  subtema: "Glioblastoma: tratamento inicial"
+  resumo: "Ensaio que definiu o tratamento padrão do glioblastoma: temozolomida concomitante e adjuvante à radioterapia aumentou a sobrevida mediana de 12,1 para 14,6 meses e a sobrevida em 2 anos de 10,4% para 26,5%, com pouca toxicidade adicional (hematológica grau 3–4 em 7% na fase concomitante)."
+  avaliacao_pdf:
+
+- titulo: "Effects of radiotherapy with concomitant and adjuvant temozolomide versus radiotherapy alone on survival in glioblastoma: 5-year analysis of the EORTC-NCIC trial"
+  autores: "Stupp R et al."
+  revista: Lancet Oncol
+  ano: 2009
+  doi: 10.1016/S1470-2045(09)70025-7
+  pubmed: 19269895
+  tema: Neuro-oncologia
+  subtema: "Glioblastoma: tratamento inicial"
+  resumo: "Seguimento de 5 anos do ensaio EORTC/NCIC: o benefício da temozolomida com radioterapia persistiu (sobrevida em 5 anos de 9,8% vs 1,9%) e apareceu em todos os subgrupos clínicos, inclusive entre 60 e 70 anos. A metilação do promotor do MGMT foi o principal preditor de desfecho e de benefício da temozolomida."
+  avaliacao_pdf:
+
+- titulo: "MGMT gene silencing and benefit from temozolomide in glioblastoma"
+  autores: "Hegi ME et al."
+  revista: N Engl J Med
+  ano: 2005
+  doi: 10.1056/NEJMoa043331
+  pubmed: 15758010
+  tema: Neuro-oncologia
+  subtema: "Glioblastoma: tratamento inicial"
+  resumo: "Análise de biomarcador do ensaio EORTC/NCIC: a metilação do promotor do MGMT, presente em 45% dos tumores avaliáveis, foi fator prognóstico favorável independente do tratamento. Com metilação, a temozolomida aumentou a sobrevida mediana (21,7 vs 15,3 meses); sem metilação, a diferença foi pequena e não significativa."
+  avaliacao_pdf:
+
+- titulo: "Fluorescence-guided surgery with 5-aminolevulinic acid for resection of malignant glioma"
+  autores: "Stummer W et al."
+  revista: Lancet Oncol
+  ano: 2006
+  doi: 10.1016/S1470-2045(06)70665-9
+  pubmed: 16648043
+  tema: Neuro-oncologia
+  subtema: "Glioblastoma: tratamento inicial"
+  resumo: "Na ressecção do glioma maligno, a cirurgia guiada por fluorescência com ácido 5-aminolevulínico aumentou a taxa de ressecção completa do tumor captante (65% vs 36%) e a sobrevida livre de progressão em 6 meses (41% vs 21%), sem mais eventos adversos graves que a luz branca."
+  avaliacao_pdf:
+
+- titulo: "A phase 3 trial of local chemotherapy with biodegradable carmustine (BCNU) wafers (Gliadel wafers) in patients with primary malignant glioma"
+  autores: "Westphal M et al."
+  revista: Neuro Oncol
+  ano: 2003
+  doi: 10.1093/neuonc/5.2.79
+  pubmed: 12672279
+  tema: Neuro-oncologia
+  subtema: "Glioblastoma: tratamento inicial"
+  resumo: "No glioma maligno recém-diagnosticado, implantes biodegradáveis de carmustina colocados na cavidade cirúrgica aumentaram a sobrevida mediana de 11,6 para 13,9 meses (redução de 29% no risco de morte). Fístula liquórica e hipertensão intracraniana foram mais frequentes com o implante."
+  avaliacao_pdf:
+
+- titulo: "Dose-dense temozolomide for newly diagnosed glioblastoma (RTOG 0525)"
+  autores: "Gilbert MR et al."
+  revista: J Clin Oncol
+  ano: 2013
+  doi: 10.1200/JCO.2013.49.6968
+  pubmed: 24101040
+  tema: Neuro-oncologia
+  subtema: "Glioblastoma: tratamento inicial"
+  resumo: "Ensaio negativo: temozolomida adjuvante em dose densa não melhorou a sobrevida global nem a livre de progressão em relação ao esquema padrão no glioblastoma, independentemente da metilação do MGMT, e aumentou a toxicidade (sobretudo linfopenia e fadiga). Confirmou o valor prognóstico do MGMT."
+  avaliacao_pdf:
+
+- titulo: "Lomustine-temozolomide combination therapy versus standard temozolomide therapy in patients with newly diagnosed glioblastoma with methylated MGMT promoter (CeTeG/NOA-09)"
+  autores: "Herrlinger U et al."
+  revista: Lancet
+  ano: 2019
+  doi: 10.1016/S0140-6736(18)31791-4
+  pubmed: 30782343
+  tema: Neuro-oncologia
+  subtema: "Glioblastoma: tratamento inicial"
+  resumo: "Ensaio fase 3 pequeno no glioblastoma com MGMT metilado (18 a 70 anos): lomustina com temozolomida e radioterapia aumentou a sobrevida mediana de 31,4 para 48,1 meses, com significância limítrofe. Os próprios autores recomendam cautela pelo tamanho reduzido do ensaio."
+  avaliacao_pdf:
+
+- titulo: "Effect of Tumor-Treating Fields Plus Maintenance Temozolomide vs Maintenance Temozolomide Alone on Survival in Patients With Glioblastoma (EF-14)"
+  autores: "Stupp R et al."
+  revista: JAMA
+  ano: 2017
+  doi: 10.1001/jama.2017.18718
+  pubmed: 29260225
+  tema: Neuro-oncologia
+  subtema: "Glioblastoma: tratamento inicial"
+  resumo: "Análise final: após a radioquimioterapia padrão, acrescentar campos elétricos de tratamento tumoral (TTFields) à temozolomida de manutenção aumentou a sobrevida livre de progressão (6,7 vs 4,0 meses) e a global (20,9 vs 16,0 meses). Toxicidade cutânea leve a moderada sob os eletrodos ocorreu em 52%. O ensaio era aberto, sem dispositivo simulado."
+  avaliacao_pdf:
+
+- titulo: "Abbreviated course of radiation therapy in older patients with glioblastoma multiforme"
+  autores: "Roa W et al."
+  revista: J Clin Oncol
+  ano: 2004
+  doi: 10.1200/JCO.2004.06.082
+  pubmed: 15051755
+  tema: Neuro-oncologia
+  subtema: "Glioblastoma no idoso"
+  resumo: "Em pacientes de 60 anos ou mais com glioblastoma, a radioterapia abreviada (40 Gy em 3 semanas) teve sobrevida semelhante à radioterapia padrão de 6 semanas (5,6 vs 5,1 meses), com menor necessidade de aumentar o corticoide e menos tempo de tratamento."
+  avaliacao_pdf:
+
+- titulo: "Radiotherapy for glioblastoma in the elderly (ANOCEF)"
+  autores: "Keime-Guibert F et al."
+  revista: N Engl J Med
+  ano: 2007
+  doi: 10.1056/NEJMoa065901
+  pubmed: 17429084
+  tema: Neuro-oncologia
+  subtema: "Glioblastoma no idoso"
+  resumo: "Em pacientes de 70 anos ou mais com glioblastoma e bom estado funcional, radioterapia focal com cuidados de suporte aumentou a sobrevida mediana de 16,9 para 29,1 semanas em relação ao suporte isolado, sem piorar qualidade de vida ou cognição. O ensaio foi interrompido na análise interina por eficácia."
+  avaliacao_pdf:
+
+- titulo: "Temozolomide versus standard 6-week radiotherapy versus hypofractionated radiotherapy in patients older than 60 years with glioblastoma (Nordic trial)"
+  autores: "Malmström A et al."
+  revista: Lancet Oncol
+  ano: 2012
+  doi: 10.1016/S1470-2045(12)70265-6
+  pubmed: 22877848
+  tema: Neuro-oncologia
+  subtema: "Glioblastoma no idoso"
+  resumo: "Ensaio nórdico em pacientes com mais de 60 anos: a temozolomida isolada aumentou a sobrevida em relação à radioterapia padrão de 6 semanas (8,3 vs 6,0 meses), e a radioterapia hipofracionada ficou entre as duas. A radioterapia padrão teve maus resultados, sobretudo acima de 70 anos; o benefício da temozolomida concentrou-se nos tumores com MGMT metilado."
+  avaliacao_pdf:
+
+- titulo: "Temozolomide chemotherapy alone versus radiotherapy alone for malignant astrocytoma in the elderly (NOA-08)"
+  autores: "Wick W et al."
+  revista: Lancet Oncol
+  ano: 2012
+  doi: 10.1016/S1470-2045(12)70164-X
+  pubmed: 22578793
+  tema: Neuro-oncologia
+  subtema: "Glioblastoma no idoso"
+  resumo: "Em pacientes com mais de 65 anos e astrocitoma anaplásico ou glioblastoma, a temozolomida isolada foi não inferior à radioterapia isolada em sobrevida global. Com MGMT metilado, a sobrevida livre de eventos foi maior com temozolomida; sem metilação, foi maior com radioterapia, o que apoia o uso do MGMT na escolha do tratamento."
+  avaliacao_pdf:
+
+- titulo: "Short-Course Radiation plus Temozolomide in Elderly Patients with Glioblastoma"
+  autores: "Perry JR et al."
+  revista: N Engl J Med
+  ano: 2017
+  doi: 10.1056/NEJMoa1611977
+  pubmed: 28296618
+  tema: Neuro-oncologia
+  subtema: "Glioblastoma no idoso"
+  resumo: "Em pacientes de 65 anos ou mais com glioblastoma, acrescentar temozolomida à radioterapia curta (40 Gy em 15 frações) aumentou a sobrevida mediana (9,3 vs 7,6 meses) sem piorar a qualidade de vida. O ganho foi maior com MGMT metilado (13,5 vs 7,7 meses) e limítrofe sem metilação."
+  avaliacao_pdf:
+
+- titulo: "Bevacizumab plus radiotherapy-temozolomide for newly diagnosed glioblastoma (AVAglio)"
+  autores: "Chinot OL et al."
+  revista: N Engl J Med
+  ano: 2014
+  doi: 10.1056/NEJMoa1308345
+  pubmed: 24552318
+  tema: Neuro-oncologia
+  subtema: "Glioblastoma: antiangiogênicos e imunoterapia no tratamento inicial"
+  resumo: "No glioblastoma recém-diagnosticado, acrescentar bevacizumabe à radioquimioterapia aumentou a sobrevida livre de progressão (10,6 vs 6,2 meses) e manteve por mais tempo a qualidade de vida e o estado funcional, mas não aumentou a sobrevida global e trouxe mais eventos adversos graves."
+  avaliacao_pdf:
+
+- titulo: "A randomized trial of bevacizumab for newly diagnosed glioblastoma (RTOG 0825)"
+  autores: "Gilbert MR et al."
+  revista: N Engl J Med
+  ano: 2014
+  doi: 10.1056/NEJMoa1308573
+  pubmed: 24552317
+  tema: Neuro-oncologia
+  subtema: "Glioblastoma: antiangiogênicos e imunoterapia no tratamento inicial"
+  resumo: "Ensaio negativo: o bevacizumabe na primeira linha do glioblastoma não aumentou a sobrevida global; a sobrevida livre de progressão aumentou sem atingir a meta pré-especificada. Com o tempo, carga de sintomas, qualidade de vida e função neurocognitiva foram piores no grupo bevacizumabe."
+  avaliacao_pdf:
+
+- titulo: "Rindopepimut with temozolomide for patients with newly diagnosed, EGFRvIII-expressing glioblastoma (ACT IV)"
+  autores: "Weller M et al."
+  revista: Lancet Oncol
+  ano: 2017
+  doi: 10.1016/S1470-2045(17)30517-X
+  pubmed: 28844499
+  tema: Neuro-oncologia
+  subtema: "Glioblastoma: antiangiogênicos e imunoterapia no tratamento inicial"
+  resumo: "Ensaio negativo: no glioblastoma recém-diagnosticado com EGFRvIII, a vacina rindopepimut associada à temozolomida não aumentou a sobrevida (mediana de cerca de 20 meses nos dois grupos). O ensaio foi interrompido por futilidade."
+  avaliacao_pdf:
+
+- titulo: "Phase III trial of chemoradiotherapy with temozolomide plus nivolumab or placebo for newly diagnosed glioblastoma with methylated MGMT promoter (CheckMate 548)"
+  autores: "Lim M et al."
+  revista: Neuro Oncol
+  ano: 2022
+  doi: 10.1093/neuonc/noac116
+  pubmed: 35511454
+  tema: Neuro-oncologia
+  subtema: "Glioblastoma: antiangiogênicos e imunoterapia no tratamento inicial"
+  resumo: "Ensaio negativo: no glioblastoma com MGMT metilado ou indeterminado, acrescentar nivolumabe à radioterapia com temozolomida não aumentou a sobrevida livre de progressão nem a global e aumentou os eventos adversos grau 3–4 relacionados ao tratamento."
+  avaliacao_pdf:
+
+- titulo: "Radiotherapy combined with nivolumab or temozolomide for newly diagnosed glioblastoma with unmethylated MGMT promoter (CheckMate 498)"
+  autores: "Omuro A et al."
+  revista: Neuro Oncol
+  ano: 2023
+  doi: 10.1093/neuonc/noac099
+  pubmed: 35419607
+  tema: Neuro-oncologia
+  subtema: "Glioblastoma: antiangiogênicos e imunoterapia no tratamento inicial"
+  resumo: "Ensaio negativo: no glioblastoma com MGMT não metilado, substituir a temozolomida por nivolumabe associado à radioterapia resultou em sobrevida global menor (13,4 vs 14,9 meses). Reforça a radioquimioterapia com temozolomida como padrão mesmo sem metilação."
+  avaliacao_pdf:
+
+- titulo: "Bevacizumab alone and in combination with irinotecan in recurrent glioblastoma (BRAIN)"
+  autores: "Friedman HS et al."
+  revista: J Clin Oncol
+  ano: 2009
+  doi: 10.1200/JCO.2008.19.8721
+  pubmed: 19720927
+  tema: Neuro-oncologia
+  subtema: "Glioblastoma recorrente"
+  resumo: "Ensaio fase 2 não comparativo no glioblastoma recorrente: bevacizumabe isolado ou com irinotecano teve taxas de resposta de 28% e 38% e sobrevida livre de progressão em 6 meses de 43% e 50%, com toxicidade aceitável."
+  avaliacao_pdf:
+
+- titulo: "Single-agent bevacizumab or lomustine versus a combination of bevacizumab plus lomustine in patients with recurrent glioblastoma (BELOB trial)"
+  autores: "Taal W et al."
+  revista: Lancet Oncol
+  ano: 2014
+  doi: 10.1016/S1470-2045(14)70314-6
+  pubmed: 25035291
+  tema: Neuro-oncologia
+  subtema: "Glioblastoma recorrente"
+  resumo: "Ensaio fase 2 randomizado no glioblastoma recorrente: a combinação de bevacizumabe com lomustina atingiu os critérios para avançar a fase 3, mas o bevacizumabe isolado não justificou mais estudos. Originou o ensaio EORTC 26101."
+  avaliacao_pdf:
+
+- titulo: "Lomustine and Bevacizumab in Progressive Glioblastoma (EORTC 26101)"
+  autores: "Wick W et al."
+  revista: N Engl J Med
+  ano: 2017
+  doi: 10.1056/NEJMoa1707358
+  pubmed: 29141164
+  tema: Neuro-oncologia
+  subtema: "Glioblastoma recorrente"
+  resumo: "No glioblastoma em progressão, lomustina com bevacizumabe aumentou a sobrevida livre de progressão (4,2 vs 1,5 meses), mas não a global, em relação à lomustina isolada, com mais toxicidade grau 3–5 e sem efeito sobre qualidade de vida ou cognição."
+  avaliacao_pdf:
+
+- titulo: "NovoTTF-100A versus physician's choice chemotherapy in recurrent glioblastoma (EF-11)"
+  autores: "Stupp R et al."
+  revista: Eur J Cancer
+  ano: 2012
+  doi: 10.1016/j.ejca.2012.04.011
+  pubmed: 22608262
+  tema: Neuro-oncologia
+  subtema: "Glioblastoma recorrente"
+  resumo: "Primeiro ensaio controlado com campos elétricos de tratamento tumoral (TTFields) no glioblastoma recorrente: não houve ganho de sobrevida global em relação à quimioterapia escolhida pelo médico (6,6 vs 6,0 meses), mas a eficácia foi comparável, com menos toxicidade grave e melhor qualidade de vida."
+  avaliacao_pdf:
+
+- titulo: "Effect of Nivolumab vs Bevacizumab in Patients With Recurrent Glioblastoma (CheckMate 143)"
+  autores: "Reardon DA et al."
+  revista: JAMA Oncol
+  ano: 2020
+  doi: 10.1001/jamaoncol.2020.1024
+  pubmed: 32437507
+  tema: Neuro-oncologia
+  subtema: "Glioblastoma recorrente"
+  resumo: "Ensaio negativo: no glioblastoma recorrente, o nivolumabe não superou o bevacizumabe em sobrevida global (cerca de 10 meses nos dois grupos), e a taxa de resposta foi menor com nivolumabe (7,8% vs 23,1%). Primeiro grande ensaio de inibidor de checkpoint no glioblastoma."
+  avaliacao_pdf:
+
+- titulo: "Regorafenib compared with lomustine in patients with relapsed glioblastoma (REGOMA)"
+  autores: "Lombardi G et al."
+  revista: Lancet Oncol
+  ano: 2019
+  doi: 10.1016/S1470-2045(18)30675-2
+  pubmed: 30522967
+  tema: Neuro-oncologia
+  subtema: "Glioblastoma recorrente"
+  resumo: "Ensaio fase 2 randomizado aberto no glioblastoma recorrente: o regorafenibe aumentou a sobrevida global em relação à lomustina (7,4 vs 5,6 meses), com mais eventos adversos grau 3–4. Os autores defendem confirmação em fase 3 com poder adequado."
+  avaliacao_pdf:
+
+- titulo: "A randomized trial on dose-response in radiation therapy of low-grade cerebral glioma (EORTC 22844)"
+  autores: "Karim AB et al."
+  revista: Int J Radiat Oncol Biol Phys
+  ano: 1996
+  doi: 10.1016/s0360-3016(96)00352-5
+  pubmed: 8948338
+  tema: Neuro-oncologia
+  subtema: "Gliomas de baixo grau e IDH-mutantes"
+  resumo: "Ensaio negativo: no glioma de baixo grau, 59,4 Gy não foram melhores que 45 Gy em sobrevida global ou livre de progressão. Identificou fatores prognósticos, sobretudo o tamanho do tumor, base dos escores de risco posteriores."
+  avaliacao_pdf:
+
+- titulo: "Long-term efficacy of early versus delayed radiotherapy for low-grade astrocytoma and oligodendroglioma in adults (EORTC 22845)"
+  autores: "van den Bent MJ et al."
+  revista: Lancet
+  ano: 2005
+  doi: 10.1016/S0140-6736(05)67070-5
+  pubmed: 16168780
+  tema: Neuro-oncologia
+  subtema: "Gliomas de baixo grau e IDH-mutantes"
+  resumo: "No glioma de baixo grau do adulto, a radioterapia logo após a cirurgia prolongou a sobrevida livre de progressão (5,3 vs 3,4 anos) e melhorou o controle de crises em 1 ano, mas não alterou a sobrevida global (cerca de 7 anos). A radioterapia pode ser adiada em pacientes em boa condição e bem monitorados."
+  avaliacao_pdf:
+
+- titulo: "Radiation plus Procarbazine, CCNU, and Vincristine in Low-Grade Glioma (RTOG 9802)"
+  autores: "Buckner JC et al."
+  revista: N Engl J Med
+  ano: 2016
+  doi: 10.1056/NEJMoa1500925
+  pubmed: 27050206
+  tema: Neuro-oncologia
+  subtema: "Gliomas de baixo grau e IDH-mutantes"
+  resumo: "No glioma grau 2 de alto risco (menores de 40 anos com ressecção subtotal ou 40 anos ou mais), acrescentar PCV à radioterapia aumentou a sobrevida global mediana de 7,8 para 13,3 anos e a sobrevida livre de progressão em 10 anos de 21% para 51%. A histologia oligodendroglial foi prognóstico favorável."
+  avaliacao_pdf:
+
+- titulo: "Temozolomide chemotherapy versus radiotherapy in high-risk low-grade glioma (EORTC 22033-26033)"
+  autores: "Baumert BG et al."
+  revista: Lancet Oncol
+  ano: 2016
+  doi: 10.1016/S1470-2045(16)30313-8
+  pubmed: 27686946
+  tema: Neuro-oncologia
+  subtema: "Gliomas de baixo grau e IDH-mutantes"
+  resumo: "No glioma de baixo grau de alto risco, temozolomida isolada e radioterapia isolada não diferiram na sobrevida livre de progressão (39 vs 46 meses). Análises exploratórias por subtipo molecular sugeriram prognósticos distintos; a sobrevida global ainda não estava madura."
+  avaliacao_pdf:
+
+- titulo: "Vorasidenib in IDH1- or IDH2-Mutant Low-Grade Glioma (INDIGO)"
+  autores: "Mellinghoff IK et al."
+  revista: N Engl J Med
+  ano: 2023
+  doi: 10.1056/NEJMoa2304194
+  pubmed: 37272516
+  tema: Neuro-oncologia
+  subtema: "Gliomas de baixo grau e IDH-mutantes"
+  resumo: "No glioma grau 2 IDH-mutante residual ou recorrente, apenas operado, o vorasidenibe (inibidor de IDH1/IDH2) aumentou a sobrevida livre de progressão (27,7 vs 11,1 meses) e retardou a próxima intervenção. Elevação de ALT grau 3 ou mais ocorreu em 9,6%."
+  avaliacao_pdf:
+
+- titulo: "Phase III trial of chemoradiotherapy for anaplastic oligodendroglioma: long-term results of RTOG 9402"
+  autores: "Cairncross G et al."
+  revista: J Clin Oncol
+  ano: 2013
+  doi: 10.1200/JCO.2012.43.2674
+  pubmed: 23071247
+  tema: Neuro-oncologia
+  subtema: "Gliomas anaplásicos e oligodendrogliomas"
+  resumo: "Resultados de longo prazo no oligodendroglioma anaplásico: na coorte toda, acrescentar PCV à radioterapia não aumentou a sobrevida; nos tumores com codeleção 1p/19q, a sobrevida mediana dobrou (14,7 vs 7,3 anos). A conclusão sobre a codeleção vem de análise não planejada."
+  avaliacao_pdf:
+
+- titulo: "Adjuvant procarbazine, lomustine, and vincristine chemotherapy in newly diagnosed anaplastic oligodendroglioma: long-term follow-up of EORTC 26951"
+  autores: "van den Bent MJ et al."
+  revista: J Clin Oncol
+  ano: 2013
+  doi: 10.1200/JCO.2012.43.2229
+  pubmed: 23071237
+  tema: Neuro-oncologia
+  subtema: "Gliomas anaplásicos e oligodendrogliomas"
+  resumo: "Resultados de longo prazo nos tumores oligodendrogliais anaplásicos: seis ciclos de PCV após a radioterapia aumentaram a sobrevida global e a livre de progressão, com tendência a maior benefício nos tumores com codeleção 1p/19q. Junto com o RTOG 9402, firmou a radioterapia com PCV nos oligodendrogliomas codeletados."
+  avaliacao_pdf:
+
+- titulo: "NOA-04 randomized phase III trial of sequential radiochemotherapy of anaplastic glioma with procarbazine, lomustine, and vincristine or temozolomide"
+  autores: "Wick W et al."
+  revista: J Clin Oncol
+  ano: 2009
+  doi: 10.1200/JCO.2009.23.6497
+  pubmed: 19901110
+  tema: Neuro-oncologia
+  subtema: "Gliomas anaplásicos e oligodendrogliomas"
+  resumo: "No glioma anaplásico, começar com radioterapia ou com quimioterapia (PCV ou temozolomida) deu resultados semelhantes em tempo até falha, sobrevida livre de progressão e sobrevida global. A mutação de IDH1 foi o fator prognóstico mais forte, acima da codeleção 1p/19q e da metilação do MGMT."
+  avaliacao_pdf:
+
+- titulo: "Interim results from the CATNON trial (EORTC study 26053-22054) of concurrent and adjuvant temozolomide in 1p/19q non-co-deleted anaplastic glioma"
+  autores: "van den Bent MJ et al."
+  revista: Lancet
+  ano: 2017
+  doi: 10.1016/S0140-6736(17)31442-3
+  pubmed: 28801186
+  tema: Neuro-oncologia
+  subtema: "Gliomas anaplásicos e oligodendrogliomas"
+  resumo: "Análise interina no glioma anaplásico sem codeleção 1p/19q: temozolomida adjuvante após a radioterapia aumentou a sobrevida global (sobrevida em 5 anos de 56% vs 44%). O papel da temozolomida concomitante ficou para análise posterior."
+  avaliacao_pdf:
+
+- titulo: "Adjuvant and concurrent temozolomide for 1p/19q non-co-deleted anaplastic glioma (CATNON): second interim analysis"
+  autores: "van den Bent MJ et al."
+  revista: Lancet Oncol
+  ano: 2021
+  doi: 10.1016/S1470-2045(21)00090-5
+  pubmed: 34000245
+  tema: Neuro-oncologia
+  subtema: "Gliomas anaplásicos e oligodendrogliomas"
+  resumo: "Segunda análise interina: no glioma anaplásico sem codeleção 1p/19q, a temozolomida adjuvante aumentou a sobrevida (82,3 vs 46,9 meses), enquanto a temozolomida concomitante à radioterapia não trouxe benefício. O ganho dependeu da mutação de IDH1/IDH2."
+  avaliacao_pdf:
+
+- titulo: "Phase III study of craniospinal radiation therapy followed by adjuvant chemotherapy for newly diagnosed average-risk medulloblastoma"
+  autores: "Packer RJ et al."
+  revista: J Clin Oncol
+  ano: 2006
+  doi: 10.1200/JCO.2006.06.4980
+  pubmed: 16943538
+  tema: Neuro-oncologia
+  subtema: "Neuro-oncologia pediátrica e terapias-alvo"
+  resumo: "Ensaio fase 3 no meduloblastoma de risco padrão em crianças e jovens de 3 a 21 anos: radioterapia craniospinal em dose reduzida (23,4 Gy) com reforço na fossa posterior e quimioterapia resultou em sobrevida livre de eventos em 5 anos de 81% e sobrevida de 86%, sem diferença entre os dois esquemas de quimioterapia."
+  avaliacao_pdf:
+
+- titulo: "Dabrafenib plus Trametinib in Pediatric Glioma with BRAF V600 Mutations"
+  autores: "Bouffet E et al."
+  revista: N Engl J Med
+  ano: 2023
+  doi: 10.1056/NEJMoa2303815
+  pubmed: 37733309
+  tema: Neuro-oncologia
+  subtema: "Neuro-oncologia pediátrica e terapias-alvo"
+  resumo: "Ensaio fase 2 randomizado no glioma pediátrico de baixo grau com mutação BRAF V600: em primeira linha, dabrafenibe com trametinibe superou carboplatina com vincristina em resposta (47% vs 11%) e sobrevida livre de progressão (20,1 vs 7,4 meses), com menos eventos adversos grau 3 ou mais (47% vs 94%)."
+  avaliacao_pdf:
+
+- titulo: "The type II RAF inhibitor tovorafenib in relapsed/refractory pediatric low-grade glioma (FIREFLY-1)"
+  autores: "Kilburn LB et al."
+  revista: Nat Med
+  ano: 2024
+  doi: 10.1038/s41591-023-02668-y
+  pubmed: 37978284
+  tema: Neuro-oncologia
+  subtema: "Neuro-oncologia pediátrica e terapias-alvo"
+  resumo: "Ensaio fase 2 de braço único no glioma pediátrico de baixo grau com alteração de BRAF, recidivado ou refratário: o tovorafenibe, inibidor RAF tipo II, teve resposta de 67% pelos critérios RANO-HGG e de 51% pelos critérios RAPNO. Mudança na cor do cabelo, elevação de CPK e anemia foram comuns."
+  avaliacao_pdf:
+
+- titulo: "Dabrafenib plus trametinib in patients with BRAF V600E-mutant low-grade and high-grade glioma (ROAR)"
+  autores: "Wen PY et al."
+  revista: Lancet Oncol
+  ano: 2022
+  doi: 10.1016/S1470-2045(21)00578-7
+  pubmed: 34838156
+  tema: Neuro-oncologia
+  subtema: "Neuro-oncologia pediátrica e terapias-alvo"
+  resumo: "Ensaio fase 2 de braço único em adultos com glioma recorrente ou refratário com BRAF V600E: dabrafenibe com trametinibe teve resposta objetiva em 33% dos gliomas de alto grau e 69% dos de baixo grau. Apoia a pesquisa rotineira de BRAF V600E nos gliomas."
+  avaliacao_pdf:
+
+- titulo: "BRAF-MEK Inhibition in Newly Diagnosed Papillary Craniopharyngiomas"
+  autores: "Brastianos PK et al."
+  revista: N Engl J Med
+  ano: 2023
+  doi: 10.1056/NEJMoa2213329
+  pubmed: 37437144
+  tema: Neuro-oncologia
+  subtema: "Neuro-oncologia pediátrica e terapias-alvo"
+  resumo: "Ensaio fase 2 pequeno, de braço único, no craniofaringioma papilar recém-diagnosticado com BRAF V600E: vemurafenibe com cobimetinibe levou a resposta parcial ou melhor em 15 de 16 pacientes, com redução mediana de 91% do volume tumoral."
+  avaliacao_pdf:
+
+- titulo: "Selumetinib in Children with Inoperable Plexiform Neurofibromas"
+  autores: "Gross AM et al."
+  revista: N Engl J Med
+  ano: 2020
+  doi: 10.1056/NEJMoa1912735
+  pubmed: 32187457
+  tema: Neuro-oncologia
+  subtema: "Neuro-oncologia pediátrica e terapias-alvo"
+  resumo: "Ensaio fase 2 em crianças com NF1 e neurofibroma plexiforme inoperável: o selumetinibe (inibidor de MEK) causou resposta parcial confirmada em 70%, em geral durável, com melhora da dor, da função e da qualidade de vida."
+  avaliacao_pdf:
+
+- titulo: "Efficacy and safety of everolimus for subependymal giant cell astrocytomas associated with tuberous sclerosis complex (EXIST-1)"
+  autores: "Franz DN et al."
+  revista: Lancet
+  ano: 2013
+  doi: 10.1016/S0140-6736(12)61134-9
+  pubmed: 23158522
+  tema: Neuro-oncologia
+  subtema: "Neuro-oncologia pediátrica e terapias-alvo"
+  resumo: "No astrocitoma subependimário de células gigantes do complexo da esclerose tuberosa, o everolimo (inibidor de mTOR) reduziu o volume tumoral em pelo menos 50% em 35% dos pacientes, contra nenhum com placebo. Os efeitos adversos foram sobretudo leves, como úlceras orais e estomatite."
+  avaliacao_pdf:
+
+- titulo: "A randomized trial of surgery in the treatment of single metastases to the brain"
+  autores: "Patchell RA et al."
+  revista: N Engl J Med
+  ano: 1990
+  doi: 10.1056/NEJM199002223220802
+  pubmed: 2405271
+  tema: Neuro-oncologia
+  subtema: "Metástases cerebrais: cirurgia e radioterapia"
+  resumo: "Ensaio clássico na metástase cerebral única: ressecção cirúrgica seguida de radioterapia de crânio total, comparada a biópsia com radioterapia, reduziu a recidiva local (20% vs 52%), aumentou a sobrevida (40 vs 15 semanas) e prolongou a independência funcional."
+  avaliacao_pdf:
+
+- titulo: "Postoperative radiotherapy in the treatment of single metastases to the brain"
+  autores: "Patchell RA et al."
+  revista: JAMA
+  ano: 1998
+  doi: 10.1001/jama.280.17.1485
+  pubmed: 9809728
+  tema: Neuro-oncologia
+  subtema: "Metástases cerebrais: cirurgia e radioterapia"
+  resumo: "Após a ressecção completa de metástase cerebral única, a radioterapia de crânio total reduziu a recidiva intracraniana (18% vs 70%), tanto no leito cirúrgico quanto em outros locais, e as mortes por causa neurológica, mas não aumentou a sobrevida global nem o tempo de independência funcional."
+  avaliacao_pdf:
+
+- titulo: "Whole brain radiation therapy with or without stereotactic radiosurgery boost for patients with one to three brain metastases (RTOG 9508)"
+  autores: "Andrews DW et al."
+  revista: Lancet
+  ano: 2004
+  doi: 10.1016/S0140-6736(04)16250-8
+  pubmed: 15158627
+  tema: Neuro-oncologia
+  subtema: "Metástases cerebrais: cirurgia e radioterapia"
+  resumo: "Em pacientes com 1 a 3 metástases cerebrais, a radiocirurgia somada à radioterapia de crânio total melhorou o estado funcional (KPS) em 6 meses e, nos casos de metástase única irressecável, a sobrevida (6,5 vs 4,9 meses, em análise univariada)."
+  avaliacao_pdf:
+
+- titulo: "Stereotactic radiosurgery plus whole-brain radiation therapy vs stereotactic radiosurgery alone for treatment of brain metastases"
+  autores: "Aoyama H et al."
+  revista: JAMA
+  ano: 2006
+  doi: 10.1001/jama.295.21.2483
+  pubmed: 16757720
+  tema: Neuro-oncologia
+  subtema: "Metástases cerebrais: cirurgia e radioterapia"
+  resumo: "Em pacientes com 1 a 4 metástases cerebrais, acrescentar radioterapia de crânio total à radiocirurgia não aumentou a sobrevida, mas reduziu a recidiva intracraniana em 12 meses (47% vs 76%) e a necessidade de tratamento de resgate. Sustenta a radiocirurgia isolada com vigilância."
+  avaliacao_pdf:
+
+- titulo: "Neurocognition in patients with brain metastases treated with radiosurgery or radiosurgery plus whole-brain irradiation"
+  autores: "Chang EL et al."
+  revista: Lancet Oncol
+  ano: 2009
+  doi: 10.1016/S1470-2045(09)70263-3
+  pubmed: 19801201
+  tema: Neuro-oncologia
+  subtema: "Metástases cerebrais: cirurgia e radioterapia"
+  resumo: "Pequeno ensaio interrompido precocemente: em 1 a 3 metástases cerebrais, a radiocirurgia associada à radioterapia de crânio total aumentou o risco de declínio de aprendizado e memória em 4 meses em relação à radiocirurgia isolada, apesar de melhor controle intracraniano. Os autores recomendam radiocirurgia com acompanhamento próximo."
+  avaliacao_pdf:
+
+- titulo: "Adjuvant whole-brain radiotherapy versus observation after radiosurgery or surgical resection of one to three cerebral metastases (EORTC 22952-26001)"
+  autores: "Kocher M et al."
+  revista: J Clin Oncol
+  ano: 2011
+  doi: 10.1200/JCO.2010.30.1655
+  pubmed: 21041710
+  tema: Neuro-oncologia
+  subtema: "Metástases cerebrais: cirurgia e radioterapia"
+  resumo: "Após radiocirurgia ou cirurgia de 1 a 3 metástases cerebrais, a radioterapia de crânio total adjuvante reduziu as recidivas intracranianas e as mortes por causa neurológica, mas não prolongou a independência funcional nem a sobrevida global (cerca de 11 meses nos dois grupos)."
+  avaliacao_pdf:
+
+- titulo: "Effect of Radiosurgery Alone vs Radiosurgery With Whole Brain Radiation Therapy on Cognitive Function in Patients With 1 to 3 Brain Metastases (N0574)"
+  autores: "Brown PD et al."
+  revista: JAMA
+  ano: 2016
+  doi: 10.1001/jama.2016.9839
+  pubmed: 27458945
+  tema: Neuro-oncologia
+  subtema: "Metástases cerebrais: cirurgia e radioterapia"
+  resumo: "Em 1 a 3 metástases cerebrais, a radiocirurgia isolada causou menos deterioração cognitiva em 3 meses que a radiocirurgia com radioterapia de crânio total, sem diferença de sobrevida global; o benefício cognitivo persistiu nos sobreviventes de longo prazo. Apoia a radiocirurgia isolada como estratégia preferida."
+  avaliacao_pdf:
+
+- titulo: "Postoperative stereotactic radiosurgery compared with whole brain radiotherapy for resected metastatic brain disease (N107C)"
+  autores: "Brown PD et al."
+  revista: Lancet Oncol
+  ano: 2017
+  doi: 10.1016/S1470-2045(17)30441-2
+  pubmed: 28687377
+  tema: Neuro-oncologia
+  subtema: "Metástases cerebrais: cirurgia e radioterapia"
+  resumo: "Após a ressecção de metástase cerebral, a radiocirurgia da cavidade causou menos declínio cognitivo em 6 meses que a radioterapia de crânio total (52% vs 85%), com sobrevida global semelhante. Tornou-se uma das opções padrão no pós-operatório."
+  avaliacao_pdf:
+
+- titulo: "Post-operative stereotactic radiosurgery versus observation for completely resected brain metastases"
+  autores: "Mahajan A et al."
+  revista: Lancet Oncol
+  ano: 2017
+  doi: 10.1016/S1470-2045(17)30414-X
+  pubmed: 28687375
+  tema: Neuro-oncologia
+  subtema: "Metástases cerebrais: cirurgia e radioterapia"
+  resumo: "Ensaio de centro único: após a ressecção completa de 1 a 3 metástases cerebrais, a radiocirurgia da cavidade aumentou a ausência de recidiva local em 12 meses (72% vs 43%) em relação à observação, sem eventos adversos relevantes. Alternativa à radioterapia de crânio total."
+  avaliacao_pdf:
+
+- titulo: "Stereotactic radiosurgery for patients with multiple brain metastases (JLGK0901)"
+  autores: "Yamamoto M et al."
+  revista: Lancet Oncol
+  ano: 2014
+  doi: 10.1016/S1470-2045(14)70061-0
+  pubmed: 24621620
+  tema: Neuro-oncologia
+  subtema: "Metástases cerebrais: cirurgia e radioterapia"
+  resumo: "Estudo prospectivo observacional, não randomizado: com radiocirurgia isolada, a sobrevida de pacientes com 5 a 10 metástases cerebrais foi não inferior à de pacientes com 2 a 4, com taxas semelhantes de eventos adversos. Sugere que a radiocirurgia pode ser alternativa à radioterapia de crânio total em até 10 metástases."
+  avaliacao_pdf:
+
+- titulo: "Dexamethasone and supportive care with or without whole brain radiotherapy in non-small cell lung cancer with brain metastases (QUARTZ)"
+  autores: "Mulvenna P et al."
+  revista: Lancet
+  ano: 2016
+  doi: 10.1016/S0140-6736(16)30825-X
+  pubmed: 27604504
+  tema: Neuro-oncologia
+  subtema: "Metástases cerebrais: cirurgia e radioterapia"
+  resumo: "No câncer de pulmão não pequenas células com metástases cerebrais não candidatas a cirurgia ou radiocirurgia, acrescentar radioterapia de crânio total à dexametasona e aos cuidados de suporte não melhorou a sobrevida nem a qualidade de vida, com diferença de apenas cerca de 5 dias de vida ajustados pela qualidade. Questiona a radioterapia de crânio total nesse grupo."
+  avaliacao_pdf:
+
+- titulo: "Memantine for the prevention of cognitive dysfunction in patients receiving whole-brain radiotherapy (RTOG 0614)"
+  autores: "Brown PD et al."
+  revista: Neuro Oncol
+  ano: 2013
+  doi: 10.1093/neuonc/not114
+  pubmed: 23956241
+  tema: Neuro-oncologia
+  subtema: "Neuroproteção na radioterapia e cuidados de suporte"
+  resumo: "Na radioterapia de crânio total, a memantina foi bem tolerada e reduziu o declínio da memória tardia em 24 semanas, sem significância estatística, possivelmente pela grande perda de seguimento (poder de 35%). Ainda assim retardou o declínio cognitivo e preservou memória, função executiva e velocidade de processamento."
+  avaliacao_pdf:
+
+- titulo: "Hippocampal Avoidance During Whole-Brain Radiotherapy Plus Memantine for Patients With Brain Metastases (NRG Oncology CC001)"
+  autores: "Brown PD et al."
+  revista: J Clin Oncol
+  ano: 2020
+  doi: 10.1200/JCO.19.02767
+  pubmed: 32058845
+  tema: Neuro-oncologia
+  subtema: "Neuroproteção na radioterapia e cuidados de suporte"
+  resumo: "Em metástases cerebrais fora da região hipocampal, a radioterapia de crânio total com preservação do hipocampo, associada à memantina, reduziu a falha cognitiva (sobretudo função executiva e memória) e os sintomas relatados pelos pacientes, sem diferença de sobrevida ou controle intracraniano. Tornou-se padrão quando o crânio total é indicado."
+  avaliacao_pdf:
+
+- titulo: "Dose-effect relationship of dexamethasone on Karnofsky performance in metastatic brain tumors"
+  autores: "Vecht CJ et al."
+  revista: Neurology
+  ano: 1994
+  doi: 10.1212/wnl.44.4.675
+  pubmed: 8164824
+  tema: Neuro-oncologia
+  subtema: "Neuroproteção na radioterapia e cuidados de suporte"
+  resumo: "Em pacientes com metástases cerebrais sem sinais de herniação iminente, dexametasona 4 ou 8 mg/dia trouxe melhora do Karnofsky em 1 semana semelhante à de 16 mg/dia, e os efeitos tóxicos foram dependentes da dose, mais frequentes com 16 mg/dia. Base para usar a menor dose eficaz de corticoide."
+  avaliacao_pdf:
+
+- titulo: "Randomized double-blind placebo-controlled trial of bevacizumab therapy for radiation necrosis of the central nervous system"
+  autores: "Levin VA et al."
+  revista: Int J Radiat Oncol Biol Phys
+  ano: 2011
+  doi: 10.1016/j.ijrobp.2009.12.061
+  pubmed: 20399573
+  tema: Neuro-oncologia
+  subtema: "Neuroproteção na radioterapia e cuidados de suporte"
+  resumo: "Ensaio pequeno, duplo-cego e controlado por placebo, com cruzamento: todos os pacientes tratados com bevacizumabe tiveram redução das alterações de radionecrose na ressonância e melhora neurológica, contra nenhum com placebo. Evidência inicial que apoia o bevacizumabe na radionecrose do sistema nervoso central."
+  avaliacao_pdf:
+
+- titulo: "Combined Nivolumab and Ipilimumab in Melanoma Metastatic to the Brain (CheckMate 204)"
+  autores: "Tawbi HA et al."
+  revista: N Engl J Med
+  ano: 2018
+  doi: 10.1056/NEJMoa1805453
+  pubmed: 30134131
+  tema: Neuro-oncologia
+  subtema: "Metástases cerebrais: terapia sistêmica e doença leptomeníngea"
+  resumo: "Ensaio fase 2 de braço único em melanoma com metástases cerebrais não tratadas e assintomáticas: nivolumabe com ipilimumabe teve benefício clínico intracraniano em 57% (resposta completa em 26%), concordante com a resposta extracraniana. Eventos adversos grau 3–4 ocorreram em 55%."
+  avaliacao_pdf:
+
+- titulo: "Combination nivolumab and ipilimumab or nivolumab alone in melanoma brain metastases (ABC)"
+  autores: "Long GV et al."
+  revista: Lancet Oncol
+  ano: 2018
+  doi: 10.1016/S1470-2045(18)30139-6
+  pubmed: 29602646
+  tema: Neuro-oncologia
+  subtema: "Metástases cerebrais: terapia sistêmica e doença leptomeníngea"
+  resumo: "Ensaio fase 2 randomizado em metástases cerebrais de melanoma: nivolumabe com ipilimumabe teve resposta intracraniana de 46% em pacientes assintomáticos não tratados, contra 20% com nivolumabe isolado; na coorte não randomizada com metástases sintomáticas, leptomeníngeas ou após falha do tratamento local, o nivolumabe teve resposta de 6%. Apoia a combinação em primeira linha nas metástases assintomáticas."
+  avaliacao_pdf:
+
+- titulo: "Clinical trial of proton craniospinal irradiation for leptomeningeal metastases"
+  autores: "Yang TJ et al."
+  revista: Neuro Oncol
+  ano: 2021
+  doi: 10.1093/neuonc/noaa152
+  pubmed: 32592583
+  tema: Neuro-oncologia
+  subtema: "Metástases cerebrais: terapia sistêmica e doença leptomeníngea"
+  resumo: "Ensaio fase 1 pequeno: a radioterapia craniospinal hipofracionada com prótons foi segura em pacientes com doença leptomeníngea de tumores sólidos, com sobrevida livre de progressão no sistema nervoso central de 7 meses e controle duradouro em alguns pacientes."
+  avaliacao_pdf:
+
+- titulo: "High-dose cytarabine plus high-dose methotrexate versus high-dose methotrexate alone in patients with primary CNS lymphoma (IELSG20)"
+  autores: "Ferreri AJ et al."
+  revista: Lancet
+  ano: 2009
+  doi: 10.1016/S0140-6736(09)61416-1
+  pubmed: 19767089
+  tema: Neuro-oncologia
+  subtema: "Linfoma primário do sistema nervoso central"
+  resumo: "Ensaio fase 2 randomizado em pacientes de até 75 anos com linfoma primário do sistema nervoso central: acrescentar citarabina em alta dose ao metotrexato em alta dose aumentou a remissão completa (46% vs 18%), com mais toxicidade hematológica. Firmou a base da poliquimioterapia com metotrexato."
+  avaliacao_pdf:
+
+- titulo: "High-dose methotrexate with or without whole brain radiotherapy for primary CNS lymphoma (G-PCNSL-SG-1)"
+  autores: "Thiel E et al."
+  revista: Lancet Oncol
+  ano: 2010
+  doi: 10.1016/S1470-2045(10)70229-1
+  pubmed: 20970380
+  tema: Neuro-oncologia
+  subtema: "Linfoma primário do sistema nervoso central"
+  resumo: "Ensaio de não inferioridade no linfoma primário do sistema nervoso central: omitir a radioterapia de crânio total após quimioterapia com metotrexato não alterou de forma significativa a sobrevida global, mas a não inferioridade não foi comprovada. A radioterapia aumentou a sobrevida livre de progressão à custa de mais neurotoxicidade nos sobreviventes de longo prazo."
+  avaliacao_pdf:
+
+- titulo: "Chemoimmunotherapy with methotrexate, cytarabine, thiotepa, and rituximab (MATRix regimen) in patients with primary CNS lymphoma (IELSG32)"
+  autores: "Ferreri AJ et al."
+  revista: Lancet Haematol
+  ano: 2016
+  doi: 10.1016/S2352-3026(16)00036-3
+  pubmed: 27132696
+  tema: Neuro-oncologia
+  subtema: "Linfoma primário do sistema nervoso central"
+  resumo: "Ensaio fase 2 randomizado em pacientes de até 70 anos com linfoma primário do sistema nervoso central: o esquema MATRix (metotrexato, citarabina, tiotepa e rituximabe) teve remissão completa de 49%, contra 23% com metotrexato e citarabina e 30% com o acréscimo de rituximabe, com mais toxicidade hematológica grau 4. Tornou-se referência de indução."
+  avaliacao_pdf:
+
+- titulo: "Radiotherapy or Autologous Stem-Cell Transplantation for Primary CNS Lymphoma in Patients 60 Years of Age and Younger (PRECIS)"
+  autores: "Houillier C et al."
+  revista: J Clin Oncol
+  ano: 2019
+  doi: 10.1200/JCO.18.00306
+  pubmed: 30785830
+  tema: Neuro-oncologia
+  subtema: "Linfoma primário do sistema nervoso central"
+  resumo: "Ensaio fase 2 randomizado no linfoma primário do sistema nervoso central em pacientes de até 60 anos: radioterapia de crânio total e transplante autólogo foram consolidações eficazes; a sobrevida livre de progressão em 2 anos tendeu a favorecer o transplante (87% vs 63%). Houve declínio cognitivo após radioterapia e mais mortes tóxicas após transplante."
+  avaliacao_pdf:
+
+- titulo: "Rituximab in patients with primary CNS lymphoma (HOVON 105/ALLG NHL 24)"
+  autores: "Bromberg JEC et al."
+  revista: Lancet Oncol
+  ano: 2019
+  doi: 10.1016/S1470-2045(18)30747-2
+  pubmed: 30630772
+  tema: Neuro-oncologia
+  subtema: "Linfoma primário do sistema nervoso central"
+  resumo: "Ensaio negativo: no linfoma primário do sistema nervoso central, acrescentar rituximabe à quimioterapia MBVP não aumentou a sobrevida livre de eventos. Os autores concluem que o resultado não apoia o rituximabe como parte do tratamento padrão."
+  avaliacao_pdf:
+
