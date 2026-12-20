@@ -7077,3 +7077,667 @@
   resumo: "Ensaio negativo: no linfoma primário do sistema nervoso central, acrescentar rituximabe à quimioterapia MBVP não aumentou a sobrevida livre de eventos. Os autores concluem que o resultado não apoia o rituximabe como parte do tratamento padrão."
   avaliacao_pdf:
 
+
+# ----------------------------------------------------------------------
+# NEUROINFECÇÃO — ensaios clínicos e estudos epidemiológicos por subtema
+# ----------------------------------------------------------------------
+- titulo: "Clinical features and prognostic factors in adults with bacterial meningitis"
+  autores: "van de Beek D et al."
+  revista: N Engl J Med
+  ano: 2004
+  doi: 10.1056/NEJMoa040845
+  pubmed: 15509818
+  tema: Neuroinfecção
+  subtema: "Meningite bacteriana: clínica, corticoide e carga global"
+  resumo: "Coorte nacional holandesa com 696 episódios de meningite bacteriana comunitária em adultos (pneumococo em 51%, meningococo em 37%). A tríade clássica de febre, rigidez de nuca e alteração do estado mental esteve presente em apenas 44%, mas 95% tinham ao menos dois de quatro sintomas (cefaleia, febre, rigidez de nuca, alteração mental). A mortalidade foi de 21% (30% no pneumococo vs 7% no meningococo); comprometimento sistêmico, rebaixamento de consciência e pneumococo foram os principais preditores de desfecho desfavorável."
+  avaliacao_pdf:
+
+- titulo: "Dexamethasone in adults with bacterial meningitis"
+  autores: "de Gans J et al."
+  revista: N Engl J Med
+  ano: 2002
+  doi: 10.1056/NEJMoa021334
+  pubmed: 12432041
+  tema: Neuroinfecção
+  subtema: "Meningite bacteriana: clínica, corticoide e carga global"
+  resumo: "Ensaio multicêntrico com 301 adultos: dexametasona antes ou junto da primeira dose de antibiótico reduziu desfecho desfavorável (RR 0,59) e mortalidade (RR 0,48). O benefício concentrou-se na meningite pneumocócica (desfecho desfavorável 26% vs 52%), sem aumento de sangramento digestivo. Base da recomendação de dexametasona adjuvante em adultos de países de alta renda."
+  avaliacao_pdf:
+
+- titulo: "Dexamethasone in Vietnamese adolescents and adults with bacterial meningitis"
+  autores: "Nguyen TH et al."
+  revista: N Engl J Med
+  ano: 2007
+  doi: 10.1056/NEJMoa070852
+  pubmed: 18077808
+  tema: Neuroinfecção
+  subtema: "Meningite bacteriana: clínica, corticoide e carga global"
+  resumo: "Ensaio com 435 adolescentes e adultos no Vietnã: na análise por intenção de tratar, a dexametasona não reduziu significativamente a morte em 1 mês nem morte ou incapacidade em 6 meses. Nos 300 pacientes com meningite bacteriana confirmada, houve redução da morte em 1 mês (RR 0,43) e de morte ou incapacidade em 6 meses; o efeito não apareceu nos casos prováveis, o que reforça a importância da confirmação microbiológica."
+  avaliacao_pdf:
+
+- titulo: "Corticosteroids for bacterial meningitis in adults in sub-Saharan Africa"
+  autores: "Scarborough M et al."
+  revista: N Engl J Med
+  ano: 2007
+  doi: 10.1056/NEJMoa065711
+  pubmed: 18077809
+  tema: Neuroinfecção
+  subtema: "Meningite bacteriana: clínica, corticoide e carga global"
+  resumo: "Ensaio no Malawi com 465 adultos, 90% com HIV: a dexametasona não reduziu a mortalidade em 40 dias (OR 1,14), nem na meningite pneumocócica comprovada, e não melhorou incapacidade nem audição. Mostra que o benefício do corticoide visto na Europa não se transfere para populações com alta prevalência de HIV e chegada tardia ao hospital."
+  avaliacao_pdf:
+
+- titulo: "Induced hypothermia in severe bacterial meningitis"
+  autores: "Mourvillier B et al."
+  revista: JAMA
+  ano: 2013
+  doi: 10.1001/jama.2013.280506
+  pubmed: 24105303
+  tema: Neuroinfecção
+  subtema: "Meningite bacteriana: clínica, corticoide e carga global"
+  resumo: "Ensaio francês em adultos comatosos com meningite bacteriana grave (77% pneumocócica): a hipotermia moderada (temperatura média de 33,3 °C em 24 horas) foi interrompida após 98 pacientes por excesso de mortalidade (51% vs 31%; RR 1,99). Desfecho desfavorável em 3 meses de 86% vs 74%, sem diferença significativa. Conclusão: a hipotermia não melhorou o desfecho e pode ser prejudicial."
+  avaliacao_pdf:
+
+- titulo: "Global, regional, and national burden of meningitis, 1990-2016 (GBD 2016)"
+  autores: "GBD 2016 Meningitis Collaborators"
+  revista: Lancet Neurol
+  ano: 2018
+  doi: 10.1016/S1474-4422(18)30387-9
+  pubmed: 30507391
+  tema: Neuroinfecção
+  subtema: "Meningite bacteriana: clínica, corticoide e carga global"
+  resumo: "Estimativa do Global Burden of Disease: as mortes por meningite caíram 21% entre 1990 e 2016 (de cerca de 403 mil para 318 mil), enquanto os casos subiram de 2,50 para 2,82 milhões. O Haemophilus influenzae tipo b teve a maior queda; o pneumococo respondeu pela maior incapacidade nos sobreviventes; a maior carga está no cinturão africano da meningite. Os autores concluem que o progresso está atrás de outras doenças preveníveis por vacina."
+  avaliacao_pdf:
+
+- titulo: "Impact of meningococcal C conjugate vaccination four years after introduction of routine childhood immunization in Brazil"
+  autores: "Andrade AL et al."
+  revista: Vaccine
+  ano: 2017
+  doi: 10.1016/j.vaccine.2017.03.010
+  pubmed: 28318769
+  tema: Neuroinfecção
+  subtema: "Vacinação e epidemiologia das meningites no Brasil"
+  resumo: "Série temporal nacional com 18.136 casos de meningococo C: quatro anos depois da vacina conjugada entrar no PNI (2010), a incidência caiu 67% em menores de 1 ano, 92% entre 12 e 23 meses e 65% entre 2 e 4 anos, com cerca de 955 casos evitados em menores de 40 anos. O padrão no estado de São Paulo foi semelhante; o estudo serve de base para avaliar o reforço em adolescentes."
+  avaliacao_pdf:
+
+- titulo: "Impact of meningococcal C conjugate vaccine on incidence of invasive meningococcal disease in an 18-year time series in Brazil and in distinct Brazilian regions"
+  autores: "Cruz MC et al."
+  revista: Trop Med Int Health
+  ano: 2022
+  doi: 10.1111/tmi.13718
+  pubmed: 34997999
+  tema: Neuroinfecção
+  subtema: "Vacinação e epidemiologia das meningites no Brasil"
+  resumo: "Série temporal de 18 anos (2001–2018) da doença meningocócica invasiva no Brasil: a incidência já caía em todas as regiões antes da vacina conjugada C. Depois da introdução, a incidência do sorogrupo C em menores de 5 anos caiu significativamente no Norte, Sudeste e Centro-Oeste, mas não houve redução adicional clara no Nordeste e no Sul. Os autores defendem estratégias de controle regionais e múltiplas."
+  avaliacao_pdf:
+
+- titulo: "Impact of vaccination during an epidemic of serogroup C meningococcal disease in Salvador, Brazil"
+  autores: "Cardoso CW et al."
+  revista: Vaccine
+  ano: 2012
+  doi: 10.1016/j.vaccine.2012.06.044
+  pubmed: 22749604
+  tema: Neuroinfecção
+  subtema: "Vacinação e epidemiologia das meningites no Brasil"
+  resumo: "Durante epidemia de meningococo C em Salvador (incidência de 0,1 para 4,1/100 mil entre 2000–2006 e 2010), a Bahia introduziu a vacina conjugada C na rotina infantil e fez vacinação em massa dos 10 aos 24 anos. A incidência caiu em menores de 5 anos; entre 10 e 24 anos, a efetividade de uma dose foi de 100% (IC 95% 79–100%), mas a baixa cobertura entre 20 e 24 anos (41%) pode ter limitado o impacto na transmissão."
+  avaliacao_pdf:
+
+- titulo: "Impact of the introduction of the pneumococcal conjugate vaccine in the Brazilian routine childhood national immunization program"
+  autores: "Moreira M et al."
+  revista: Vaccine
+  ano: 2016
+  doi: 10.1016/j.vaccine.2016.04.006
+  pubmed: 27113162
+  tema: Neuroinfecção
+  subtema: "Vacinação e epidemiologia das meningites no Brasil"
+  resumo: "Revisão de 15 artigos e 13 resumos de congresso sobre a vacina pneumocócica 10-valente (PHiD-CV), introduzida no PNI em 2010 no esquema 3+1. Em menores de 5 anos houve queda da doença pneumocócica invasiva (incluindo morbimortalidade por meningite pneumocócica), de pneumonia e de otite média, com sinais de proteção de rebanho e primeiros indícios de substituição de sorotipos."
+  avaliacao_pdf:
+
+- titulo: "Impact of PCV10 on pediatric pneumococcal disease burden in Brazil: time for new recommendations?"
+  autores: "Jarovsky D et al."
+  revista: J Pediatr (Rio J)
+  ano: 2023
+  doi: 10.1016/j.jped.2022.11.003
+  pubmed: 36495946
+  tema: Neuroinfecção
+  subtema: "Vacinação e epidemiologia das meningites no Brasil"
+  resumo: "Revisão sobre o impacto da PCV10 no Brasil: houve queda das hospitalizações por pneumonia e da carga, letalidade e internação em UTI por doença pneumocócica invasiva e meningite. Nos anos seguintes cresceram a não sensibilidade à penicilina e o sorotipo 19A, líder desde 2014 em todas as idades (28–45% da doença invasiva em menores de 5 anos). Os autores defendem vacinas de espectro mais amplo no PNI."
+  avaliacao_pdf:
+
+- titulo: "Combination antifungal therapy for cryptococcal meningitis"
+  autores: "Day JN et al."
+  revista: N Engl J Med
+  ano: 2013
+  doi: 10.1056/NEJMoa1110404
+  pubmed: 23550668
+  tema: Neuroinfecção
+  subtema: "Meningite criptocócica"
+  resumo: "Ensaio com 299 pacientes com HIV e meningite criptocócica: anfotericina B com flucitosina reduziu as mortes em 70 dias em relação à anfotericina isolada (HR 0,61) e acelerou a depuração fúngica do líquor. A associação com fluconazol não melhorou a sobrevida. Primeiro ensaio a mostrar ganho de sobrevida com a flucitosina."
+  avaliacao_pdf:
+
+- titulo: "Timing of antiretroviral therapy after diagnosis of cryptococcal meningitis (COAT)"
+  autores: "Boulware DR et al."
+  revista: N Engl J Med
+  ano: 2014
+  doi: 10.1056/NEJMoa1312884
+  pubmed: 24963568
+  tema: Neuroinfecção
+  subtema: "Meningite criptocócica"
+  resumo: "Ensaio em Uganda e na África do Sul com 177 pacientes com HIV e meningite criptocócica: iniciar o TARV 1–2 semanas após o diagnóstico aumentou a mortalidade em 26 semanas em relação a adiar para 5 semanas (45% vs 30%; HR 1,73). O excesso de mortes ocorreu entre 2 e 5 semanas e foi maior com pouca celularidade no líquor. Sustenta adiar o início do TARV na meningite criptocócica."
+  avaliacao_pdf:
+
+- titulo: "Adjunctive Dexamethasone in HIV-Associated Cryptococcal Meningitis (CryptoDex)"
+  autores: "Beardsley J et al."
+  revista: N Engl J Med
+  ano: 2016
+  doi: 10.1056/NEJMoa1509024
+  pubmed: 26863355
+  tema: Neuroinfecção
+  subtema: "Meningite criptocócica"
+  resumo: "Ensaio em 451 adultos com HIV e meningite criptocócica na Ásia e na África, interrompido por segurança: a dexametasona não reduziu a mortalidade (47% vs 41% em 10 semanas) e aumentou incapacidade (bom desfecho 13% vs 25%) e eventos adversos (infecções, eventos renais e cardíacos). Não há papel para corticoide de rotina na criptococose associada ao HIV."
+  avaliacao_pdf:
+
+- titulo: "Cryptococcal meningitis screening and community-based early adherence support in people with advanced HIV infection starting antiretroviral therapy in Tanzania and Zambia (REMSTART)"
+  autores: "Mfinanga S et al."
+  revista: Lancet
+  ano: 2015
+  doi: 10.1016/S0140-6736(15)60164-7
+  pubmed: 25765698
+  tema: Neuroinfecção
+  subtema: "Meningite criptocócica"
+  resumo: "Ensaio na Tanzânia e na Zâmbia com 1.999 adultos com HIV avançado (CD4 < 200): rastreio de antígeno criptocócico com tratamento preemptivo, somado a suporte comunitário de adesão nas primeiras semanas de TARV, reduziu a mortalidade em 12 meses em 28% (13% vs 18%). Mostra o valor do rastreio de antígeno em programas de HIV."
+  avaliacao_pdf:
+
+- titulo: "Antifungal Combinations for Treatment of Cryptococcal Meningitis in Africa (ACTA)"
+  autores: "Molloy SF et al."
+  revista: N Engl J Med
+  ano: 2018
+  doi: 10.1056/NEJMoa1710922
+  pubmed: 29539274
+  tema: Neuroinfecção
+  subtema: "Meningite criptocócica"
+  resumo: "Ensaio em 721 adultos com HIV em países africanos: 1 semana de anfotericina B com flucitosina e o esquema oral de fluconazol com flucitosina foram não inferiores a 2 semanas de anfotericina. Como parceira da anfotericina, a flucitosina foi superior ao fluconazol (mortalidade em 10 semanas 31% vs 45%); 1 semana de anfotericina com flucitosina teve a menor mortalidade (24%)."
+  avaliacao_pdf:
+
+- titulo: "Single-Dose Liposomal Amphotericin B Treatment for Cryptococcal Meningitis (AMBITION)"
+  autores: "Jarvis JN et al."
+  revista: N Engl J Med
+  ano: 2022
+  doi: 10.1056/NEJMoa2111904
+  pubmed: 35320642
+  tema: Neuroinfecção
+  subtema: "Meningite criptocócica"
+  resumo: "Ensaio de fase 3 em 844 adultos com HIV em cinco países africanos: uma dose única de anfotericina B lipossomal (10 mg/kg) com flucitosina e fluconazol foi não inferior ao esquema padrão da OMS (mortalidade em 10 semanas 24,8% vs 28,7%), com depuração fúngica semelhante e menos eventos adversos graves (50% vs 62%)."
+  avaliacao_pdf:
+
+- titulo: "Prospective cohort of AIDS patients screened for cryptococcal antigenaemia, pre-emptively treated and followed in Brazil"
+  autores: "Borges MASB et al."
+  revista: PLoS One
+  ano: 2019
+  doi: 10.1371/journal.pone.0219928
+  pubmed: 31344140
+  tema: Neuroinfecção
+  subtema: "Meningite criptocócica"
+  resumo: "Coorte prospectiva brasileira com 214 pessoas com AIDS e CD4 < 200 (88% já em TARV, só 12% com carga viral suprimida): a prevalência de antígeno criptocócico sérico foi de 7,9%, semelhante com CD4 abaixo ou acima de 100. Nenhuma característica clínica ou laboratorial previu a positividade, e não houve doença criptocócica nos positivos tratados preemptivamente. Os autores apoiam o rastreio universal com CD4 < 200 no Brasil."
+  avaliacao_pdf:
+
+- titulo: "HIV-Associated Cryptococcal Meningitis Patients Treated with Amphotericin B Deoxycholate Plus Flucytosine under Routine Care Conditions in a Referral Center in São Paulo, Brazil"
+  autores: "Vidal JE et al."
+  revista: Mycopathologia
+  ano: 2021
+  doi: 10.1007/s11046-020-00512-2
+  pubmed: 33258083
+  tema: Neuroinfecção
+  subtema: "Meningite criptocócica"
+  resumo: "Coorte retrospectiva em centro de referência de São Paulo com 77 adultos com HIV e meningite criptocócica tratados com anfotericina B deoxicolato e flucitosina na rotina: a mortalidade acumulada foi de 5% em 2 semanas e 19% em 10 semanas. Um quinto interrompeu um dos fármacos por toxicidade em 2 semanas; indução de 10 dias ou menos e cultura do líquor positiva após 2 semanas associaram-se a maior mortalidade hospitalar. Mostra o desempenho da flucitosina, quase ausente em países de renda baixa e média, na prática real."
+  avaliacao_pdf:
+
+- titulo: "Dexamethasone for the treatment of tuberculous meningitis in adolescents and adults"
+  autores: "Thwaites GE et al."
+  revista: N Engl J Med
+  ano: 2004
+  doi: 10.1056/NEJMoa040573
+  pubmed: 15496623
+  tema: Neuroinfecção
+  subtema: "Meningite tuberculosa"
+  resumo: "Ensaio no Vietnã com 545 adolescentes e adultos com meningite tuberculosa: a dexametasona reduziu o risco de morte em 9 meses (RR 0,69), com efeito consistente entre os graus de gravidade. Não reduziu a proporção de sobreviventes com incapacidade grave nem o desfecho combinado de morte ou incapacidade grave. Base do uso de corticoide adjuvante na meningite tuberculosa."
+  avaliacao_pdf:
+
+- titulo: "Intensified Antituberculosis Therapy in Adults with Tuberculous Meningitis"
+  autores: "Heemskerk AD et al."
+  revista: N Engl J Med
+  ano: 2016
+  doi: 10.1056/NEJMoa1507062
+  pubmed: 26760084
+  tema: Neuroinfecção
+  subtema: "Meningite tuberculosa"
+  resumo: "Ensaio no Vietnã com 817 pacientes com meningite tuberculosa (349 com HIV): o tratamento intensificado com rifampicina em dose maior e levofloxacino nos primeiros 2 meses não reduziu a mortalidade em 9 meses (113 vs 114 mortes; HR 0,94), com possível exceção da tuberculose resistente à isoniazida. Ensaio negativo."
+  avaliacao_pdf:
+
+- titulo: "Adjunctive Dexamethasone for Tuberculous Meningitis in HIV-Positive Adults (ACT HIV)"
+  autores: "Donovan J et al."
+  revista: N Engl J Med
+  ano: 2023
+  doi: 10.1056/NEJMoa2216218
+  pubmed: 37819954
+  tema: Neuroinfecção
+  subtema: "Meningite tuberculosa"
+  resumo: "Ensaio no Vietnã e na Indonésia com 520 adultos com HIV e meningite tuberculosa: a dexametasona adjuvante não reduziu a mortalidade em 12 meses (44,1% vs 49,0%; HR 0,85) nem trouxe benefício em subgrupos ou desfechos secundários. Questiona o uso rotineiro de corticoide em pessoas com HIV."
+  avaliacao_pdf:
+
+- titulo: "Genotype-stratified adjunctive dexamethasone for tuberculous meningitis in HIV-negative adults (LAST ACT)"
+  autores: "Donovan J et al."
+  revista: Nat Med
+  ano: 2026
+  doi: 10.1038/s41591-025-04138-z
+  pubmed: 41540106
+  tema: Neuroinfecção
+  subtema: "Meningite tuberculosa"
+  resumo: "Ensaio de fase 3 no Vietnã em adultos sem HIV com meningite tuberculosa, estratificado pelo genótipo LTA4H: nos genótipos CC e CT (613 randomizados), morte ou novo evento neurológico em 12 meses ocorreu em 35,4% com dexametasona vs 35,7% com placebo (HR 0,99). Não se demonstrou nem não inferioridade nem superioridade do placebo; os pacientes TT, tratados com dexametasona aberta, tiveram desfechos semelhantes. Os autores pedem anti-inflamatórios mais eficazes e direcionados."
+  avaliacao_pdf:
+
+- titulo: "Trial of High-Dose Oral Rifampin in Adults with Tuberculous Meningitis (HARVEST)"
+  autores: "Meya DB et al."
+  revista: N Engl J Med
+  ano: 2025
+  doi: 10.1056/NEJMoa2502866
+  pubmed: 41406445
+  tema: Neuroinfecção
+  subtema: "Meningite tuberculosa"
+  resumo: "Ensaio com 499 adultos com meningite tuberculosa (61% com HIV): rifampicina oral em dose alta nas primeiras 8 semanas não reduziu a mortalidade em 6 meses (44,6% vs 40,7%; HR 1,17), com lesão hepática medicamentosa mais frequente (8,0% vs 4,4%). Não houve evidência de benefício, e um efeito prejudicial não pode ser descartado."
+  avaliacao_pdf:
+
+- titulo: "Vidarabine versus acyclovir therapy in herpes simplex encephalitis"
+  autores: "Whitley RJ et al."
+  revista: N Engl J Med
+  ano: 1986
+  doi: 10.1056/NEJM198601163140303
+  pubmed: 3001520
+  tema: Neuroinfecção
+  subtema: "Encefalites virais e raiva"
+  resumo: "Ensaio com 208 pacientes com suspeita de encefalite herpética submetidos a biópsia cerebral; 69 tinham doença comprovada. A mortalidade foi de 28% com aciclovir vs 54% com vidarabina, e 38% vs 14% voltaram a funcionar normalmente. Melhor desfecho em menores de 30 anos e com Glasgow acima de 10. Firmou o aciclovir como tratamento de escolha."
+  avaliacao_pdf:
+
+- titulo: "Herpes Simplex Encephalitis: Lack of Clinical Benefit of Long-term Valacyclovir Therapy"
+  autores: "Gnann JW et al."
+  revista: Clin Infect Dis
+  ano: 2015
+  doi: 10.1093/cid/civ369
+  pubmed: 25956891
+  tema: Neuroinfecção
+  subtema: "Encefalites virais e raiva"
+  resumo: "Ensaio controlado por placebo em pacientes com encefalite herpética confirmada por PCR que concluíram aciclovir intravenoso: 3 meses adicionais de valaciclovir oral não melhoraram o desempenho neuropsicológico em 12 meses (85,7% vs 90,2% sem prejuízo ou com prejuízo leve). Ensaio negativo, em sobreviventes com funcionalidade relativamente boa."
+  avaliacao_pdf:
+
+- titulo: "Causes of encephalitis and differences in their clinical presentations in England"
+  autores: "Granerod J et al."
+  revista: Lancet Infect Dis
+  ano: 2010
+  doi: 10.1016/S1473-3099(10)70222-X
+  pubmed: 20952256
+  tema: Neuroinfecção
+  subtema: "Encefalites virais e raiva"
+  resumo: "Estudo prospectivo multicêntrico com 203 pacientes com encefalite na Inglaterra: 42% tinham causa infecciosa (herpes simples 19%, varicela-zóster 5%, tuberculose 5%), 21% encefalite imunomediada e 37% causa desconhecida. Letalidade de 12%; a encefalite associada a anticorpos teve o pior desfecho, e imunossupressão associou-se a morte. Referência para a investigação etiológica da encefalite."
+  avaliacao_pdf:
+
+- titulo: "Survival after treatment of rabies with induction of coma"
+  autores: "Willoughby RE et al."
+  revista: N Engl J Med
+  ano: 2005
+  doi: 10.1056/NEJMoa050382
+  pubmed: 15958806
+  tema: Neuroinfecção
+  subtema: "Encefalites virais e raiva"
+  resumo: "Relato de uma adolescente de 15 anos que sobreviveu à raiva clínica após mordida de morcego, sem vacina, tratada com indução de coma (cetamina, midazolam) com ribavirina e amantadina enquanto se formava a resposta imune. Teve alta após 76 dias com coreoatetose, disartria e marcha instável. Origem do protocolo de Milwaukee; por ser um relato de caso único, não permite conclusões sobre eficácia."
+  avaliacao_pdf:
+
+- titulo: "Zika Virus Associated with Microcephaly"
+  autores: "Mlakar J et al."
+  revista: N Engl J Med
+  ano: 2016
+  doi: 10.1056/NEJMoa1600651
+  pubmed: 26862926
+  tema: Neuroinfecção
+  subtema: "Zika e arboviroses"
+  resumo: "Relato de caso de gestante que teve febre com exantema no fim do primeiro trimestre enquanto vivia no Brasil. A ultrassonografia com 29 semanas mostrou microcefalia com calcificações; a autópsia fetal revelou micrencefalia, agiria quase completa, hidrocefalia e calcificações. O vírus Zika foi encontrado no tecido cerebral por RT-PCR e microscopia eletrônica, com recuperação do genoma completo. Evidência direta do neurotropismo fetal do vírus."
+  avaliacao_pdf:
+
+- titulo: "Zika Virus Infection in Pregnant Women in Rio de Janeiro"
+  autores: "Brasil P et al."
+  revista: N Engl J Med
+  ano: 2016
+  doi: 10.1056/NEJMoa1602412
+  pubmed: 26943629
+  tema: Neuroinfecção
+  subtema: "Zika e arboviroses"
+  resumo: "Coorte de 345 gestantes com exantema no Rio de Janeiro (2015–2016); 182 tiveram Zika confirmado. Desfechos adversos ocorreram em 46% dos filhos de mães positivas vs 11,5% das negativas, e 42% dos nascidos vivos de mães positivas tinham alterações clínicas ou de imagem. Houve desfechos adversos com infecção em qualquer trimestre (55%, 52% e 29% no primeiro, segundo e terceiro)."
+  avaliacao_pdf:
+
+- titulo: "Congenital Zika virus syndrome in Brazil"
+  autores: "França GV et al."
+  revista: Lancet
+  ano: 2016
+  doi: 10.1016/S0140-6736(16)30902-3
+  pubmed: 27372398
+  tema: Neuroinfecção
+  subtema: "Zika e arboviroses"
+  resumo: "Série de casos do Ministério da Saúde com os primeiros 1.501 nascidos vivos com investigação completa: 602 foram classificados como casos definitivos ou prováveis de síndrome congênita do Zika. Um quinto desses casos tinha perímetro cefálico normal, e um terço das mães não relatou exantema; a mortalidade na primeira semana foi maior que nos descartados (51 vs 14 por mil). Os autores concluem que os critérios de rastreio precisam ser revistos para não perder recém-nascidos afetados."
+  avaliacao_pdf:
+
+- titulo: "Association between Zika virus infection and microcephaly in Brazil, January to May, 2016: preliminary report of a case-control study"
+  autores: "de Araújo TVB et al."
+  revista: Lancet Infect Dis
+  ano: 2016
+  doi: 10.1016/S1473-3099(16)30318-8
+  pubmed: 27641777
+  tema: Neuroinfecção
+  subtema: "Zika e arboviroses"
+  resumo: "Relatório preliminar do caso-controle em oito hospitais públicos do Recife (32 casos de microcefalia e 62 controles): 41% dos casos e nenhum controle tiveram infecção congênita por Zika confirmada em laboratório (OR bruto 55,5). Os autores concluem que a epidemia de microcefalia resulta da infecção congênita pelo vírus Zika."
+  avaliacao_pdf:
+
+- titulo: "Association between microcephaly, Zika virus infection, and other risk factors in Brazil: final report of a case-control study"
+  autores: "de Araújo TVB et al."
+  revista: Lancet Infect Dis
+  ano: 2018
+  doi: 10.1016/S1473-3099(17)30727-2
+  pubmed: 29242091
+  tema: Neuroinfecção
+  subtema: "Zika e arboviroses"
+  resumo: "Relatório final do caso-controle em Pernambuco (91 casos e 173 controles): a infecção congênita por Zika foi confirmada em 35% dos casos e em nenhum controle (OR ajustado 73,1). Nem a vacinação na gestação nem o larvicida piriproxifeno se associaram à microcefalia, descartando hipóteses alternativas."
+  avaliacao_pdf:
+
+- titulo: "Zika-related adverse outcomes in a cohort of pregnant women with rash in Pernambuco, Brazil"
+  autores: "Ximenes RAA et al."
+  revista: PLoS Negl Trop Dis
+  ano: 2021
+  doi: 10.1371/journal.pntd.0009216
+  pubmed: 33684110
+  tema: Neuroinfecção
+  subtema: "Zika e arboviroses"
+  resumo: "Coorte de 376 gestantes com exantema e exposição confirmada ou suspeita ao Zika em Pernambuco: cerca de 20% dos filhos tiveram ao menos uma alteração compatível com a síndrome congênita. Os riscos absolutos foram de 2,9% para microcefalia, 7,2% para calcificações ou ventriculomegalia e 7% para alterações oftalmológicas; as manifestações apareceram mais isoladas que combinadas. Os autores defendem seguimento de longo prazo."
+  avaliacao_pdf:
+
+- titulo: "Association between Zika virus and microcephaly in French Polynesia, 2013-15"
+  autores: "Cauchemez S et al."
+  revista: Lancet
+  ano: 2016
+  doi: 10.1016/S0140-6736(16)00651-6
+  pubmed: 26993883
+  tema: Neuroinfecção
+  subtema: "Zika e arboviroses"
+  resumo: "Análise retrospectiva do surto de Zika na Polinésia Francesa (2013–2014), que infectou cerca de 66% da população: sete dos oito casos de microcefalia concentraram-se em 4 meses. O modelo que melhor explicou o padrão atribuiu o risco ao primeiro trimestre, com cerca de 95 casos de microcefalia por 10.000 mulheres infectadas nesse período (vs prevalência basal de 2 por 10.000)."
+  avaliacao_pdf:
+
+- titulo: "Guillain-Barré Syndrome outbreak associated with Zika virus infection in French Polynesia"
+  autores: "Cao-Lormeau VM et al."
+  revista: Lancet
+  ano: 2016
+  doi: 10.1016/S0140-6736(16)00562-6
+  pubmed: 26948433
+  tema: Neuroinfecção
+  subtema: "Zika e arboviroses"
+  resumo: "Caso-controle do surto de Zika na Polinésia Francesa: 98% dos 42 pacientes com Guillain-Barré tinham anticorpos contra Zika e todos tinham anticorpos neutralizantes (vs 56% dos controles), em geral após doença transitória cerca de 6 dias antes. O quadro foi do tipo axonal motor agudo (AMAN), de instalação rápida; 29% precisaram de suporte ventilatório e ninguém morreu. Segundo os autores, a primeira evidência de que o Zika causa Guillain-Barré."
+  avaliacao_pdf:
+
+- titulo: "Increased rates of Guillain-Barré syndrome associated with Zika virus outbreak in the Salvador metropolitan area, Brazil"
+  autores: "Styczynski AR et al."
+  revista: PLoS Negl Trop Dis
+  ano: 2017
+  doi: 10.1371/journal.pntd.0005869
+  pubmed: 28854206
+  tema: Neuroinfecção
+  subtema: "Zika e arboviroses"
+  resumo: "Investigação de surto de Guillain-Barré em Salvador em 2015, coincidente com a introdução do Zika: a incidência foi de 5,6/100 mil/ano em pessoas com 12 anos ou mais, chegando a 14,7 nos maiores de 60. No caso-controle (41 casos, 85 controles de vizinhança), 83% dos casos vs 21% dos controles relataram doença prévia com exantema, cefaleia, febre e mialgia (OR 18,1), em média 8 dias antes do Guillain-Barré."
+  avaliacao_pdf:
+
+- titulo: "Neurological manifestations due to dengue virus infection in children: clinical follow-up"
+  autores: "Bentes AA et al."
+  revista: Pathog Glob Health
+  ano: 2021
+  doi: 10.1080/20477724.2021.1942680
+  pubmed: 34223795
+  tema: Neuroinfecção
+  subtema: "Zika e arboviroses"
+  resumo: "Estudo prospectivo em hospital de referência em Minas Gerais (2014–2019) com 56 crianças internadas com manifestações neurológicas e RNA do vírus da dengue no líquor: 39% tiveram complicações após a alta (crises com anticonvulsivante, déficits motores, cefaleia, distúrbios do sono), com resolução média em 5,9 meses. Só três tinham diagnóstico clínico de dengue e 35% tinham líquor sem alterações, o que mostra o valor do RT-PCR no líquor."
+  avaliacao_pdf:
+
+- titulo: "The neurological complications of chikungunya virus"
+  autores: "Mehta R et al."
+  revista: Rev Med Virol
+  ano: 2018
+  doi: 10.1002/rmv.1978
+  pubmed: 29671914
+  tema: Neuroinfecção
+  subtema: "Zika e arboviroses"
+  resumo: "Revisão sistemática de todos os relatos publicados de doença neurológica associada à chikungunya, avaliando cada síndrome principal em adultos, crianças e recém-nascidos, além da patogênese e das estratégias de manejo. Resumo abrangente para clínicos diante das epidemias recentes do vírus."
+  avaliacao_pdf:
+
+- titulo: "A trial of antiparasitic treatment to reduce the rate of seizures due to cerebral cysticercosis"
+  autores: "Garcia HH et al."
+  revista: N Engl J Med
+  ano: 2004
+  doi: 10.1056/NEJMoa031294
+  pubmed: 14724304
+  tema: Neuroinfecção
+  subtema: "Neurocisticercose, esquistossomose e doença de Chagas"
+  resumo: "Ensaio controlado por placebo com 120 pacientes com crises epilépticas e cistos parenquimatosos viáveis: albendazol com dexametasona reduziu em 67% as crises com generalização, e a redução de 46% no total de crises não foi significativa. Mais cistos se resolveram no grupo albendazol, sem aumento de efeitos adversos além de dor abdominal. Sustenta o tratamento antiparasitário da neurocisticercose com cistos viáveis."
+  avaliacao_pdf:
+
+- titulo: "Efficacy of combined antiparasitic therapy with praziquantel and albendazole for neurocysticercosis"
+  autores: "Garcia HH et al."
+  revista: Lancet Infect Dis
+  ano: 2014
+  doi: 10.1016/S1473-3099(14)70779-0
+  pubmed: 24999157
+  tema: Neuroinfecção
+  subtema: "Neurocisticercose, esquistossomose e doença de Chagas"
+  resumo: "Ensaio de fase 3 com 124 pacientes com neurocisticercose parenquimatosa viável: albendazol com praziquantel resolveu completamente os cistos em 64% vs 37% com albendazol padrão (RR 1,75); albendazol em dose aumentada não diferiu significativamente do padrão (53% vs 37%). Os eventos adversos não diferiram."
+  avaliacao_pdf:
+
+- titulo: "Guidelines for the diagnosis and treatment of schistosomal myeloradiculopathy"
+  autores: "Lambertucci JR et al."
+  revista: Rev Soc Bras Med Trop
+  ano: 2007
+  doi: 10.1590/s0037-86822007000500016
+  pubmed: 17992416
+  tema: Neuroinfecção
+  subtema: "Neurocisticercose, esquistossomose e doença de Chagas"
+  resumo: "Diretriz brasileira sobre a mielorradiculopatia esquistossomótica, a forma ectópica mais grave da infecção pelo Schistosoma mansoni (cerca de 5% das mielopatias não traumáticas em centros do Brasil e da África). Começa com dor lombar ou nos membros inferiores, paraparesia e disfunção esfincteriana; o líquor tem proteína alta e pleocitose mononuclear em 90% (eosinófilos em 40%), e a RM é valiosa. O tratamento precoce com corticoide e esquistossomicida cura a maioria; o atraso deixa sequelas."
+  avaliacao_pdf:
+
+- titulo: "Reactivation of Chagas disease with central nervous system involvement in HIV-infected patients in Argentina, 1992-2007"
+  autores: "Cordova E et al."
+  revista: Int J Infect Dis
+  ano: 2008
+  doi: 10.1016/j.ijid.2007.12.007
+  pubmed: 18337139
+  tema: Neuroinfecção
+  subtema: "Neurocisticercose, esquistossomose e doença de Chagas"
+  resumo: "Série de 15 pacientes com HIV e reativação da doença de Chagas no SNC na Argentina: CD4 mediano de 64, com cefaleia, déficit focal, febre e crises; o exame direto do líquor encontrou o Trypanosoma cruzi em 11 de 13. A imagem mostrou lesão hipodensa única em metade dos casos, e a mortalidade foi de 79%. Os autores recomendam considerar a reativação no diagnóstico diferencial da meningoencefalite em pessoas com HIV e CD4 baixo, e fazer punção lombar."
+  avaliacao_pdf:
+
+- titulo: "Outcomes of patients in Chagas disease of the central nervous system"
+  autores: "Shelton WJ et al."
+  revista: Parasitology
+  ano: 2024
+  doi: 10.1017/S0031182023001117
+  pubmed: 37987164
+  tema: Neuroinfecção
+  subtema: "Neurocisticercose, esquistossomose e doença de Chagas"
+  resumo: "Revisão sistemática de 138 pacientes com Chagas no SNC, a maioria da Argentina e do Brasil; 89% tinham HIV, com CD4 médio de 48. Déficit motor e crises foram as manifestações mais comuns, e as lesões eram sobretudo supratentoriais. A mortalidade geral foi de 74%, e de 70% entre os tratados empiricamente para toxoplasmose."
+  avaliacao_pdf:
+
+- titulo: "Neurological Manifestations in Human T-Cell Lymphotropic Virus Type 1 (HTLV-1)-Infected Individuals Without HTLV-1-Associated Myelopathy/Tropical Spastic Paraparesis"
+  autores: "Tanajura D et al."
+  revista: Clin Infect Dis
+  ano: 2015
+  doi: 10.1093/cid/civ229
+  pubmed: 25820277
+  tema: Neuroinfecção
+  subtema: "HTLV-1, neurossífilis e hanseníase"
+  resumo: "Coorte em Salvador com 251 portadores de HTLV-1 sem manifestações neurológicas no início: em até 8 anos, até 30% desenvolveram sintomas ou sinais neurológicos (dormência, noctúria, urgência, hiper-reflexia), mas só 1,5% evoluíram para mielopatia definida (HAM/TSP). Mulheres e carga proviral acima de 50.000 cópias/10⁶ células tiveram maior risco de progressão."
+  avaliacao_pdf:
+
+- titulo: "HTLV-1-Associated Myelopathy (HAM) Incidence in Asymptomatic Carriers and Intermediate Syndrome (IS) Patients"
+  autores: "Marcusso RMDN et al."
+  revista: Pathogens
+  ano: 2024
+  doi: 10.3390/pathogens13050403
+  pubmed: 38787255
+  tema: Neuroinfecção
+  subtema: "HTLV-1, neurossífilis e hanseníase"
+  resumo: "Coorte em São Paulo com 204 pessoas com HTLV-1 seguidas por 60 meses: 10 de 59 com síndrome intermediária (manifestações inflamatórias e carga proviral alta) e 2 de 145 assintomáticos evoluíram para mielopatia. Idade maior associou-se ao desenvolvimento da doença. Os autores sugerem que a síndrome intermediária pode ser uma fase inicial da mielopatia, com incidência maior que a descrita antes."
+  avaliacao_pdf:
+
+- titulo: "Mogamulizumab (Anti-CCR4) in HTLV-1-Associated Myelopathy"
+  autores: "Sato T et al."
+  revista: N Engl J Med
+  ano: 2018
+  doi: 10.1056/NEJMoa1704827
+  pubmed: 29414279
+  tema: Neuroinfecção
+  subtema: "HTLV-1, neurossífilis e hanseníase"
+  resumo: "Estudo não controlado de fase 1-2a com o anticorpo anti-CCR4 mogamulizumabe em 21 pacientes com mielopatia associada ao HTLV-1 refratária a corticoide: reduziu a carga proviral (65% em 15 dias) e marcadores inflamatórios do líquor (CXCL10 e neopterina). Houve redução da espasticidade em 79% e da incapacidade motora em 32%; o principal efeito adverso foi rash. O efeito clínico ainda precisa ser confirmado em estudos controlados."
+  avaliacao_pdf:
+
+- titulo: "A pilot study evaluating ceftriaxone and penicillin G as treatment agents for neurosyphilis in human immunodeficiency virus-infected individuals"
+  autores: "Marra CM et al."
+  revista: Clin Infect Dis
+  ano: 2000
+  doi: 10.1086/313725
+  pubmed: 10722441
+  tema: Neuroinfecção
+  subtema: "HTLV-1, neurossífilis e hanseníase"
+  resumo: "Estudo piloto randomizado com 30 pessoas com HIV e neurossífilis: ceftriaxona e penicilina G intravenosas não diferiram na melhora do líquor. Mais pacientes com ceftriaxona tiveram queda do VDRL sérico, mas diferenças entre os grupos no início limitam a comparação. Os autores sugerem a ceftriaxona como alternativa possível."
+  avaliacao_pdf:
+
+- titulo: "Ceftriaxone compared with benzylpenicillin in the treatment of neurosyphilis in France"
+  autores: "Bettuzzi T et al."
+  revista: Lancet Infect Dis
+  ano: 2021
+  doi: 10.1016/S1473-3099(20)30857-4
+  pubmed: 34051142
+  tema: Neuroinfecção
+  subtema: "HTLV-1, neurossífilis e hanseníase"
+  resumo: "Coorte retrospectiva multicêntrica na França (1997–2017) com 208 pacientes com neurossífilis: a resposta clínica global foi maior com ceftriaxona (98% vs 76%) e manteve-se após ponderação por escore de propensão, enquanto a resposta completa não diferiu após ajuste. A ceftriaxona encurtou a internação. Os autores pedem ensaios randomizados para confirmar."
+  avaliacao_pdf:
+
+- titulo: "Antibiotic therapy for adults with neurosyphilis"
+  autores: "Buitrago-Garcia D et al."
+  revista: Cochrane Database Syst Rev
+  ano: 2019
+  doi: 10.1002/14651858.CD011399.pub2
+  pubmed: 31132142
+  tema: Neuroinfecção
+  subtema: "HTLV-1, neurossífilis e hanseníase"
+  resumo: "Revisão Cochrane de antibióticos na neurossífilis em adultos: encontrou apenas um ensaio pequeno (36 participantes com sífilis e HIV) comparando ceftriaxona e penicilina G, com resultados incompletos e evidência de qualidade muito baixa. Mostra a escassez de ensaios adequados nessa doença em ressurgimento."
+  avaliacao_pdf:
+
+- titulo: "Steroid prophylaxis for prevention of nerve function impairment in leprosy: randomised placebo controlled trial (TRIPOD 1)"
+  autores: "Smith WC et al."
+  revista: BMJ
+  ano: 2004
+  doi: 10.1136/bmj.38107.645926.AE
+  pubmed: 15159285
+  tema: Neuroinfecção
+  subtema: "HTLV-1, neurossífilis e hanseníase"
+  resumo: "Ensaio controlado por placebo em Bangladesh e no Nepal com 636 pacientes com hanseníase multibacilar recém-diagnosticada: prednisolona em dose baixa nos primeiros 4 meses de poliquimioterapia reduziu reações e dano neural em 4 meses, mas o efeito não se manteve em 1 ano. A presença de dano neural no diagnóstico pode modificar a resposta."
+  avaliacao_pdf:
+
+- titulo: "The prognostic importance of detecting mild sensory impairment in leprosy (TRIPOD 2)"
+  autores: "Van Brakel WH et al."
+  revista: Lepr Rev
+  ano: 2003
+  doi: 
+  pubmed: 14750575
+  tema: Neuroinfecção
+  subtema: "HTLV-1, neurossífilis e hanseníase"
+  resumo: "Ensaio controlado por placebo em Bangladesh e no Nepal em pacientes com hanseníase e comprometimento sensitivo leve recente (detectado só pelo monofilamento): a prednisolona não melhorou a recuperação da sensibilidade em longo prazo nem reduziu reações após os 4 meses de tratamento. Achado inesperado: 75% dos casos leves com placebo recuperaram-se espontaneamente."
+  avaliacao_pdf:
+
+- titulo: "Treatment with corticosteroids of long-standing nerve function impairment in leprosy (TRIPOD 3)"
+  autores: "Richardus JH et al."
+  revista: Lepr Rev
+  ano: 2003
+  doi: 
+  pubmed: 14750576
+  tema: Neuroinfecção
+  subtema: "HTLV-1, neurossífilis e hanseníase"
+  resumo: "Ensaio controlado por placebo em 92 pacientes com hanseníase multibacilar e dano neural não tratado de 6 a 24 meses: a prednisolona não trouxe melhora adicional da função neural (cerca de 50% melhoraram em ambos os grupos) nem preveniu reações. Confirma a prática de não tratar com corticoide o dano neural de longa duração e reforça a vigilância durante e após a poliquimioterapia."
+  avaliacao_pdf:
+
+- titulo: "Randomised controlled trial of tetanus treatment with antitetanus immunoglobulin by the intrathecal or intramuscular route"
+  autores: "Miranda-Filho DB et al."
+  revista: BMJ
+  ano: 2004
+  doi: 10.1136/bmj.38027.560347.7C
+  pubmed: 15003976
+  tema: Neuroinfecção
+  subtema: "Tétano, malária grave e toxoplasmose"
+  resumo: "Ensaio no Recife com 120 pacientes com tétano a partir de 12 anos: acrescentar 1.000 UI de imunoglobulina humana antitetânica intratecal à via intramuscular melhorou a evolução clínica e encurtou a duração dos espasmos, a internação e a assistência respiratória. Estudo brasileiro de referência sobre a via intratecal; análise posterior mostrou redução de custos."
+  avaliacao_pdf:
+
+- titulo: "Intrathecal vs. intramuscular administration of human antitetanus immunoglobulin or equine tetanus antitoxin in the treatment of tetanus"
+  autores: "Kabura L et al."
+  revista: Trop Med Int Health
+  ano: 2006
+  doi: 10.1111/j.1365-3156.2006.01659.x
+  pubmed: 16827708
+  tema: Neuroinfecção
+  subtema: "Tétano, malária grave e toxoplasmose"
+  resumo: "Metanálise de 12 ensaios com 942 pacientes com tétano: a soroterapia intratecal (soro antitetânico ou imunoglobulina) reduziu a mortalidade em relação à intramuscular (RR 0,71), em adultos e em neonatos e com doses altas ou baixas."
+  avaliacao_pdf:
+
+- titulo: "Magnesium sulphate for treatment of severe tetanus"
+  autores: "Thwaites CL et al."
+  revista: Lancet
+  ano: 2006
+  doi: 10.1016/S0140-6736(06)69444-0
+  pubmed: 17055945
+  tema: Neuroinfecção
+  subtema: "Tétano, malária grave e toxoplasmose"
+  resumo: "Ensaio no Vietnã com 256 pacientes com tétano grave: o sulfato de magnésio intravenoso não reduziu a necessidade de ventilação mecânica nem a mortalidade, mas diminuiu a necessidade de midazolam e pipecurônio para controlar espasmos e de verapamil para a instabilidade cardiovascular, sem mais eventos adversos."
+  avaliacao_pdf:
+
+- titulo: "Artesunate versus quinine for treatment of severe falciparum malaria (SEAQUAMAT)"
+  autores: "Dondorp A et al."
+  revista: Lancet
+  ano: 2005
+  doi: 10.1016/S0140-6736(05)67176-0
+  pubmed: 16125588
+  tema: Neuroinfecção
+  subtema: "Tétano, malária grave e toxoplasmose"
+  resumo: "Ensaio em 1.461 pacientes com malária grave por falciparum em Bangladesh, Índia, Indonésia e Mianmar: o artesunato intravenoso reduziu a mortalidade em relação à quinina (15% vs 22%; redução relativa de 35%) e causou menos hipoglicemia. Os autores concluem que o artesunato deve ser o tratamento de escolha da malária grave em adultos."
+  avaliacao_pdf:
+
+- titulo: "Artesunate versus quinine in the treatment of severe falciparum malaria in African children (AQUAMAT)"
+  autores: "Dondorp AM et al."
+  revista: Lancet
+  ano: 2010
+  doi: 10.1016/S0140-6736(10)61924-1
+  pubmed: 21062666
+  tema: Neuroinfecção
+  subtema: "Tétano, malária grave e toxoplasmose"
+  resumo: "Ensaio em 5.425 crianças africanas com malária grave por falciparum: o artesunato reduziu a mortalidade em relação à quinina (8,5% vs 10,9%; redução relativa de 22,5%) e a evolução para coma, crises e piora do coma. A incidência de sequelas neurológicas não diferiu. Junto com o SEAQUAMAT, firmou o artesunato como tratamento da malária grave, incluindo a cerebral."
+  avaliacao_pdf:
+
+- titulo: "Treatment of toxoplasmic encephalitis in patients with AIDS: a randomized trial comparing pyrimethamine plus clindamycin to pyrimethamine plus sulfadiazine"
+  autores: "Dannemann B et al."
+  revista: Ann Intern Med
+  ano: 1992
+  doi: 10.7326/0003-4819-116-1-33
+  pubmed: 1727093
+  tema: Neuroinfecção
+  subtema: "Tétano, malária grave e toxoplasmose"
+  resumo: "Ensaio de fase 2, aberto, em pessoas com AIDS e neurotoxoplasmose presumida (59 analisados): pirimetamina com clindamicina teve eficácia aproximadamente igual à de pirimetamina com sulfadiazina, com tendência não significativa a maior sobrevida no grupo sulfadiazina. Rash foi o evento adverso mais comum. A clindamicina é alternativa para quem não tolera a sulfadiazina."
+  avaliacao_pdf:
+
+- titulo: "Randomized trial of trimethoprim-sulfamethoxazole versus pyrimethamine-sulfadiazine for therapy of toxoplasmic encephalitis in patients with AIDS"
+  autores: "Torre D et al."
+  revista: Antimicrob Agents Chemother
+  ano: 1998
+  doi: 10.1128/AAC.42.6.1346
+  pubmed: 9624473
+  tema: Neuroinfecção
+  subtema: "Tétano, malária grave e toxoplasmose"
+  resumo: "Estudo piloto randomizado na Itália com 77 pessoas com AIDS e neurotoxoplasmose: sulfametoxazol-trimetoprima teve eficácia clínica semelhante à de pirimetamina-sulfadiazina, mais resposta radiológica completa e menos reações adversas."
+  avaliacao_pdf:
+
