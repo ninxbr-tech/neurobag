@@ -121,7 +121,7 @@
   pubmed: 35779553
   tema: Cerebrovascular
   subtema: Trombólise intravenosa
-  resumo: "Ensaio pragmático canadense: tenecteplase foi não inferior à alteplase em pacientes elegíveis aos critérios padrão de trombólise."
+  resumo: "Ensaio canadense multicêntrico: tenecteplase foi não inferior à alteplase em pacientes elegíveis aos critérios padrão de trombólise."
   avaliacao_pdf:
 
 - titulo: "Tenecteplase vs Alteplase for Patients With Acute Ischemic Stroke (ORIGINAL)"
@@ -1016,7 +1016,7 @@
   pubmed: 12672860
   tema: Demências
   subtema: Anticolinesterásicos e memantina
-  resumo: "Memantina reduziu a deterioração clínica no Alzheimer moderado a grave, fase até então sem tratamento aprovado."
+  resumo: "Memantina reduziu a deterioração clínica no Alzheimer moderado a grave, fase para a qual não havia outros tratamentos disponíveis."
   avaliacao_pdf:
 
 - titulo: "Memantine treatment in patients with moderate to severe Alzheimer disease already receiving donepezil"
@@ -1511,7 +1511,7 @@
   pubmed: 29452684
   tema: Demências
   subtema: Sintomas neuropsiquiátricos
-  resumo: "Pimavanserina mostrou eficácia na psicose do Alzheimer na semana 6, sem piora cognitiva."
+  resumo: "Pimavanserina mostrou eficácia na psicose do Alzheimer na semana 6 (desfecho primário), sem piora cognitiva; na semana 12 não houve vantagem significativa sobre o placebo."
   avaliacao_pdf:
 
 - titulo: "Trial of Pimavanserin in Dementia-Related Psychosis (HARMONY)"
@@ -1566,7 +1566,7 @@
   pubmed: 12771112
   tema: Demências
   subtema: Prevenção e fatores de risco
-  resumo: "Estrogênio com progestágeno aumentou o risco de demência provável em mulheres na pós-menopausa com 65 anos ou mais."
+  resumo: "Estrogênio com progestágeno aumentou o risco de demência provável em mulheres na pós-menopausa com 65 anos ou mais e não preveniu o comprometimento cognitivo leve."
   avaliacao_pdf:
 
 - titulo: "Ginkgo biloba for prevention of dementia (GEM)"
@@ -2384,7 +2384,7 @@
   pubmed: 1734247
   tema: Neuroimunologia
   subtema: Neurite óptica e surto desmielinizante
-  resumo: "Na neurite óptica aguda, metilprednisolona intravenosa seguida de prednisona oral acelerou a recuperação visual; prednisona oral isolada, nas doses usadas, foi ineficaz."
+  resumo: "Na neurite óptica aguda, metilprednisolona intravenosa seguida de prednisona oral acelerou a recuperação visual; prednisona oral isolada, nas doses usadas, foi ineficaz e aumentou o risco de novos episódios."
   avaliacao_pdf:
 
 - titulo: "A randomized trial of plasma exchange in acute central nervous system inflammatory demyelinating disease"
@@ -2663,7 +2663,7 @@
   pubmed: 4022342
   tema: Neuromuscular
   subtema: Guillain-Barré e PIDC
-  resumo: "Primeiro grande ensaio na síndrome de Guillain-Barré: plasmaférese acelerou a recuperação, com benefício maior quando iniciada nos primeiros 7 dias."
+  resumo: "Ensaio com 245 pacientes com síndrome de Guillain-Barré de início recente: a plasmaférese, comparada ao tratamento convencional, acelerou a recuperação (melhora em 4 semanas, tempo até andar sem ajuda, desfecho em 6 meses), com benefício maior quando iniciada nos primeiros 7 dias e nos pacientes que precisaram de ventilação mecânica."
   avaliacao_pdf:
 
 - titulo: "A randomized trial comparing intravenous immune globulin and plasma exchange in Guillain-Barré syndrome"
@@ -3217,7 +3217,7 @@
   pubmed: 39231342
   tema: Cefaleia
   subtema: "Anticorpos anti-CGRP e anti-PACAP"
-  resumo: "Fase 2: infusão única de anticorpo contra o PACAP (Lu AG09222) reduziu a frequência de enxaqueca em 4 semanas, abrindo um novo alvo além do CGRP."
+  resumo: "Fase 2: infusão única de anticorpo contra o PACAP (Lu AG09222) reduziu a frequência de enxaqueca em 4 semanas; é um alvo diferente do CGRP."
   avaliacao_pdf:
 
 - titulo: "OnabotulinumtoxinA for treatment of chronic migraine: results from the double-blind phase of the PREEMPT 1 trial"
@@ -3239,7 +3239,7 @@
   pubmed: 20647171
   tema: Cefaleia
   subtema: "Enxaqueca crônica e cefaleia por uso excessivo de medicamentos"
-  resumo: "A toxina botulínica A foi eficaz na profilaxia da enxaqueca crônica; com o PREEMPT 1, sustentou a aprovação do protocolo de 31 a 39 pontos."
+  resumo: "A toxina botulínica A foi eficaz na profilaxia da enxaqueca crônica; com o PREEMPT 1, sustenta o uso de 155 a 195 U a cada 12 semanas nessa indicação."
   avaliacao_pdf:
 
 - titulo: "Comparison of 3 Treatment Strategies for Medication Overuse Headache"
@@ -3250,7 +3250,7 @@
   pubmed: 32453406
   tema: Cefaleia
   subtema: "Enxaqueca crônica e cefaleia por uso excessivo de medicamentos"
-  resumo: "Na cefaleia por uso excessivo de medicamentos, as três estratégias funcionaram, mas a retirada combinada com profilaxia desde o início foi a recomendada."
+  resumo: "Na cefaleia por uso excessivo de medicamentos, as três estratégias funcionaram, mas os autores recomendam a retirada combinada com profilaxia desde o início."
   avaliacao_pdf:
 
 - titulo: "Patient-Centered Treatment of Chronic Migraine With Medication Overuse (MOTS)"
@@ -3558,7 +3558,7 @@
   pubmed: 36907221
   tema: Cefaleia
   subtema: "Hipertensão intracraniana idiopática"
-  resumo: "Pequeno ensaio fase 2 com telemetria: o agonista de GLP-1 exenatida reduziu a pressão intracraniana em horas, justificando ensaio fase 3."
+  resumo: "Pequeno ensaio duplo-cego controlado por placebo (16 mulheres) com telemetria: o agonista de GLP-1 exenatida reduziu a pressão intracraniana já em 2,5 horas; os autores consideram que os dados justificam um ensaio fase 3."
   avaliacao_pdf:
 
 - titulo: "Management of chronic tension-type headache with tricyclic antidepressant medication, stress management therapy, and their combination"
@@ -3580,7 +3580,7 @@
   pubmed: 5327969
   tema: Cefaleia
   subtema: "Outras cefaleias e neuralgia do trigêmeo"
-  resumo: "Um dos primeiros ensaios controlados com placebo da carbamazepina na neuralgia do trigêmeo, base de seu uso como primeira linha."
+  resumo: "Ensaio clínico inicial da carbamazepina na neuralgia do trigêmeo, publicado em 1966. O PubMed não traz resumo deste artigo; confira o desenho e os resultados no texto completo."
   avaliacao_pdf:
 
 - titulo: "Safety and efficacy of a Nav1.7 selective sodium channel blocker in patients with trigeminal neuralgia"
@@ -3683,7 +3683,7 @@
   pubmed: 17382827
   tema: Epilepsia
   subtema: "Escolha do fármaco anticrise"
-  resumo: "Ensaio pragmático na epilepsia focal: lamotrigina foi superior à carbamazepina no tempo até a falha do tratamento, sobretudo por melhor tolerabilidade."
+  resumo: "Ensaio aberto (sem cegamento) no Reino Unido, na epilepsia focal: lamotrigina foi superior à carbamazepina no tempo até a falha do tratamento, sobretudo por melhor tolerabilidade."
   avaliacao_pdf:
 
 - titulo: "The SANAD study of effectiveness of valproate, lamotrigine, or topiramate for generalised and unclassifiable epilepsy"
@@ -3749,7 +3749,7 @@
   pubmed: 10660394
   tema: Epilepsia
   subtema: "Escolha do fármaco anticrise"
-  resumo: "Coorte prospectiva, não ensaio randomizado: 47% ficaram sem crises com o primeiro fármaco, mas, após falha por ineficácia, só 11% responderam aos seguintes; base do conceito de farmacorresistência."
+  resumo: "Coorte prospectiva, não ensaio randomizado: 47% ficaram sem crises com o primeiro fármaco, mas, após falha por ineficácia, só 11% responderam aos seguintes; estudo que influenciou o conceito de farmacorresistência."
   avaliacao_pdf:
 
 - titulo: "Safety and efficacy of adjunctive cenobamate (YKP3089) in patients with uncontrolled focal seizures (C017)"
@@ -3980,7 +3980,7 @@
   pubmed: 9674777
   tema: Epilepsia
   subtema: "Cirurgia de epilepsia e neuromodulação"
-  resumo: "Estimulação do nervo vago em alta intensidade reduziu as crises focais refratárias em relação à baixa intensidade, inaugurando a neuromodulação na epilepsia."
+  resumo: "Estimulação do nervo vago em alta intensidade reduziu as crises focais refratárias em relação à baixa intensidade. Sustenta a estimulação vagal como opção na epilepsia focal refratária."
   avaliacao_pdf:
 
 - titulo: "Electrical stimulation of the anterior nucleus of thalamus for treatment of refractory epilepsy (SANTE)"
@@ -4046,7 +4046,7 @@
   pubmed: 18456557
   tema: Epilepsia
   subtema: "Encefalopatias epilépticas e síndromes"
-  resumo: "Primeiro ensaio randomizado da dieta cetogênica: reduziu as crises em crianças com epilepsia refratária."
+  resumo: "Ensaio randomizado da dieta cetogênica: reduziu as crises em crianças com epilepsia refratária."
   avaliacao_pdf:
 
 - titulo: "Classic ketogenic diet versus further antiseizure medicine in infants with drug-resistant epilepsy (KIWE)"
@@ -4255,7 +4255,7 @@
   pubmed: 32385134
   tema: Epilepsia
   subtema: "Crises sintomáticas agudas e neonatais"
-  resumo: "Fase 2b: fenobarbital controlou as crises neonatais em 80% contra 28% com levetiracetam, com mais efeitos adversos."
+  resumo: "Fase 2b: fenobarbital controlou as crises neonatais em 80% contra 28% com levetiracetam, com mais efeitos adversos no grupo fenobarbital, sem significância estatística."
   avaliacao_pdf:
 
 - titulo: "Mental Health Intervention for Children with Epilepsy (MICE) in addition to usual care versus assessment-enhanced usual care alone"
@@ -4533,7 +4533,7 @@
   pubmed: 20434403
   tema: Distúrbios do movimento
   subtema: "Cirurgia e ultrassom focado na doença de Parkinson"
-  resumo: "Ensaio pragmático e aberto: em 1 ano, cirurgia somada ao melhor tratamento clínico melhorou a qualidade de vida relatada pelo paciente mais que o tratamento clínico isolado. O benefício foi clinicamente relevante, mas a cirurgia teve riscos."
+  resumo: "Ensaio randomizado aberto em 13 centros do Reino Unido: em 1 ano, cirurgia somada ao melhor tratamento clínico melhorou a qualidade de vida relatada pelo paciente mais que o tratamento clínico isolado. O benefício foi clinicamente relevante, mas a cirurgia teve riscos."
   avaliacao_pdf:
 
 - titulo: "Neurostimulation for Parkinson's disease with early motor complications (EARLYSTIM)"
@@ -4544,7 +4544,7 @@
   pubmed: 23406026
   tema: Distúrbios do movimento
   subtema: "Cirurgia e ultrassom focado na doença de Parkinson"
-  resumo: "Em pacientes mais jovens com complicações motoras precoces, até cerca de 3 anos de flutuações, a estimulação subtalâmica foi superior ao tratamento clínico em qualidade de vida em 2 anos. Ampliou a indicação para fases mais precoces."
+  resumo: "Em 251 pacientes com complicações motoras precoces (idade média de 52 anos, doença com duração média de 7,5 anos), a estimulação subtalâmica foi superior ao tratamento clínico em qualidade de vida (PDQ-39) em 2 anos, com mais eventos adversos graves (54,8% vs 44,1%). Apoia a cirurgia numa fase mais precoce que a habitual."
   avaliacao_pdf:
 
 - titulo: "Randomized Trial of Focused Ultrasound Subthalamotomy for Parkinson's Disease"
@@ -4577,7 +4577,7 @@
   pubmed: 28781108
   tema: Distúrbios do movimento
   subtema: "Tentativas de modificação da doença de Parkinson"
-  resumo: "Fase 2: exenatida semanal, agonista do GLP-1, melhorou o escore motor em off em 48 semanas, e o efeito persistiu após a suspensão. Não se sabia se era modificação da doença ou efeito sintomático prolongado. Leia junto com o Exenatide-PD3."
+  resumo: "Ensaio unicêntrico, duplo-cego e controlado por placebo: exenatida semanal, agonista do GLP-1, melhorou o escore motor em off em 48 semanas, e o efeito persistiu após a suspensão. Não se sabia se era modificação da doença ou efeito sintomático prolongado. Leia junto com o Exenatide-PD3."
   avaliacao_pdf:
 
 - titulo: "Exenatide once a week versus placebo as a potential disease-modifying treatment for people with Parkinson's disease in the UK (Exenatide-PD3)"
@@ -4797,7 +4797,7 @@
   pubmed: 29228079
   tema: Distúrbios do movimento
   subtema: "Sintomas não motores e reabilitação na doença de Parkinson"
-  resumo: "Fase 2 na doença de novo: o exercício em esteira de alta intensidade (80 a 85% da frequência cardíaca máxima) foi viável e seguro, e se associou a menos piora motora em 6 meses do que o grupo controle. Motivou o fase 3 SPARX3."
+  resumo: "Fase 2 na doença de novo: o exercício em esteira de alta intensidade (80 a 85% da frequência cardíaca máxima) foi viável e seguro, e se associou a menos piora motora em 6 meses do que o grupo controle. Só o grupo de alta intensidade atingiu o limiar de não futilidade, e os autores defendem um ensaio de eficácia."
   avaliacao_pdf:
 
 - titulo: "Effectiveness of home-based and remotely supervised aerobic exercise in Parkinson's disease (Park-in-Shape)"
@@ -4885,7 +4885,7 @@
   pubmed: 31059641
   tema: Distúrbios do movimento
   subtema: "Doença de Huntington"
-  resumo: "Fase 1/2a: o oligonucleotídeo antissenso intratecal tominersen reduziu, de forma dependente da dose, a huntingtina mutante no líquor, sem eventos adversos graves. O fase 3 GENERATION HD1 foi depois interrompido sem benefício."
+  resumo: "Fase 1/2a: o oligonucleotídeo antissenso intratecal tominersen reduziu, de forma dependente da dose, a huntingtina mutante no líquor, sem eventos adversos graves. No fase 3 GENERATION HD1, a administração foi interrompida em 2021 após avaliação de risco e benefício."
   avaliacao_pdf:
 
 - titulo: "The CREST-E study of creatine for Huntington disease"
@@ -5141,7 +5141,7 @@
   pubmed: 80682
   tema: Neuromuscular
   subtema: "Guillain-Barré e PIDC"
-  resumo: "Ensaio controlado clássico: a prednisolona oral não trouxe benefício na polineuropatia aguda (Guillain-Barré) e houve recaídas apenas no grupo tratado. Primeira evidência contra o uso de corticoide na SGB."
+  resumo: "Ensaio controlado clássico: a prednisolona oral não trouxe benefício na polineuropatia aguda (Guillain-Barré) e houve recaídas apenas no grupo tratado. Evidência inicial contra o uso de corticoide na SGB."
   avaliacao_pdf:
 
 - titulo: "Double-blind trial of intravenous methylprednisolone in Guillain-Barré syndrome"
@@ -5196,7 +5196,7 @@
   pubmed: 7041788
   tema: Neuromuscular
   subtema: "Guillain-Barré e PIDC"
-  resumo: "Primeiro ensaio controlado na PIDC: a prednisona produziu melhora pequena, mas significativa, da incapacidade, da força e da condução nervosa em 3 meses. Pacientes com curso progressivo responderam como os recorrentes, e o tratamento não deve ser negado a eles."
+  resumo: "Ensaio controlado clássico na PIDC: a prednisona produziu melhora pequena, mas significativa, da incapacidade, da força e da condução nervosa em 3 meses. Pacientes com curso progressivo responderam como os recorrentes, e o tratamento não deve ser negado a eles."
   avaliacao_pdf:
 
 - titulo: "Intravenous immunoglobulin versus intravenous methylprednisolone for chronic inflammatory demyelinating polyradiculoneuropathy (IMC)"
@@ -5471,7 +5471,7 @@
   pubmed: 29091557
   tema: Neuromuscular
   subtema: "Atrofia muscular espinhal"
-  resumo: "Fase 1: uma única infusão IV de vetor viral adenoassociado com o gene SMN1 (onasemnogeno) em AME tipo 1 aumentou a sobrevida e permitiu marcos motores muito além dos controles históricos. Houve elevação de transaminases, controlada com corticoide."
+  resumo: "Estudo com 15 crianças: uma única infusão IV de vetor viral adenoassociado com o gene SMN1 (onasemnogeno) em AME tipo 1 aumentou a sobrevida e permitiu marcos motores muito além dos controles históricos. Houve elevação de transaminases, controlada com corticoide."
   avaliacao_pdf:
 
 - titulo: "Onasemnogene abeparvovec gene therapy for symptomatic infantile-onset spinal muscular atrophy in patients with two copies of SMN2 (STR1VE)"
@@ -5592,7 +5592,7 @@
   pubmed: 20439846
   tema: Neuromuscular
   subtema: "Distrofias musculares"
-  resumo: "Ensaio cruzado: a mexiletina reduziu a miotonia na distrofia miotônica tipo 1 em 7 semanas, com boa tolerabilidade e sem prolongamento de PR, QRS ou QTc no período estudado. Como é antiarrítmico, a avaliação cardíaca prévia é obrigatória nesta doença."
+  resumo: "Ensaio cruzado: a mexiletina reduziu a miotonia na distrofia miotônica tipo 1 em 7 semanas, com boa tolerabilidade e sem prolongamento de PR, QRS ou QTc no período estudado. Por ser antiarrítmico e a DM1 cursar com distúrbios de condução, convém avaliação cardíaca antes do uso."
   avaliacao_pdf:
 
 - titulo: "Safety and efficacy of losmapimod in facioscapulohumeral muscular dystrophy (ReDUX4)"
@@ -5625,7 +5625,7 @@
   pubmed: 36198179
   tema: Neuromuscular
   subtema: "Miopatias inflamatórias e metabólicas"
-  resumo: "Primeiro grande ensaio fase 3 na dermatomiosite: IVIG 2 g/kg a cada 4 semanas aumentou a proporção de respondedores em 16 semanas em relação ao placebo. Eventos tromboembólicos foram mais frequentes com IVIG."
+  resumo: "Ensaio randomizado controlado por placebo na dermatomiosite: IVIG 2 g/kg a cada 4 semanas aumentou a proporção de respondedores em 16 semanas em relação ao placebo. Eventos tromboembólicos foram mais frequentes com IVIG."
   avaliacao_pdf:
 
 - titulo: "Rituximab in the treatment of refractory adult and juvenile dermatomyositis and adult polymyositis (RIM)"
@@ -5834,7 +5834,7 @@
   pubmed: 32809014
   tema: Neuromuscular
   subtema: "Dor neuropática periférica"
-  resumo: "Ensaio comparativo pragmático na polineuropatia sensitiva criptogênica dolorosa: nenhum fármaco foi claramente superior, mas nortriptilina e duloxetina superaram pregabalina e mexiletina quando se combinaram alívio da dor e abandono por efeitos adversos."
+  resumo: "Ensaio comparativo aberto, adaptativo bayesiano, na polineuropatia sensitiva criptogênica dolorosa: nenhum fármaco foi claramente superior, mas nortriptilina e duloxetina superaram pregabalina e mexiletina quando se combinaram alívio da dor e abandono por efeitos adversos."
   avaliacao_pdf:
 
 
@@ -5981,7 +5981,7 @@
   pubmed: 35202553
   tema: Sono
   subtema: "Outras terapias na apneia obstrutiva"
-  resumo: "Ensaio fase 2: o sultiame, inibidor da anidrase carbônica, reduziu o índice de apneia-hipopneia em cerca de 20 eventos por hora na apneia moderada a grave, com segurança aceitável, mas sem melhora dos desfechos relatados pelos pacientes. Os autores defendem ensaios maiores."
+  resumo: "Ensaio de 4 semanas, duplo-cego, de definição de dose: o sultiame, inibidor da anidrase carbônica, reduziu o índice de apneia-hipopneia em cerca de 20 eventos por hora na apneia moderada a grave, com segurança aceitável, mas sem melhora dos desfechos relatados pelos pacientes. Os autores defendem ensaios maiores."
   avaliacao_pdf:
 
 - titulo: "Solriamfetol for Excessive Sleepiness in Obstructive Sleep Apnea (TONES 3)"
@@ -6124,7 +6124,7 @@
   pubmed: 14655910
   tema: Sono
   subtema: "Insônia: tratamento farmacológico"
-  resumo: "Ensaio controlado por placebo de 6 meses: a eszopiclona usada todas as noites melhorou latência, manutenção, tempo total e qualidade do sono, além da função diurna, sem sinal de tolerância. Foi uma das primeiras evidências de eficácia sustentada do tratamento farmacológico prolongado da insônia."
+  resumo: "Ensaio controlado por placebo de 6 meses: a eszopiclona usada todas as noites melhorou latência, manutenção, tempo total e qualidade do sono, além da função diurna, sem sinal de tolerância. Mostra eficácia mantida ao longo de 6 meses de uso noturno."
   avaliacao_pdf:
 
 - titulo: "Efficacy of prolonged release melatonin in insomnia patients aged 55-80 years: quality of sleep and next-day alertness outcomes"
@@ -6223,7 +6223,7 @@
   pubmed: 28129985
   tema: Sono
   subtema: "Narcolepsia e hipersonia idiopática"
-  resumo: "Na narcolepsia com cataplexia frequente, o pitolisanto reduziu a frequência semanal de cataplexia em cerca de metade em relação ao placebo, com boa tolerabilidade e sem síndrome de abstinência. Pode ser opção de primeira linha para a cataplexia."
+  resumo: "Na narcolepsia com cataplexia frequente, o pitolisanto reduziu a frequência semanal de cataplexia em cerca de metade em relação ao placebo, com boa tolerabilidade e sem síndrome de abstinência. Segundo os autores, se confirmado em estudos de longo prazo, pode ser opção de primeira linha para a cataplexia."
   avaliacao_pdf:
 
 - titulo: "Safety and efficacy of pitolisant in children aged 6 years or older with narcolepsy with or without cataplexy"
@@ -6278,7 +6278,7 @@
   pubmed: 34942138
   tema: Sono
   subtema: "Narcolepsia e hipersonia idiopática"
-  resumo: "Primeiro ensaio fase 3 na hipersonia idiopática: na fase de retirada randomizada, a sonolência piorou com placebo e se manteve estável com oxibato de baixo teor de sódio, com segurança semelhante à observada na narcolepsia. Levou à aprovação do fármaco para essa doença nos EUA em 2021."
+  resumo: "Ensaio fase 3 na hipersonia idiopática: na fase de retirada randomizada, a sonolência piorou com placebo e se manteve estável com oxibato de baixo teor de sódio, com segurança semelhante à observada na narcolepsia. Levou à aprovação do fármaco para essa doença nos EUA em 2021."
   avaliacao_pdf:
 
 - titulo: "Oral Orexin Receptor 2 Agonist (TAK-994) in Narcolepsy Type 1"
@@ -6370,7 +6370,7 @@
   pubmed: 7001230
   tema: Neuro-oncologia
   subtema: "Glioblastoma: tratamento inicial"
-  resumo: "Ensaio clássico do Brain Tumor Study Group com 467 pacientes: após a cirurgia do glioma maligno, a radioterapia, isolada ou com nitrosureia, aumentou a sobrevida em relação à semustina isolada. A carmustina com radioterapia trouxe ganho modesto, não significativo, na sobrevida de 18 meses. Firmou a radioterapia pós-operatória como base do tratamento."
+  resumo: "Ensaio clássico com 467 pacientes: após a cirurgia do glioma maligno, a radioterapia, isolada ou com nitrosureia, aumentou a sobrevida em relação à semustina isolada. A carmustina com radioterapia trouxe ganho modesto, não significativo, na sobrevida de 18 meses. Os autores concluem que a radioterapia deve fazer parte do tratamento pós-operatório."
   avaliacao_pdf:
 
 - titulo: "Radiotherapy plus concomitant and adjuvant temozolomide for glioblastoma (EORTC/NCIC)"
@@ -6590,7 +6590,7 @@
   pubmed: 25035291
   tema: Neuro-oncologia
   subtema: "Glioblastoma recorrente"
-  resumo: "Ensaio fase 2 randomizado no glioblastoma recorrente: a combinação de bevacizumabe com lomustina atingiu os critérios para avançar a fase 3, mas o bevacizumabe isolado não justificou mais estudos. Originou o ensaio EORTC 26101."
+  resumo: "Ensaio fase 2 randomizado no glioblastoma recorrente: a combinação de bevacizumabe com lomustina atingiu os critérios para avançar a fase 3, mas o bevacizumabe isolado não justificou mais estudos. Motivou o ensaio fase 3 EORTC 26101, também no Journal Club."
   avaliacao_pdf:
 
 - titulo: "Lomustine and Bevacizumab in Progressive Glioblastoma (EORTC 26101)"
@@ -6623,7 +6623,7 @@
   pubmed: 32437507
   tema: Neuro-oncologia
   subtema: "Glioblastoma recorrente"
-  resumo: "Ensaio negativo: no glioblastoma recorrente, o nivolumabe não superou o bevacizumabe em sobrevida global (cerca de 10 meses nos dois grupos), e a taxa de resposta foi menor com nivolumabe (7,8% vs 23,1%). Primeiro grande ensaio de inibidor de checkpoint no glioblastoma."
+  resumo: "Ensaio negativo: no glioblastoma recorrente, o nivolumabe não superou o bevacizumabe em sobrevida global (cerca de 10 meses nos dois grupos), e a taxa de resposta foi menor com nivolumabe (7,8% vs 23,1%). Segundo os autores, primeiro ensaio fase 3 de inibidor de PD-1 no glioblastoma."
   avaliacao_pdf:
 
 - titulo: "Regorafenib compared with lomustine in patients with relapsed glioblastoma (REGOMA)"
@@ -7030,7 +7030,7 @@
   pubmed: 19767089
   tema: Neuro-oncologia
   subtema: "Linfoma primário do sistema nervoso central"
-  resumo: "Ensaio fase 2 randomizado em pacientes de até 75 anos com linfoma primário do sistema nervoso central: acrescentar citarabina em alta dose ao metotrexato em alta dose aumentou a remissão completa (46% vs 18%), com mais toxicidade hematológica. Firmou a base da poliquimioterapia com metotrexato."
+  resumo: "Ensaio fase 2 randomizado em pacientes de até 75 anos com linfoma primário do sistema nervoso central: acrescentar citarabina em alta dose ao metotrexato em alta dose aumentou a remissão completa (46% vs 18%), com mais toxicidade hematológica. Apoiou a poliquimioterapia baseada em metotrexato."
   avaliacao_pdf:
 
 - titulo: "High-dose methotrexate with or without whole brain radiotherapy for primary CNS lymphoma (G-PCNSL-SG-1)"
@@ -7210,7 +7210,7 @@
   pubmed: 23550668
   tema: Neuroinfecção
   subtema: "Meningite criptocócica"
-  resumo: "Ensaio com 299 pacientes com HIV e meningite criptocócica: anfotericina B com flucitosina reduziu as mortes em 70 dias em relação à anfotericina isolada (HR 0,61) e acelerou a depuração fúngica do líquor. A associação com fluconazol não melhorou a sobrevida. Primeiro ensaio a mostrar ganho de sobrevida com a flucitosina."
+  resumo: "Ensaio com 299 pacientes com HIV e meningite criptocócica: anfotericina B com flucitosina reduziu as mortes em 70 dias em relação à anfotericina isolada (HR 0,61) e acelerou a depuração fúngica do líquor. A associação com fluconazol não melhorou a sobrevida."
   avaliacao_pdf:
 
 - titulo: "Timing of antiretroviral therapy after diagnosis of cryptococcal meningitis (COAT)"
@@ -7485,7 +7485,7 @@
   pubmed: 28854206
   tema: Neuroinfecção
   subtema: "Zika e arboviroses"
-  resumo: "Investigação de surto de Guillain-Barré em Salvador em 2015, coincidente com a introdução do Zika: a incidência foi de 5,6/100 mil/ano em pessoas com 12 anos ou mais, chegando a 14,7 nos maiores de 60. No caso-controle (41 casos, 85 controles de vizinhança), 83% dos casos vs 21% dos controles relataram doença prévia com exantema, cefaleia, febre e mialgia (OR 18,1), em média 8 dias antes do Guillain-Barré."
+  resumo: "Investigação de surto de Guillain-Barré em Salvador em 2015, coincidente com a introdução do Zika: a incidência foi de 5,6/100 mil/ano em pessoas com 12 anos ou mais, chegando a 14,7 nos maiores de 60. No caso-controle (41 casos, 85 controles de vizinhança), 83% dos casos vs 21% dos controles relataram doença prévia com exantema, cefaleia, febre e mialgia (OR 18,1), mediana de 8 dias antes do Guillain-Barré."
   avaliacao_pdf:
 
 - titulo: "Neurological manifestations due to dengue virus infection in children: clinical follow-up"
@@ -7496,7 +7496,7 @@
   pubmed: 34223795
   tema: Neuroinfecção
   subtema: "Zika e arboviroses"
-  resumo: "Estudo prospectivo em hospital de referência em Minas Gerais (2014–2019) com 56 crianças internadas com manifestações neurológicas e RNA do vírus da dengue no líquor: 39% tiveram complicações após a alta (crises com anticonvulsivante, déficits motores, cefaleia, distúrbios do sono), com resolução média em 5,9 meses. Só três tinham diagnóstico clínico de dengue e 35% tinham líquor sem alterações, o que mostra o valor do RT-PCR no líquor."
+  resumo: "Estudo prospectivo em hospital de referência em doenças infecciosas no Brasil (2014–2019) com 56 crianças internadas com manifestações neurológicas e RNA do vírus da dengue no líquor: 39% tiveram complicações após a alta (crises com anticonvulsivante, déficits motores, cefaleia, distúrbios do sono), com resolução média em 5,9 meses. Só três tinham diagnóstico clínico de dengue e 35% tinham líquor sem alterações, o que mostra o valor do RT-PCR no líquor."
   avaliacao_pdf:
 
 - titulo: "The neurological complications of chikungunya virus"
@@ -7573,7 +7573,7 @@
   pubmed: 25820277
   tema: Neuroinfecção
   subtema: "HTLV-1, neurossífilis e hanseníase"
-  resumo: "Coorte em Salvador com 251 portadores de HTLV-1 sem manifestações neurológicas no início: em até 8 anos, até 30% desenvolveram sintomas ou sinais neurológicos (dormência, noctúria, urgência, hiper-reflexia), mas só 1,5% evoluíram para mielopatia definida (HAM/TSP). Mulheres e carga proviral acima de 50.000 cópias/10⁶ células tiveram maior risco de progressão."
+  resumo: "Coorte com 251 portadores de HTLV-1 sem manifestações neurológicas no início: em até 8 anos, até 30% desenvolveram sintomas ou sinais neurológicos (dormência, noctúria, urgência, hiper-reflexia), mas só 1,5% evoluíram para mielopatia definida (HAM/TSP). Mulheres e carga proviral acima de 50.000 cópias/10⁶ células tiveram maior risco de progressão."
   avaliacao_pdf:
 
 - titulo: "HTLV-1-Associated Myelopathy (HAM) Incidence in Asymptomatic Carriers and Intermediate Syndrome (IS) Patients"
@@ -7584,7 +7584,7 @@
   pubmed: 38787255
   tema: Neuroinfecção
   subtema: "HTLV-1, neurossífilis e hanseníase"
-  resumo: "Coorte em São Paulo com 204 pessoas com HTLV-1 seguidas por 60 meses: 10 de 59 com síndrome intermediária (manifestações inflamatórias e carga proviral alta) e 2 de 145 assintomáticos evoluíram para mielopatia. Idade maior associou-se ao desenvolvimento da doença. Os autores sugerem que a síndrome intermediária pode ser uma fase inicial da mielopatia, com incidência maior que a descrita antes."
+  resumo: "Coorte com 204 pessoas com HTLV-1 seguidas por 60 meses: 10 de 59 com síndrome intermediária (manifestações inflamatórias e carga proviral alta) e 2 de 145 assintomáticos evoluíram para mielopatia. Idade maior associou-se ao desenvolvimento da doença. Os autores sugerem que a síndrome intermediária pode ser uma fase inicial da mielopatia, com incidência maior que a descrita antes."
   avaliacao_pdf:
 
 - titulo: "Mogamulizumab (Anti-CCR4) in HTLV-1-Associated Myelopathy"
@@ -7672,7 +7672,7 @@
   pubmed: 15003976
   tema: Neuroinfecção
   subtema: "Tétano, malária grave e toxoplasmose"
-  resumo: "Ensaio no Recife com 120 pacientes com tétano a partir de 12 anos: acrescentar 1.000 UI de imunoglobulina humana antitetânica intratecal à via intramuscular melhorou a evolução clínica e encurtou a duração dos espasmos, a internação e a assistência respiratória. Estudo brasileiro de referência sobre a via intratecal; análise posterior mostrou redução de custos."
+  resumo: "Ensaio randomizado na UTI de um hospital universitário de Pernambuco com 120 pacientes com tétano: a imunoglobulina humana antitetânica por via intratecal somada à intramuscular melhorou a evolução clínica em relação à via intramuscular isolada e encurtou a duração dos espasmos, a internação e a assistência respiratória."
   avaliacao_pdf:
 
 - titulo: "Intrathecal vs. intramuscular administration of human antitetanus immunoglobulin or equine tetanus antitoxin in the treatment of tetanus"
@@ -7705,7 +7705,7 @@
   pubmed: 16125588
   tema: Neuroinfecção
   subtema: "Tétano, malária grave e toxoplasmose"
-  resumo: "Ensaio em 1.461 pacientes com malária grave por falciparum em Bangladesh, Índia, Indonésia e Mianmar: o artesunato intravenoso reduziu a mortalidade em relação à quinina (15% vs 22%; redução relativa de 35%) e causou menos hipoglicemia. Os autores concluem que o artesunato deve ser o tratamento de escolha da malária grave em adultos."
+  resumo: "Ensaio em 1.461 pacientes com malária grave por falciparum em Bangladesh, Índia, Indonésia e Mianmar: o artesunato intravenoso reduziu a mortalidade em relação à quinina (15% vs 22%; redução de 34,7%), e a quinina causou mais hipoglicemia. Os autores concluem que o artesunato deve ser o tratamento de escolha da malária grave em adultos."
   avaliacao_pdf:
 
 - titulo: "Artesunate versus quinine in the treatment of severe falciparum malaria in African children (AQUAMAT)"
@@ -7716,7 +7716,7 @@
   pubmed: 21062666
   tema: Neuroinfecção
   subtema: "Tétano, malária grave e toxoplasmose"
-  resumo: "Ensaio em 5.425 crianças africanas com malária grave por falciparum: o artesunato reduziu a mortalidade em relação à quinina (8,5% vs 10,9%; redução relativa de 22,5%) e a evolução para coma, crises e piora do coma. A incidência de sequelas neurológicas não diferiu. Junto com o SEAQUAMAT, firmou o artesunato como tratamento da malária grave, incluindo a cerebral."
+  resumo: "Ensaio em 5.425 crianças africanas com malária grave por falciparum: o artesunato reduziu a mortalidade em relação à quinina (8,5% vs 10,9%; redução relativa de 22,5%) e a evolução para coma, crises e piora do coma. A incidência de sequelas neurológicas não diferiu. Junto com o SEAQUAMAT, sustenta, segundo os autores, que o artesunato substitua a quinina como tratamento de escolha da malária grave em todo o mundo."
   avaliacao_pdf:
 
 - titulo: "Treatment of toxoplasmic encephalitis in patients with AIDS: a randomized trial comparing pyrimethamine plus clindamycin to pyrimethamine plus sulfadiazine"
@@ -7738,7 +7738,7 @@
   pubmed: 9624473
   tema: Neuroinfecção
   subtema: "Tétano, malária grave e toxoplasmose"
-  resumo: "Estudo piloto randomizado na Itália com 77 pessoas com AIDS e neurotoxoplasmose: sulfametoxazol-trimetoprima teve eficácia clínica semelhante à de pirimetamina-sulfadiazina, mais resposta radiológica completa e menos reações adversas."
+  resumo: "Estudo piloto randomizado e multicêntrico com 77 pessoas com AIDS e neurotoxoplasmose: sulfametoxazol-trimetoprima teve eficácia clínica semelhante à de pirimetamina-sulfadiazina, mais resposta radiológica completa e menos reações adversas."
   avaliacao_pdf:
 
 
@@ -7753,7 +7753,7 @@
   pubmed: 20646830
   tema: Transtorno funcional
   subtema: "Epidemiologia, erro diagnóstico e prognóstico"
-  resumo: "Coorte prospectiva com 3.781 novos pacientes (91% dos elegíveis) em todos os centros neurológicos do NHS na Escócia. Os diagnósticos mais comuns foram cefaleia (19%), sintomas funcionais e psicológicos (16%) e epilepsia (14%). Mostra que o transtorno funcional está entre os motivos mais frequentes de encaminhamento à neurologia e deve orientar serviços, ensino e pesquisa."
+  resumo: "Estudo com recrutamento prospectivo de 3.781 novos pacientes (91% dos elegíveis) em todos os centros neurológicos do NHS na Escócia. Os diagnósticos mais comuns foram cefaleia (19%), sintomas funcionais e psicológicos (16%) e epilepsia (14%). Mostra que o transtorno funcional está entre os motivos mais frequentes de encaminhamento à neurologia e deve orientar serviços, ensino e pesquisa."
   avaliacao_pdf:
 
 - titulo: "Symptoms 'unexplained by organic disease' in 1144 new neurology out-patients: how often does the diagnosis change at follow-up?"
@@ -7775,7 +7775,7 @@
   pubmed: 16223792
   tema: Transtorno funcional
   subtema: "Epidemiologia, erro diagnóstico e prognóstico"
-  resumo: "Revisão sistemática e metanálise de 27 estudos (1.466 pacientes, seguimento mediano de 5 anos) sobre o erro diagnóstico em sintomas motores e sensitivos sem explicação por doença. A taxa caiu de 29% nos estudos da década de 1950 para cerca de 4% desde 1970, provavelmente por melhora na qualidade dos estudos. Desfaz o mito de que o diagnóstico de transtorno funcional costuma estar errado."
+  resumo: "Revisão sistemática e metanálise de 27 estudos (1.466 pacientes, seguimento mediano de 5 anos) sobre o erro diagnóstico em sintomas motores e sensitivos sem explicação por doença. A taxa caiu de 29% nos estudos da década de 1950 para cerca de 4% desde 1970, provavelmente por melhora na qualidade dos estudos. Contraria a ideia de que o diagnóstico de transtorno funcional costuma estar errado."
   avaliacao_pdf:
 
 - titulo: "The 12 year prognosis of unilateral functional weakness and sensory disturbance"
@@ -7907,7 +7907,7 @@
   pubmed: 26879346
   tema: Transtorno funcional
   subtema: "Diagnóstico: sinais positivos e critérios"
-  resumo: "Estudo prospectivo com 38 pacientes com tremor funcional e 73 com tremor orgânico: uma bateria de testes eletrofisiológicos (registro em repouso, postura com e sem carga, tarefas de batida em 1, 3 e 5 Hz e movimentos balísticos), com ponto de corte de 3 em 10 pontos, teve sensibilidade de 89,5% e especificidade de 95,9%, com boa confiabilidade. Base dos critérios de tremor funcional 'apoiado por laboratório'."
+  resumo: "Estudo prospectivo com 38 pacientes com tremor funcional e 73 com tremor orgânico: uma bateria de testes eletrofisiológicos (registro em repouso, postura com e sem carga, tarefas de batida em 1, 3 e 5 Hz e movimentos balísticos), com ponto de corte de 3 em 10 pontos, teve sensibilidade de 89,5% e especificidade de 95,9%, com boa confiabilidade. Valida os critérios de tremor funcional 'apoiado por laboratório'."
   avaliacao_pdf:
 
 - titulo: "The syndrome of fixed dystonia"
@@ -8204,7 +8204,7 @@
   pubmed: 20739647
   tema: Transtorno funcional
   subtema: "Fármacos, neuromodulação e hipnose"
-  resumo: "Piloto randomizado com 38 pacientes com crises não epilépticas confirmadas por vídeo-EEG tratados com sertralina ou placebo por 12 semanas: as crises caíram 45% em relação ao início com sertralina e aumentaram 8% com placebo, sem diferença entre os grupos nas escalas secundárias. Estudo de viabilidade para ensaios maiores."
+  resumo: "Piloto randomizado com 38 pacientes com crises não epilépticas confirmadas por vídeo-EEG tratados com sertralina ou placebo por 12 semanas: as crises caíram 45% em relação ao início com sertralina e aumentaram 8% com placebo, mas a diferença entre os grupos não foi significativa após ajuste para o início (p = 0,29), assim como nas escalas secundárias. Estudo de viabilidade para ensaios maiores."
   avaliacao_pdf:
 
 - titulo: "Repetitive transcranial magnetic stimulation for functional tremor"
