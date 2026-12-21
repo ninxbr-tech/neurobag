@@ -112,7 +112,9 @@ def main():
         destino = Path(a.esqueleto)
         if destino.exists():
             sys.exit(f"{destino} já existe; não sobrescrevo.")
-        destino.write_text(json.dumps(esqueleto(a.desenho, a.efeito, a.d1, a.d2), ensure_ascii=False, indent=1),
+        sk = esqueleto(a.desenho, a.efeito, a.d1, a.d2)
+        sk["slug"] = destino.stem  # o nome do arquivo já é o slug (ex.: avaliacoes/point-2018.json)
+        destino.write_text(json.dumps(sk, ensure_ascii=False, indent=1),
                            encoding="utf-8")
         print(f"Esqueleto gravado em {destino}. Campos vazios de julgamento são opcionais: "
               "o algoritmo decide e o avaliador só preenche para discordar (com justificativa).")

@@ -16,6 +16,10 @@ baseurl: "/neurobag"
 #   1. crie um arquivo CNAME na raiz contendo apenas: www.seudominio.com.br
 #   2. troque acima: url: "https://www.seudominio.com.br"  e  baseurl: ""
 
+# Journal Club: preço do PPT editável das avaliações críticas (o link de
+# compra de cada artigo fica em _data/journal_club.yml, avaliacao_compra)
+jc_preco_ppt: "R$ 30"
+
 timezone: America/Sao_Paulo
 permalink: /noticias/:year/:month/:day/:title/
 markdown: kramdown

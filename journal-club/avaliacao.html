@@ -1,0 +1,75 @@
+---
+layout: page
+title: Avaliação crítica
+kicker: Journal Club
+lead: Apresentação da avaliação crítica do artigo, para ver no navegador.
+permalink: /journal-club/avaliacao/
+robots: noimageindex
+sitemap: false
+scripts:
+  - /assets/js/visualizador.js
+---
+{% comment %}
+  Visualizador das avaliações críticas: /journal-club/avaliacao/?a=<slug>
+  Os slides são imagens em assets/img/jc-slides/<slug>/ (geradas pela skill
+  avaliacao-critica). Só entram os artigos de _data/journal_club.yml com
+  "avaliacao: <slug>" e pelo menos uma imagem na pasta. Nenhum PDF ou PPT é
+  publicado: o PPT editável é vendido fora do site (campo avaliacao_compra).
+{% endcomment %}
+{% assign com = site.data.journal_club | where_exp: "a", "a.avaliacao" %}
+{% assign ok = "" | split: "" %}
+{% for a in com %}
+  {% assign sdir = "/assets/img/jc-slides/" | append: a.avaliacao | append: "/" %}
+  {% assign fs = site.static_files | where_exp: "f", "f.path contains sdir" | where: "extname", ".webp" %}
+  {% if fs.size > 0 %}{% assign ok = ok | push: a %}{% endif %}
+{% endfor %}
+<script type="application/json" id="jc-avaliacoes">{ {% for a in ok %}{% assign sdir = "/assets/img/jc-slides/" | append: a.avaliacao | append: "/" %}{% assign fs = site.static_files | where_exp: "f", "f.path contains sdir" | where: "extname", ".webp" | sort: "path" %}
+  {{ a.avaliacao | jsonify }}: {
+    "titulo": {{ a.titulo | jsonify }},
+    "autores": {{ a.autores | jsonify }},
+    "revista": {{ a.revista | jsonify }},
+    "ano": {{ a.ano | jsonify }},
+    "doi": {{ a.doi | jsonify }},
+    "pubmed": {{ a.pubmed | jsonify }},
+    "compra": {{ a.avaliacao_compra | jsonify }},
+    "slides": [{% for f in fs %}{{ f.path | relative_url | jsonify }}{% unless forloop.last %}, {% endunless %}{% endfor %}]
+  }{% unless forloop.last %},{% endunless %}{% endfor %}
+}</script>
+
+<div class="viewer" data-viewer data-preco="{{ site.jc_preco_ppt | default: 'R$ 30' }}" hidden>
+  <div class="viewer-head">
+    <a class="viewer-back" href="{{ '/journal-club/' | relative_url }}">‹ Voltar ao Journal Club</a>
+    <h2 class="viewer-title" data-v-titulo></h2>
+    <p class="meta" data-v-ref></p>
+    <div class="viewer-links" data-v-links></div>
+  </div>
+
+  <div class="viewer-stage" data-v-stage tabindex="0" role="region" aria-roledescription="apresentação" aria-label="Slides da avaliação crítica">
+    <div class="viewer-slide" data-v-slide role="img" aria-label=""></div>
+    <button type="button" class="viewer-nav viewer-prev" data-v-prev aria-label="Slide anterior">‹</button>
+    <button type="button" class="viewer-nav viewer-next" data-v-next aria-label="Próximo slide">›</button>
+  </div>
+
+  <div class="viewer-bar">
+    <span class="viewer-count" data-v-count aria-live="polite"></span>
+    <button type="button" class="btn btn-sm btn-outline" data-v-full>Tela cheia</button>
+  </div>
+
+  <div class="viewer-thumbs" data-v-thumbs aria-label="Ir para o slide"></div>
+
+  <div class="viewer-buy" data-v-buy hidden>
+    <div>
+      <strong>Quer apresentar e adaptar esta avaliação?</strong>
+      <p>Arquivo .pptx editável, entregue pela plataforma de pagamento.</p>
+    </div>
+    <a class="btn btn-primary" data-v-buy-link target="_blank" rel="noopener"></a>
+  </div>
+
+  <p class="meta viewer-note">A apresentação pode ser vista aqui, mas não está disponível para download nem para impressão.</p>
+</div>
+
+<div class="empty" data-v-erro hidden>
+  Avaliação não encontrada. <a href="{{ '/journal-club/' | relative_url }}">Voltar ao Journal Club</a>
+</div>
+<noscript><div class="empty">Ative o JavaScript do navegador para ver os slides.</div></noscript>
+<p class="viewer-print-msg">Impressão desativada para esta apresentação.</p>

@@ -1,0 +1,10 @@
+{
+  "name": "neurobag-avaliacao-critica",
+  "private": true,
+  "description": "Dependências da skill de avaliação crítica (PPT editável). O Playwright vem do ambiente.",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "jszip": "3.10.2",
+    "pptxgenjs": "3.12.0"
+  }
+}

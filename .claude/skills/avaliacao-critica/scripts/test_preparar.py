@@ -1,24 +1,30 @@
-"""Testes de preparar.py (validação, julgamentos pelos algoritmos) e de gerar_pdf.js.
+"""Testes de preparar.py (validação, julgamentos pelos algoritmos) e da geração dos arquivos.
 
-    python3 test_preparar.py            # tudo, incluindo a geração de PDF de cada ferramenta
+    python3 test_preparar.py            # tudo: PDF, imagens do site e PPT editável de cada ferramenta
     SEM_PDF=1 python3 test_preparar.py  # só a parte em Python
+
+O PPTX só é testado se o pptxgenjs estiver instalado na pasta da skill (npm install) e é
+conferido com python-pptx quando ele existe.
 """
 
 import copy
 import json
 import os
 import random
+import re
 import shutil
 import subprocess
 import sys
 import tempfile
 import unittest
+import zipfile
 from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
 
 import algoritmos as A  # noqa: E402
+import imagens as I  # noqa: E402
 import ferramentas as F  # noqa: E402
 import preparar as P  # noqa: E402
 
@@ -50,6 +56,13 @@ def base(tipo, ferramenta):
         },
         "discussao": ["Ponto 1."],
     }
+
+
+try:
+    from pptx import Presentation  # python-pptx, só para conferir o PPTX gerado
+except ImportError:
+    Presentation = None
+TEM_PPTXGENJS = (AQUI.parent / "node_modules" / "pptxgenjs").is_dir()
 
 
 def montar(tipo, semente=1, **extra):
@@ -231,6 +244,7 @@ class Valida(unittest.TestCase):
         for tipo in ("ecr", "nrsi", "coorte_exposicao", "acuracia", "revisao_sistematica"):
             with self.subTest(tipo=tipo):
                 sk = Q.esqueleto(tipo, "atribuicao", None, None)
+                sk["slug"] = "teste-2026"
                 pronto = montar(tipo, 7)
                 for chave in ("artigo", "ficha", "estatistica", "discussao"):
                     sk[chave] = pronto[chave]
@@ -250,9 +264,18 @@ class Valida(unittest.TestCase):
                 self.assertEqual(erros, [], erros)
 
 
+class Slug(unittest.TestCase):
+    def test_slug_invalido(self):
+        for ruim in ["POINT 2018", "point_2018", "../x", "-x"]:
+            av = montar("ecr", 3)
+            av["slug"] = ruim
+            _, erros = P.preparar(av)
+            self.assertTrue(any("slug" in e for e in erros), ruim)
+
+
 @unittest.skipIf(os.environ.get("SEM_PDF") or not shutil.which("node"), "geração de PDF desligada")
 class GeraPdf(unittest.TestCase):
-    def test_pdf_de_cada_ferramenta(self):
+    def test_pdf_imagens_e_pptx_de_cada_ferramenta(self):
         casos = {"ecr": {}, "ecr_cluster": {}, "ecr_crossover": {}, "nrsi": {}, "coorte_exposicao": {},
                  "acuracia": {}, "revisao_sistematica": {}, "outro": {}}
         with tempfile.TemporaryDirectory() as tmp:
@@ -276,6 +299,30 @@ class GeraPdf(unittest.TestCase):
                                        capture_output=True, text=True, timeout=180)
                     self.assertEqual(r.returncode, 0, r.stderr)
                     self.assertTrue(pdf.read_bytes().startswith(b"%PDF"))
+                    paginas = int(re.search(r"\((\d+) slides\)", r.stdout).group(1))
+
+                    # imagens do site: uma por página
+                    if shutil.which("pdftoppm"):
+                        pasta = Path(tmp) / f"{tipo}-slides"
+                        I.gerar(pdf, pasta)
+                        self.assertEqual(len(list(pasta.glob("*.webp"))), paginas)
+
+                    # PPT editável: mesmos slides, texto e tabelas de verdade
+                    if not TEM_PPTXGENJS:
+                        continue
+                    pptx = Path(tmp) / f"{tipo}.pptx"
+                    r = subprocess.run(["node", str(AQUI / "gerar_pptx.js"), str(entrada), str(pptx)],
+                                       capture_output=True, text=True, timeout=180)
+                    self.assertEqual(r.returncode, 0, r.stderr)
+                    if Presentation is None:
+                        continue
+                    deck = Presentation(str(pptx))
+                    self.assertEqual(len(deck.slides), paginas)
+                    texto = "\n".join(sh.text_frame.text for sl in deck.slides for sh in sl.shapes if sh.has_text_frame)
+                    self.assertIn(" ".join(saida["artigo"]["titulo"].split()), " ".join(texto.split()))
+                    tabelas = sum(1 for sl in deck.slides for sh in sl.shapes if sh.has_table)
+                    self.assertGreater(tabelas, 0)
+                    self.assertFalse(any(n.endswith("/") for n in zipfile.ZipFile(pptx).namelist()))
 
 
 if __name__ == "__main__":

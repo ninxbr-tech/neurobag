@@ -2,7 +2,7 @@
 
 - **Versão em uso:** documento de 20/11/2025.
   - É a versão para **estudos de seguimento (coorte)**.
-  - **Ainda é rascunho em consulta**; o PDF avisa isso no slide "O que foi avaliado".
+  - **Ainda é rascunho em consulta**; a apresentação avisa isso no slide "O que foi avaliado".
 - **Licença:** CC BY-NC-ND 4.0. Perguntas oficiais sem alteração em `scripts/ferramentas.py`; rótulos em português da NeuroBag.
 - **Citação:** a V2 ainda não tem artigo próprio. Cite a ferramenta original: Sterne JA et al. ROBINS-I: a tool for assessing risk of bias in non-randomised studies of interventions. BMJ 2016;355:i4919. doi:10.1136/bmj.i4919 (PMID 27733354).
 - **Site:** https://www.riskofbias.info/welcome/robins-i-v2

@@ -1,0 +1,7 @@
+---
+layout: null
+sitemap: false
+---
+# Os slides das avaliações críticas são só para ver no site, não para indexar.
+User-agent: *
+Disallow: {{ '/assets/img/jc-slides/' | relative_url }}

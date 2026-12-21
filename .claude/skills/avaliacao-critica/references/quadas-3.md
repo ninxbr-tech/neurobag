@@ -6,7 +6,7 @@
   - explicação e elaboração: Davenport et al., doi:10.7326/ANNALS-25-04943 (PMID 41698205);
   - piloto: Tomlinson et al., J Clin Epidemiol 2025;188:111983, doi:10.1016/j.jclinepi.2025.111983.
 - **Site:** https://www.bristol.ac.uk/population-health-sciences/projects/quadas/quadas-3/
-- **Licença:** o documento oficial não declara licença. Por isso, `ferramentas.py` traz as perguntas **parafraseadas em inglês curto**, com rótulos em português da NeuroBag. Não copie o texto oficial longo para o PDF.
+- **Licença:** o documento oficial não declara licença. Por isso, `ferramentas.py` traz as perguntas **parafraseadas em inglês curto**, com rótulos em português da NeuroBag. Não copie o texto oficial longo para a apresentação.
 - **Perguntas:** `python3 scripts/perguntas.py acuracia`.
 - **Respostas:** Y, PY, PN, N, NI; NA só em 2.4 e 3.7, sobre limiar.
 - **Níveis:** L (baixo), H (alto), II (informação insuficiente).

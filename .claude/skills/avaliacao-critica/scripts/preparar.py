@@ -13,6 +13,7 @@ O esquema da entrada está em references/esquema.md.
 
 import argparse
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -129,6 +130,8 @@ def preparar(av):
             erros.add(f"falta o campo '{campo}'")
     if erros:
         return None, erros
+    if not re.match(r"^[a-z0-9]+(?:-[a-z0-9]+)*$", str(av["slug"])):
+        erros.add("slug: use só minúsculas, números e hífens (ex.: point-2018); vira o nome da pasta das imagens do site")
     art = av["artigo"]
     for c in ("titulo", "autores", "revista", "ano", "fonte_texto"):
         if not art.get(c):

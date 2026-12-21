@@ -23,7 +23,7 @@ Leia **Métodos** (desenho, alocação, seleção, mensuração) no texto comple
    - Sim → `coorte_exposicao` → **ROBINS-E** (24/03/2024).
 6. **Caso-controle?** → `caso_controle` → **nenhuma ferramenta**.
    - O ROBINS-E atual "is designed for cohort studies" e prevê estender-se a caso-controle, mas essa variante ainda não existe.
-   - O PDF explica isso e traz só a ficha, a estatística e a discussão.
+   - A apresentação explica isso e traz só a ficha, a estatística e a discussão.
 7. **Outros desenhos** → `outro` → nenhuma ferramenta de risco de viés:
    - transversal;
    - série de casos;

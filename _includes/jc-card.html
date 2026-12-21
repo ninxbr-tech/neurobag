@@ -1,6 +1,5 @@
 {% assign a = include.a %}
-{% assign path = "/assets/pdf/journal-club/" | append: a.avaliacao_pdf %}
-{% assign arquivo = site.static_files | where: "path", path | first %}
+{% if a.avaliacao %}{% assign sdir = "/assets/img/jc-slides/" | append: a.avaliacao | append: "/" %}{% assign slides = site.static_files | where_exp: "f", "f.path contains sdir" | where: "extname", ".webp" %}{% else %}{% assign slides = "" | split: "" %}{% endif %}
 {% assign apath = "/assets/pdf/journal-club/" | append: a.artigo_pdf %}
 {% assign aarquivo = site.static_files | where: "path", apath | first %}
 <article class="card" data-item data-cat="{{ a.tema }}" data-text="{{ a.titulo }} {{ a.autores }} {{ a.revista }} {{ a.ano }} {{ a.tema }} {{ a.subtema }}">
@@ -9,7 +8,7 @@
   <p class="meta">{{ a.autores }} · <em>{{ a.revista }}</em> {{ a.ano }}</p>
   {% if a.resumo %}<p>{{ a.resumo }}</p>{% endif %}
   <div class="card-actions">
-    {% if a.avaliacao_pdf and arquivo %}<a class="btn btn-sm btn-primary" href="{{ path | relative_url }}" target="_blank" rel="noopener">Avaliação crítica (PDF)</a>{% else %}<span class="btn btn-sm" aria-disabled="true">Avaliação em breve</span>{% endif %}
+    {% if slides.size > 0 %}<a class="btn btn-sm btn-primary" href="{{ '/journal-club/avaliacao/' | relative_url }}?a={{ a.avaliacao | uri_escape }}">Ver avaliação crítica</a>{% assign compra = a.avaliacao_compra | default: "" | strip %}{% if compra != "" %}{% assign ini = compra | slice: 0, 8 %}{% if ini == "https://" %}<a class="btn btn-sm btn-outline" href="{{ compra }}" target="_blank" rel="noopener">PPT editável · {{ site.jc_preco_ppt | default: "R$ 30" }}</a>{% endif %}{% endif %}{% else %}<span class="btn btn-sm" aria-disabled="true">Avaliação em breve</span>{% endif %}
     {% if a.artigo_pdf and aarquivo %}<a class="btn btn-sm btn-outline" href="{{ apath | relative_url }}" target="_blank" rel="noopener">Artigo (PDF)</a>{% endif %}
     {% if a.doi %}<a class="btn btn-sm btn-outline" href="https://doi.org/{{ a.doi }}" target="_blank" rel="noopener">DOI</a>{% endif %}
     {% if a.pubmed %}<a class="btn btn-sm btn-outline" href="https://pubmed.ncbi.nlm.nih.gov/{{ a.pubmed }}/" target="_blank" rel="noopener">PubMed</a>{% endif %}

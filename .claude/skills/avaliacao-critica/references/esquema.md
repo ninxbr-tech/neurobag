@@ -12,12 +12,12 @@ python3 scripts/perguntas.py <desenho> [--efeito adesao] [--d1 ..] [--d2 ..] --e
 
 | Campo | Obrigatório | Conteúdo |
 |---|---|---|
-| `slug` | sim | `<acronimo-ou-autor>-<ano>`, minúsculas, com hífens. Vira o nome do PDF. |
+| `slug` | sim | `<acronimo-ou-autor>-<ano>`, minúsculas, com hífens. Vira o nome da pasta das imagens do site (`assets/img/jc-slides/<slug>/`) e dos arquivos PDF e PPTX. |
 | `preparado_em` | não | Data `dd/mm/aaaa`, na capa. |
-| `revisado_por` | não | Nome de quem revisou. Só preencha se alguém de fato revisou; sem ele, o PDF diz apenas "preparada com apoio de IA". |
+| `revisado_por` | não | Nome de quem revisou. Só preencha se alguém de fato revisou; sem ele, a apresentação diz apenas "preparada com apoio de IA". |
 | `artigo` | sim | Ver abaixo. |
 | `desenho` | sim | `tipo` (um de `ecr`, `ecr_cluster`, `ecr_crossover`, `nrsi`, `coorte_exposicao`, `caso_controle`, `acuracia`, `revisao_sistematica`, `outro`), `descricao` e `justificativa`. |
-| `ficha` | sim | `pergunta`, `populacao`, `intervencao` (ou `exposicao`; no QUADAS-3, o teste índice), `comparador` (no QUADAS-3, o padrão de referência), `desfechos`, `n`, `seguimento`, `local`, `financiamento`, `conflitos`. Vazios são omitidos no PDF. |
+| `ficha` | sim | `pergunta`, `populacao`, `intervencao` (ou `exposicao`; no QUADAS-3, o teste índice), `comparador` (no QUADAS-3, o padrão de referência), `desfechos`, `n`, `seguimento`, `local`, `financiamento`, `conflitos`. Vazios são omitidos na apresentação. |
 | `avaliacao` | sim | Ver abaixo. |
 | `estatistica` | sim | Ver `estatistica.md`. `revisao_metodos` e `leitura_clinica` são obrigatórios. |
 | `discussao` | sim | Lista de 3 a 6 perguntas ou pontos para o Journal Club. |
@@ -31,7 +31,7 @@ python3 scripts/perguntas.py <desenho> [--efeito adesao] [--d1 ..] [--d2 ..] --e
   - `titulo_curto`: vai no rodapé, por exemplo "POINT · N Engl J Med 2018";
   - `doi`, `pmid`;
   - `fontes_extras`: registro, protocolo, suplemento.
-- Se `revista` já contém o ano (por exemplo, "N Engl J Med 2018;379:215-25"), o PDF não repete o ano.
+- Se `revista` já contém o ano (por exemplo, "N Engl J Med 2018;379:215-25"), a apresentação não repete o ano.
 
 ## `avaliacao`
 
@@ -71,7 +71,7 @@ python3 scripts/perguntas.py <desenho> [--efeito adesao] [--d1 ..] [--d2 ..] --e
   - ou uma paráfrase objetiva;
   - no NI, o que falta no texto.
 - **`fonte`:** seção, tabela ou figura do artigo; ou registro e protocolo.
-- **`julgamento`:** deixe vazio para aceitar o algoritmo. Preencha só para discordar, e diga o motivo na `justificativa`. O PDF mostra o que o algoritmo sugeriu.
+- **`julgamento`:** deixe vazio para aceitar o algoritmo. Preencha só para discordar, e diga o motivo na `justificativa`. A apresentação mostra o que o algoritmo sugeriu.
 - **Campos específicos:**
   - `ameaca_conclusoes`: só no ROBINS-E, obrigatório (Sim, Não ou Não sei);
   - `aplicabilidade` e `aplicabilidade_justificativa`: só no QUADAS-3, de D1 a D3, obrigatórios.

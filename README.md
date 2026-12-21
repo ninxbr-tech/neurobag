@@ -55,13 +55,37 @@ exemplo, "faça a avaliação crítica do artigo PMID 29766750". A skill então:
    oficiais;
 4. recalcula os resultados (riscos, NNT, índice de fragilidade, coerência entre IC e p,
    metanálise) e revisa os métodos estatísticos;
-5. gera um PDF de slides com o visual do site em `assets/pdf/journal-club/` e preenche
-   `avaliacao_pdf` no artigo;
-6. faz commit e push.
+5. gera a apresentação com o visual do site em três formatos: imagens dos slides
+   (`assets/img/jc-slides/<slug>/`), PDF e PPT editável;
+6. publica só as imagens, preenche `avaliacao: <slug>` no artigo e faz commit e push;
+7. entrega o PDF e o PPT a você pelo app.
+
+**Só para ver.** O botão "Ver avaliação crítica" do card abre o visualizador
+`/journal-club/avaliacao/?a=<slug>`, que mostra os slides como imagens, sem botão de baixar,
+sem clique direito e com a impressão desativada. Nenhum PDF ou PPT vai para o site nem para
+o repositório (que é público). Isso tira os caminhos fáceis, mas não impede uma captura de tela.
+
+**PPT editável pago.** Cada avaliação pode virar um produto numa plataforma de pagamento que
+entregue o arquivo depois da compra. Suba lá o PPT que a skill entregou e preencha o link de
+checkout no artigo, à mão ou pedindo ao Claude:
+
+```yaml
+  avaliacao: point-2018
+  avaliacao_compra: "https://link-de-checkout-da-plataforma"
+```
+
+O card e o visualizador passam a mostrar "PPT editável · R$ 30". O preço fica em
+`_config.yml` (`jc_preco_ppt`). Sem o link, o botão não aparece.
+
+> **Antes de vender:** RoB 2, ROBINS-I V2 e ROBINS-E são licenciados como CC BY-NC-ND 4.0, e o
+> "NC" proíbe uso comercial do material licenciado. As apresentações não reproduzem o texto
+> oficial das ferramentas (só o número de cada pergunta e um rótulo próprio), mas vale
+> confirmar com os autores das ferramentas (riskofbias.info) ou com um advogado. Nota fiscal,
+> termos de uso e política de privacidade da venda também ficam por sua conta.
 
 O JSON de cada avaliação fica em `.claude/skills/avaliacao-critica/avaliacoes/`, para refazer
-ou corrigir o PDF. Os detalhes estão em `SKILL.md` e `references/`, dentro da pasta da skill.
-A pasta `.claude/` não vai para o site.
+o PDF, as imagens e o PPT. Os detalhes estão em `SKILL.md` e `references/`, dentro da pasta da
+skill. A pasta `.claude/` não vai para o site.
 
 ### Nova notícia
 

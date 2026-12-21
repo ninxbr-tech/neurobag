@@ -49,7 +49,7 @@
 - **Fase 3** (`robis_geral_sugerido`):
   - só sugere L quando os quatro domínios são L e A, B e C são Y/PY;
   - nos demais casos, o avaliador escolhe o julgamento geral e o justifica.
-- **No PDF:** a fase 3 tem slide próprio, antes do semáforo.
+- **Na apresentação:** a fase 3 tem slide próprio, antes do semáforo.
 
 ## Estatística típica
 

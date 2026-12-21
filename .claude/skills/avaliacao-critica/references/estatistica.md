@@ -62,7 +62,7 @@ O objetivo é **conferir** o que o artigo publicou e traduzir para a clínica, n
 ## Revisão dos métodos (`revisao_metodos`)
 
 Cada item leva um `status`: `ok`, `atencao`, `problema`, `sem_informacao` ou `nao_se_aplica`.
-- **Quantidade:** escolha de 6 a 8 itens relevantes; o PDF põe 8 por slide.
+- **Quantidade:** escolha de 6 a 8 itens relevantes; a apresentação põe 8 por slide.
 - **Comentário:** use dados do artigo, com até cerca de 160 caracteres por item.
 - **Itens que valem conferir:**
   - **Cálculo amostral:** efeito suposto, risco no controle, poder; o risco observado ficou próximo do suposto?

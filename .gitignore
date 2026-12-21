@@ -10,3 +10,6 @@ Gemfile.lock
 _data/noticias_feed.json
 _data/noticias_feed.json.tmp
 __pycache__/
+
+# Avaliações críticas: PPT editável e PDF nunca vão para o repositório (público)
+*.pptx
