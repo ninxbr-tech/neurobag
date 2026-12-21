@@ -42,6 +42,27 @@ Cada arquivo `.yml` tem no topo um comentário explicando os campos. Para um PDF
 basta enviar o arquivo para a pasta e preencher `pdf: nome-do-arquivo.pdf`; o botão
 "Baixar/Imprimir" é ativado automaticamente.
 
+### Avaliação crítica com a skill
+
+O repositório traz a skill `.claude/skills/avaliacao-critica` para o Claude Code. Peça, por
+exemplo, "faça a avaliação crítica do artigo PMID 29766750". A skill então:
+
+1. exige o texto completo (PubMed Central ou um PDF que você envie);
+2. identifica o desenho do estudo e aplica a ferramenta oficial de risco de viés: RoB 2
+   (ensaios randomizados), ROBINS-I V2 (não randomizados de intervenção), ROBINS-E (coortes de
+   exposição), QUADAS-3 (acurácia diagnóstica) ou ROBIS (revisões sistemáticas);
+3. responde às perguntas com trechos do artigo e calcula os julgamentos pelos algoritmos
+   oficiais;
+4. recalcula os resultados (riscos, NNT, índice de fragilidade, coerência entre IC e p,
+   metanálise) e revisa os métodos estatísticos;
+5. gera um PDF de slides com o visual do site em `assets/pdf/journal-club/` e preenche
+   `avaliacao_pdf` no artigo;
+6. faz commit e push.
+
+O JSON de cada avaliação fica em `.claude/skills/avaliacao-critica/avaliacoes/`, para refazer
+ou corrigir o PDF. Os detalhes estão em `SKILL.md` e `references/`, dentro da pasta da skill.
+A pasta `.claude/` não vai para o site.
+
 ### Nova notícia
 
 Crie `_posts/2027-01-10-titulo-da-noticia.md`:

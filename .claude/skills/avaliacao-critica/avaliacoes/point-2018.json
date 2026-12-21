@@ -1,0 +1,118 @@
+{
+ "slug": "point-2018",
+ "preparado_em": "21/12/2026",
+ "artigo": {
+  "titulo": "Clopidogrel and Aspirin in Acute Ischemic Stroke and High-Risk TIA",
+  "titulo_curto": "POINT · N Engl J Med 2018",
+  "autores": "Johnston SC, Easton JD, Farrant M, et al.",
+  "revista": "N Engl J Med 2018;379(3):215-225",
+  "ano": 2018,
+  "doi": "10.1056/NEJMoa1800410",
+  "pmid": "29766750",
+  "fonte_texto": "PubMed Central PMC6193486 (manuscrito do autor)",
+  "fontes_extras": ["Registro ClinicalTrials.gov NCT00991029 (desfechos registrados)"]
+ },
+ "desenho": {
+  "tipo": "ecr",
+  "descricao": "Multicêntrico, duplo-cego e controlado por placebo, em 269 centros de 10 países; randomização 1:1 estratificada por centro.",
+  "justificativa": "Pacientes alocados individualmente e ao acaso em dois grupos paralelos: RoB 2, variante para ensaios de grupos paralelos."
+ },
+ "ficha": {
+  "pergunta": "Clopidogrel com aspirina, iniciado em até 12 horas, reduz eventos isquêmicos maiores em 90 dias após AVC isquêmico menor ou AIT de alto risco, comparado à aspirina isolada?",
+  "populacao": "Adultos com AVC isquêmico menor (NIHSS ≤ 3) ou AIT de alto risco (ABCD² ≥ 4), randomizados em até 12 h; excluídos candidatos a trombólise, trombectomia ou anticoagulação.",
+  "intervencao": "Clopidogrel 600 mg de ataque e 75 mg/dia do dia 2 ao 90, com aspirina 50–325 mg/dia.",
+  "comparador": "Placebo idêntico ao clopidogrel, com a mesma faixa de dose de aspirina.",
+  "desfechos": "Primário: composto de AVC isquêmico, infarto do miocárdio ou morte vascular isquêmica em 90 dias. Segurança: hemorragia maior.",
+  "n": "4881 randomizados (2432 e 2449); 83,6% do tamanho planejado.",
+  "seguimento": "90 dias (janela de ±14 dias).",
+  "local": "269 centros em 10 países; 82,8% dos pacientes nos EUA.",
+  "financiamento": "NINDS; a Sanofi forneceu clopidogrel e placebo para 75% dos pacientes.",
+  "conflitos": "A Sanofi comentou uma versão do manuscrito; sem outro envolvimento da indústria, segundo os autores."
+ },
+ "avaliacao": {
+  "ferramenta": "rob2",
+  "variante": "paralelo",
+  "efeito": "atribuicao",
+  "resultado_avaliado": "Desfecho primário de eficácia em 90 dias: HR 0,75 (IC 95% 0,59 a 0,95), análise por intenção de tratar.",
+  "dominios": {
+   "D1": {
+    "respostas": {
+     "1.1": {"resposta": "Y", "evidencia": "“randomly assigned in a 1:1 ratio … with stratification according to trial site, with the use of an interactive Web-based system”", "fonte": "Métodos, Trial treatments"},
+     "1.2": {"resposta": "Y", "evidencia": "Alocação por sistema central interativo na web, que impede prever o próximo grupo; placebo idêntico ao clopidogrel.", "fonte": "Métodos, Trial treatments"},
+     "1.3": {"resposta": "N", "evidencia": "“There were no significant differences in the baseline characteristics between the two groups”; Tabela 1 equilibrada (idade, sexo, NIHSS, ABCD²).", "fonte": "Resultados, Patients; Tabela 1"}
+    },
+    "justificativa": "Sequência aleatória gerada por sistema central na web, com sigilo da alocação, e grupos equilibrados na linha de base."
+   },
+   "D2": {
+    "respostas": {
+     "2.1": {"resposta": "N", "evidencia": "Ensaio “double-blind, placebo-controlled”; “placebo that matched the appearance and taste of the clopidogrel tablets”.", "fonte": "Métodos, Trial designs; Trial treatments"},
+     "2.2": {"resposta": "N", "evidencia": "Duplo-cego com placebo idêntico: equipe e médicos assistentes não conheciam o grupo.", "fonte": "Métodos, Trial designs"},
+     "2.6": {"resposta": "Y", "evidencia": "“analyses according to the intention-to-treat principle, using adjudicated outcomes and data from all the patients who had undergone randomization”", "fonte": "Métodos, Statistical analysis"}
+    },
+    "justificativa": "Participantes e equipe cegos pelo placebo idêntico, e análise por intenção de tratar com todos os randomizados."
+   },
+   "D3": {
+    "respostas": {
+     "3.1": {"resposta": "PN", "evidencia": "“4557 (93.4%) had completed the 90-day trial visit or had died”; os 6,6% sem visita de 90 dias equivalem ao risco do desfecho no controle (6,5%).", "fonte": "Resultados, Patients"},
+     "3.2": {"resposta": "PN", "evidencia": "Quem não teve a visita de 90 dias foi censurado no dia 7; o texto principal não traz análise de sensibilidade para dados faltantes.", "fonte": "Métodos, Statistical analysis"},
+     "3.3": {"resposta": "PY", "evidencia": "Pacientes com novo evento podem abandonar o seguimento ou perder a visita final; a falta pode depender do desfecho.", "fonte": "Julgamento a partir de Resultados, Patients"},
+     "3.4": {"resposta": "PN", "evidencia": "Perdas semelhantes (“6.4% … and 6.8%”), 98,0% seguidos por pelo menos 7 dias e “most events occurred early”.", "fonte": "Resultados, Patients; Discussão"}
+    },
+    "justificativa": "Faltam dados de 90 dias em proporção parecida com a do desfecho, sem análise de sensibilidade; mas as perdas foram equilibradas e a maioria dos eventos ocorreu na primeira semana, quando o seguimento era de 98%."
+   },
+   "D4": {
+    "respostas": {
+     "4.1": {"resposta": "N", "evidencia": "Desfechos clínicos com “standard definitions”, adjudicados por comitê independente.", "fonte": "Métodos, Outcomes"},
+     "4.2": {"resposta": "N", "evidencia": "Mesmo seguimento de 90 dias e mesma adjudicação nos dois grupos.", "fonte": "Métodos, Trial treatments; Outcomes"},
+     "4.3": {"resposta": "N", "evidencia": "“independent clinical-event committee who were unaware of group assignments adjudicated primary and secondary efficacy outcomes”", "fonte": "Métodos, Trial designs and oversight"}
+    },
+    "justificativa": "Desfechos com definição padronizada, avaliados da mesma forma nos dois grupos e adjudicados por comitê cego."
+   },
+   "D5": {
+    "respostas": {
+     "5.1": {"resposta": "PY", "evidencia": "Protocolo e plano de análise estatística publicados com o artigo; desenho descrito antes (ref. 13). O plano em si não foi lido nesta avaliação.", "fonte": "Métodos, Trial designs; Outcomes"},
+     "5.2": {"resposta": "N", "evidencia": "Desfecho primário igual ao registrado: “Composite of Ischemic Stroke, Myocardial Infarction, or Death From Ischemic Vascular Causes”, até 90 dias.", "fonte": "NCT00991029"},
+     "5.3": {"resposta": "PN", "evidencia": "Uma análise principal (Cox sem ajuste, intenção de tratar); a análise como tratado é declarada secundária.", "fonte": "Métodos, Statistical analysis"}
+    },
+    "justificativa": "Desfecho e análise principal coincidem com o registro e com o plano pré-especificado descrito no artigo."
+   }
+  },
+  "geral": {
+   "justificativa": "Baixo risco em randomização, desvios, mensuração e seleção do resultado. A única preocupação vem dos dados faltantes em 90 dias, atenuada pelo equilíbrio entre os grupos e pela concentração dos eventos na primeira semana.",
+   "direcao": "incerta; perdas equilibradas tornam improvável um viés grande"
+  }
+ },
+ "estatistica": {
+  "binarios": [
+   {"nome": "Eventos isquêmicos maiores (primário)", "fonte": "Tabela 2", "eventos_int": 121, "n_int": 2432, "eventos_ctrl": 160, "n_ctrl": 2449,
+    "publicado": {"medida": "HR", "estimativa": 0.75, "ic_inf": 0.59, "ic_sup": 0.95, "p": 0.02}},
+   {"nome": "AVC isquêmico (secundário)", "fonte": "Tabela 2", "eventos_int": 112, "n_int": 2432, "eventos_ctrl": 155, "n_ctrl": 2449,
+    "publicado": {"medida": "HR", "estimativa": 0.72, "ic_inf": 0.56, "ic_sup": 0.92, "p": 0.01}},
+   {"nome": "Hemorragia maior (segurança)", "fonte": "Tabela 2", "eventos_int": 23, "n_int": 2432, "eventos_ctrl": 10, "n_ctrl": 2449,
+    "publicado": {"medida": "HR", "estimativa": 2.32, "ic_inf": 1.10, "ic_sup": 4.87, "p": 0.02}}
+  ],
+  "forest_rotulos": {"esquerda": "← menos eventos com clopidogrel", "direita": "mais eventos com clopidogrel →"},
+  "revisao_metodos": [
+   {"item": "Cálculo amostral", "status": "atencao", "comentario": "Planejado para 4150 (poder de 90%, HR 0,75, risco de 15% no controle) e ampliado para 5840 após a 1ª interina. O risco observado no controle foi 6,5%."},
+   {"item": "Desfecho primário e registro", "status": "ok", "comentario": "Composto em 90 dias e hemorragia maior como desfecho de segurança, iguais ao registro NCT00991029."},
+   {"item": "Interinas e interrupção precoce", "status": "atencao", "comentario": "Função de gasto de O’Brien–Fleming. Interrompido com 83,6% da amostra (limite de segurança e de eficácia cruzados), com 281 eventos; ensaios truncados tendem a superestimar o benefício."},
+   {"item": "Riscos proporcionais", "status": "atencao", "comentario": "Os autores relatam que o pressuposto não se manteve para o desfecho primário: o HR de 90 dias é uma média de um benefício concentrado nos primeiros 7 a 30 dias."},
+   {"item": "Multiplicidade", "status": "atencao", "comentario": "Secundários sem ajuste e declarados exploratórios; limiar de Bonferroni post hoc de 0,01, que o AVC isquêmico (p 0,01) apenas toca."},
+   {"item": "Dados faltantes", "status": "atencao", "comentario": "6,6% sem visita de 90 dias, censurados no dia 7; sem análise de sensibilidade no texto principal."},
+   {"item": "Intenção de tratar e como tratado", "status": "ok", "comentario": "Análise principal por intenção de tratar; a análise como tratado concorda (HR 0,73 para eficácia; 3,57 para hemorragia)."},
+   {"item": "Subgrupos", "status": "ok", "comentario": "Pré-especificados, com teste de interação; nenhuma interação, com poder limitado reconhecido pelos autores."}
+  ],
+  "leitura_clinica": "Em 90 dias, clopidogrel com aspirina evitou cerca de 16 eventos isquêmicos maiores e causou cerca de 5 hemorragias maiores a cada 1000 tratados (NNT ≈ 65; NNH ≈ 186), em linha com a estimativa dos autores de 15 e 5 por 1000. Como o benefício se concentra nas primeiras semanas e o risco de sangramento persiste, o resultado sustenta o uso da dupla antiagregação por tempo curto, e não por 90 dias, em AVC menor ou AIT de alto risco sem indicação de anticoagulação."
+ },
+ "discussao": [
+  "Benefício e dano estão na mesma escala? Cerca de 16 eventos isquêmicos evitados contra 5 hemorragias maiores por 1000 tratados, sem medida de incapacidade para comparar a gravidade.",
+  "O pressuposto de riscos proporcionais falhou: o que significa um HR único de 90 dias, e quanto isso pesa a favor de 21 a 30 dias de dupla antiagregação?",
+  "O ensaio parou com 84% da amostra e 281 eventos, e o índice de fragilidade do desfecho primário é 6. Quanto do benefício pode estar superestimado, e o que o CHANCE acrescenta para confirmar o efeito?",
+  "O risco no controle foi menos da metade do previsto (6,5% contra 15%). Quem são os pacientes com AIT de ABCD² baixo, e o resultado se aplica à nossa população (82,8% dos pacientes eram dos EUA)?",
+  "Faltam dados de 90 dias em 6,6% dos pacientes, proporção parecida com a do desfecho. A censura no dia 7 compromete a conclusão se a maioria dos eventos é precoce?"
+ ],
+ "conclusao": "Ensaio de alta qualidade metodológica, com algumas preocupações só por dados faltantes. Mostra benefício modesto e precoce da dupla antiagregação, com custo hemorrágico que cresce com a duração do tratamento.",
+ "referencias": [
+  "Bassler D et al. Stopping randomized trials early for benefit and estimation of treatment effects. JAMA 2010;303:1180-7. doi:10.1001/jama.2010.310 PMID 20332404"
+ ]
+}

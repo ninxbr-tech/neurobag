@@ -3,6 +3,8 @@
 # -----------------------------------------------------------------
 # Coloque o PDF da sua avaliação crítica em  assets/pdf/journal-club/
 # e preencha  avaliacao_pdf: nome-do-arquivo.pdf
+# A skill .claude/skills/avaliacao-critica gera esse PDF (RoB 2, ROBINS,
+# QUADAS-3 ou ROBIS, mais análise estatística) e preenche o campo sozinha.
 # Campos: titulo, autores, revista, ano, doi, pubmed (PMID, opcional),
 #         tema (área), subtema (opcional; a ordem dos subtemas fica em
 #         _data/journal_club_subtemas.yml), resumo,
@@ -474,7 +476,7 @@
   tema: Cerebrovascular
   subtema: Antiagregação na fase aguda
   resumo: "No AVC isquêmico menor ou AIT de alto risco, clopidogrel com aspirina reduziu eventos isquêmicos maiores, com mais hemorragia grave em 90 dias."
-  avaliacao_pdf:
+  avaliacao_pdf: point-2018.pdf
 
 - titulo: "Ticagrelor and Aspirin or Aspirin Alone in Acute Ischemic Stroke or TIA (THALES)"
   autores: "Johnston SC et al."

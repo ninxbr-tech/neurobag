@@ -1,0 +1,151 @@
+# ROBINS-I V2: estudos não randomizados de intervenção
+
+- **Versão em uso:** documento de 20/11/2025.
+  - É a versão para **estudos de seguimento (coorte)**.
+  - **Ainda é rascunho em consulta**; o PDF avisa isso no slide "O que foi avaliado".
+- **Licença:** CC BY-NC-ND 4.0. Perguntas oficiais sem alteração em `scripts/ferramentas.py`; rótulos em português da NeuroBag.
+- **Citação:** a V2 ainda não tem artigo próprio. Cite a ferramenta original: Sterne JA et al. ROBINS-I: a tool for assessing risk of bias in non-randomised studies of interventions. BMJ 2016;355:i4919. doi:10.1136/bmj.i4919 (PMID 27733354).
+- **Site:** https://www.riskofbias.info/welcome/robins-i-v2
+- **Perguntas:** `python3 scripts/perguntas.py nrsi [--d1 A|B]`.
+- **Respostas:**
+  - Y, PY, PN, N, NI;
+  - onde a ferramenta prevê, **SY/WY** (sim forte ou fraco) e **SN/WN** (não forte ou fraco).
+- **Níveis:**
+  - L: baixo;
+  - LE: baixo, exceto por confusão não controlada;
+  - M: moderado;
+  - S: grave;
+  - C: crítico.
+
+## Antes das perguntas (parte A, no JSON)
+
+- **`avaliacao.alvo`: o ensaio-alvo.** Descreva o ECR ideal que o estudo tenta emular: população, estratégias comparadas, início do seguimento (tempo zero), desfecho e efeito de interesse (iniciar a intervenção, variante A; ou iniciar e aderir, variante B).
+- **`avaliacao.confundidores`.** Liste os fatores de confusão importantes **antes** de ler os resultados, com base no conhecimento clínico. `preparar.py` exige essa lista.
+
+## Triagem (parte B)
+
+Se B2 ou B3 for Y/PY, o resultado é **Crítico** e os domínios não são avaliados.
+- **B1:** houve tentativa de controlar a confusão?
+- **B2:** só se B1 for N/PN. A confusão é tão provável que o resultado deve ser descartado?
+- **B3:** o método de medir o desfecho é inadequado?
+
+## Como responder
+
+- **D1 · Confusão**
+  - 1.1 vale Y/PY se todos os confundidores importantes foram controlados (ajuste, pareamento, ponderação).
+    - **WN:** faltou algum, mas sem impacto relevante.
+    - **SN:** faltou algum importante.
+  - 1.2: os confundidores foram medidos de forma válida?
+  - 1.3: houve ajuste por variáveis pós-intervenção, um erro de análise?
+  - 1.4: controles negativos ou análise de viés sugerem confusão grave residual?
+  - Na variante B, 1.4 e 1.5 tratam de confusão tempo-dependente e do método usado (por exemplo, g-methods).
+- **D2 · Classificação das intervenções**
+  - As estratégias eram distinguíveis no tempo zero? Senão, os eventos ocorreram depois de ser possível distinguir (2.2), e a análise evitou o problema, por exemplo com clonagem e censura (2.3)?
+  - 2.4: a classificação sofreu influência do desfecho (erro diferencial)?
+  - 2.5: há outros erros de classificação?
+- **D3 · Seleção dos participantes**
+  - 3.1: o seguimento começou junto com a intervenção? Fique atento ao **viés de tempo imortal**.
+    - **WN:** pequeno desalinhamento.
+    - **SN:** grande desalinhamento.
+  - 3.3 a 3.5: a seleção usou características posteriores ao início, ligadas à intervenção e ao desfecho (por exemplo, usuários prevalentes)?
+  - 3.6 a 3.8: a análise corrigiu? A sensibilidade mostra impacto mínimo? O viés é tão grave que o resultado não deveria entrar numa síntese?
+- **D4 · Dados faltantes**
+  - Dados completos de intervenção, desfecho e confundidores (4.1 a 4.3)?
+  - Se não: houve análise de casos completos (4.4 a 4.6), imputação adequada (4.7 a 4.9) ou outro método (4.10)?
+  - 4.11: há evidência de que o resultado não foi enviesado?
+  - Obs.: o texto oficial de 4.4 diz "4.1, 4.4 or 4.4", erro de digitação do original, mantido sem alteração. Leia como 4.1, 4.2 ou 4.3.
+- **D5 · Mensuração do desfecho:** a mensuração pode ter diferido entre os grupos? O avaliador conhecia a intervenção? Isso pode ter influenciado a avaliação (SY/WY)?
+- **D6 · Seleção do resultado relatado:** plano prévio (6.1); seleção entre medidas (6.2), análises (6.3) ou subgrupos (6.4).
+
+## Algoritmos (em `scripts/algoritmos.py`)
+
+- **D1, variante A:**
+  - 1.1 SN/NI → 1.4: N/PN → S; Y/PY → C.
+  - 1.1 Y/PY → 1.3:
+    - N/PN/NI → 1.2:
+      - Y/PY → 1.4: N/PN → **LE**; Y/PY → S;
+      - WN → 1.4: N/PN → M; Y/PY → S;
+      - SN/NI → S.
+    - Y/PY → 1.4:
+      - Y/PY → C;
+      - N/PN → 1.2: Y/PY → S; senão C.
+  - 1.1 WN → 1.3:
+    - N/PN/NI → 1.2:
+      - Y/PY/WN → 1.4: N/PN → M; Y/PY → S;
+      - SN/NI → S.
+    - Y/PY → o mesmo que o ramo Y/PY de 1.1.
+- **D1, variante B:**
+  - 1.1 N/PN/NI → 1.4:
+    - Y/PY → C;
+    - senão 1.5: N/PN → S; Y/PY → C.
+  - 1.1 Y/PY → 1.2:
+    - SN/NI → 1.5: N/PN → S; Y/PY → C.
+    - Y/PY → 1.3:
+      - Y/PY → 1.5: N/PN → LE; Y/PY → S;
+      - WN → 1.5: N/PN → M; Y/PY → S;
+      - SN/NI → S.
+    - WN → 1.3:
+      - Y/PY/WN → 1.5: N/PN → M; Y/PY → S;
+      - SN/NI → S.
+- **D2:**
+  - Entrada:
+    - 2.1 Y/PY, ou 2.2 Y/PY, ou 2.3 SY → caminho [A];
+    - 2.3 WY/NI → caminho [B];
+    - 2.3 N/PN → caminho [C].
+  - 2.4, conforme o caminho:
+    - [A]: N/PN → 2.5[1]; WY/NI → 2.5[2]; SY → 2.5[3];
+    - [B]: N/PN → 2.5[2]; WY/NI → 2.5[3]; SY → C;
+    - [C]: N/PN → 2.5[3]; senão C.
+  - 2.5, conforme o ramo (N/PN, ou Y/PY/NI):
+    - [1]: L ou M;
+    - [2]: M ou S;
+    - [3]: S ou C.
+- **D3:**
+  - Parte A:
+    - 3.1 Y/PY → 3.2: Y/PY → M; senão L;
+    - 3.1 WN/NI → M;
+    - 3.1 SN → S. A figura oficial escreve "SY", mas a opção da pergunta é SN.
+  - Parte B:
+    - 3.3 N/PN → L; NI → M;
+    - Y/PY → 3.4: N/PN → L; NI → M;
+    - 3.4 Y/PY → 3.5: Y/PY → S; senão M.
+  - Combinação:
+    - as duas partes L → L;
+    - pior M → M;
+    - alguma S → 3.6:
+      - Y/PY → M;
+      - senão 3.7: Y/PY → M; senão 3.8: Y/PY → C; senão S.
+- **D4:**
+  - 4.1 a 4.3 todas Y/PY → L.
+  - Senão, 4.4:
+    - Y/PY/NI → 4.5:
+      - N/PN → L;
+      - senão 4.6: Y/PY → 4.11[a]; WN/NI → 4.11[b]; SN → 4.11[c].
+    - N/PN → 4.7:
+      - Y/PY → 4.8:
+        - N/PN/NI → S;
+        - Y/PY → 4.9: Y/PY → L; WN/NI → [b]; SN → [c].
+      - N/PN/NI → 4.10: Y/PY → L; WN/NI → [b]; SN → [c].
+  - 4.11 (Y/PY ou N/PN):
+    - [a]: L ou M;
+    - [b]: M ou S;
+    - [c]: S ou C.
+- **D5:**
+  - 5.1 Y/PY → S.
+  - 5.1 N/PN → 5.2:
+    - N/PN → L;
+    - senão 5.3: N/PN → L; WY/NI → M; SY → S.
+  - 5.1 NI → 5.2:
+    - N/PN → M;
+    - senão 5.3: SY → S; senão M.
+- **D6:**
+  - 6.1 Y/PY → L.
+  - Senão, olhar 6.2 a 6.4:
+    - todas N/PN → L;
+    - duas ou mais Y/PY → C;
+    - uma Y/PY, ou todas NI → S;
+    - senão M.
+- **Geral:**
+  - D1 LE e os demais L → LE;
+  - senão, o pior domínio.
+  - O avaliador pode **piorar** o julgamento, quando várias M somam S ou várias S somam C, mas nunca melhorá-lo; `preparar.py` recusa.
